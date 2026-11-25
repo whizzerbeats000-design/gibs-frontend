@@ -1,76 +1,23 @@
-# GIBS Frontend — Developer Guide
+# GIBS Frontend
 
-This repository contains the frontend for the Goshen International Business School (GIBS) official website.
+The Goshen International Business School website is a static React application built with React 19, TypeScript 5.9, Vite 7, and Tailwind CSS 4. It has no runtime API or database. The custom router maps URL paths to React pages, and Vercel serves generated static HTML shells for public routes.
 
-## 🏗️ Architecture
+Start with [AGENTS.md](AGENTS.md) before changing code. It is the current source of repository workflow, content, testing, and release instructions. Files in `docs/audits/`, `docs/responsive/`, and older project notes are historical context, not current operating instructions.
 
-The GIBS application is a **static, read-only frontend**. It is designed to be lean, high-performance, and entirely independent of a server-side API or database.
+## Quick start
 
-### Core Principles
-- **Static First**: All product data is bundled with the application.
-- **Authoritative Data**: The file `src/lib/data.ts` is the single source of truth for the programme catalogue. **Do not modify this file without following the catalogue QA process.**
-- **Client-Side Routing**: Routing is handled on the frontend using a custom hash-router.
-- **Direct Communication**: The Contact and Newsletter flows use `mailto:` workflows to avoid the complexity and cost of a backend management system.
+Use Node.js 24.x (see `.nvmrc` and `package.json`) and Python 3. Install locked dependencies with `npm ci`, then run `npm run dev`.
 
-### Legacy Backend References
-You may encounter directories or files that reference "backend", "api", or "db".
-- **`db/legacy/`**: Contains historical snapshots used for QA parity checks (`npm run qa`). This is **not** an active database.
-- **`archive/backend/`**: contains historical architectural experiments and unexecuted SQL migrations. These are preserved for reference only.
-- **`docs/backend/`**: Documents the decision to move to a static architecture and explains why the API was removed.
+Before preparing a release, run:
 
-**Crucially: There is no active API or database associated with this project.** Any references to `/api/` endpoints are obsolete.
-
----
-
-## 🚀 Developer Workflow
-
-### Prerequisites
-- Node.js (LTS recommended)
-- npm
-
-### Installation & Development
-```bash
-npm install
-npm run dev
-```
-The app runs on Vite. Use the local development server to preview changes.
-
-### Quality Assurance (QA)
-The project has strict catalogue integrity gates. Before any change to the data layer or routing, run:
-```bash
-npm run qa
-```
-This verifies:
-- Catalogue parity (comparing current data against `db/legacy/programmes.snapshot.json`).
-- Generator drift (ensuring SEO shells match source data).
-- Snapshot hash consistency.
-
-### Production Build & Deployment
-To generate the production build and SEO shells:
-```bash
-npm run build
-```
-This produces a `dist/` directory ready for deployment to Vercel.
-
-### Browser Testing
-To run the visual regression and accessibility sweep:
-```bash
+```sh
+npm run check:all
 npm run qa:browser:dist
-```
-*Note: This requires a Chromium installation. If it fails, set the `CHROMIUM_PATH` environment variable.*
-
-### E2E Tests
-```bash
 npm run test:e2e
 ```
 
----
+`npm run build` runs Vite and then `scripts/seo-gen.mjs`; generated shells, sitemap, and AI-discovery documents are written to `dist/`. The build does not update tracked `public/` files. See AGENTS.md for the programme authoring and generated catalogue pipeline, protected files, route inventory, production checks, and safe release steps.
 
-## ⚠️ Backend Integration Policy
+## Historical backend material
 
-**Do not introduce a backend, database, or external API integration without explicit approval.**
-
-If a future requirement demands server-side persistence:
-1. Propose the requirement with a clear business case.
-2. Design a minimal endpoint that preserves the current static-first priority.
-3. Ensure the `src/lib/data.ts` catalogue remains the primary authoritative source for the frontend.
+`archive/backend/`, `docs/backend/`, and `db/legacy/` contain documentation, experiments, and comparison snapshots. They do not represent a live backend or database. Do not add a backend, database, or external API without a separately approved requirement.

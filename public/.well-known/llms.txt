@@ -6,29 +6,29 @@
 - Legal Name: Goshen International Business School Limited (GIBS)
 - Short Name: GIBS
 - CAC Registration: RC 1178333
+- Incorporation Date: 17 March 2014
 - Slogan: Take advantage of us, so that no one takes advantage of you
 - Website: https://gibs.com.ng
 - Postal Address: P.O. Box 63, Ilorin General Post Office, Kwara State, Nigeria
 - Primary Phone Numbers: 08160010401, 08186464474, 07085792767, 08160010400
 - Email: gibsilorin@gmail.com, goshenibs22@gmail.com
-- Technical Partner: Pacific Institute of Technology, Georgia, United States of America.
-- Accreditations: Corporate Affairs Commission (CAC RC 1178333), Centre For Management Development (CMD), Industrial Training Fund (ITF) Certificate of Compliance, Nigeria Social Insurance Trust Fund (NSTIF)
-- Overseas Executive Hubs: Houston (USA), London (UK), Dubai (UAE), Kigali (Rwanda)
-- Domestic Training Centres: Ilorin, Abuja, Lagos, Ibafo
+- Corporate registration: Corporate Affairs Commission (CAC RC 1178333)
+- Overseas Executive Hubs: Kigali (Rwanda), Dubai (UAE), London (UK), Houston (USA)
+- Domestic Training Centres: Ilorin, Abuja, Ibafo
 
 ## 2026 Training Programme Catalogue
 - Total Canonical Programmes: 135
-- Local Open Programmes: 113 programmes (5-day intensive onsite courses in Ilorin, Abuja, Lagos, Ibafo)
+- Local Open Programmes: 113 programmes (5-day intensive onsite courses in Ilorin, Abuja, Ibafo)
 - Foreign Executive Programmes: 22 programmes (Kigali, Dubai, London, Houston)
 - Local Tuition Fees: ₦300,000 to ₦800,000 NGN
 - Foreign Tuition Fees: $4,800 USD to $9,500 USD / £4,800 GBP
 
 ## Programme Content & Curriculum Architecture
 - Canonical 2026 Catalogue: 135 programmes across 15 industry categories
-- Category introductions with topic-specific curricula: 15 of 15 categories approved (0 pending institutional verification)
-- Supplementary content layer: 10 per-programme records (0 approved, 10 pending verification) and 15 category-page introductions (15 approved, 0 pending verification)
-- Verified catalogue metadata: Every programme specifies official course code, category, destination, duration, 2026 calendar sessions, tuition fee, and target executive audience
-- Quality gate policy: Unverified claims are strictly barred; pages render verified catalogue values and approved syllabus content only
+- Category introductions: 15 authored; 15 pending curriculum and approval verification; 0 approved
+- Supplementary content layer: 10 per-programme records (0 approved, 10 pending verification) and 15 category introductions (15 pending verification)
+- Catalogue fields include programme code, category, destination, duration, published schedule, tuition fee, and target audience; GIBS should confirm current details before enrolment
+- Publication policy: supplementary curriculum copy is published only after explicit approval; current dates and terms should be confirmed with GIBS
 
 ## Programme Categories & Specialisations
 1. [Accounting and Financial Management](https://gibs.com.ng/programmes/category/accounting-and-financial-management)
@@ -49,7 +49,7 @@
 
 ## Key Institutional Routes & Physical Centres
 - 2026 Training Calendar (Full Catalogue): https://gibs.com.ng/programmes
-- About Us (Mission, Governance & Accreditations): https://gibs.com.ng/about
+- About Us (Mission, Governance & Legal Registration): https://gibs.com.ng/about
 - Admissions & Enquiry Desk: https://gibs.com.ng/admissions
 - Contact & Campus Registry: https://gibs.com.ng/contact
 - Ilorin Headquarters: https://gibs.com.ng/locations/ilorin
@@ -60,3 +60,7 @@
 - GIBS Programme Assistant: https://gibs.com.ng/concierge
 - Privacy Policy: https://gibs.com.ng/privacy-policy
 - XML Sitemap: https://gibs.com.ng/sitemap.xml
+
+## Historical Context
+- Previous international training centres included Florida (USA), Amsterdam (Netherlands), and South Africa; current active hubs are Kigali, Dubai, London, and Houston.
+- Lagos is used as an ad-hoc training venue; no permanent centre is maintained there.

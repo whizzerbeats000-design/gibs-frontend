@@ -4,6 +4,7 @@ import Perspective from "../sections/Approach";
 import GlobalPerspective from "../sections/Institution";
 import ConciergeBand from "../sections/ConciergeBand";
 import AdmissionsTeaser from "../sections/Journey";
+import NewsInTheNews from "../sections/NewsInTheNews";
 import { useSeo } from "../lib/router";
 
 /* The programme catalogue (~395 KB, src/lib/data.ts) is the heaviest slice of
@@ -27,6 +28,7 @@ export default function Home() {
         <ProgrammeDiscovery />
       </Suspense>
       <GlobalPerspective />
+      <NewsInTheNews />
       <ConciergeBand />
       <AdmissionsTeaser />
     </>

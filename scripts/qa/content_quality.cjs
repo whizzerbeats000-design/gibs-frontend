@@ -32,7 +32,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const DATA_PATH = path.join(ROOT, 'src', 'lib', 'data.ts');
 const CONTENT_PATH = path.join(ROOT, 'src', 'lib', 'programme-content.ts');
-const DIST_DIR = path.join(ROOT, 'dist');
+const DIST_DIR = path.resolve(ROOT, process.env.GIBS_DIST_DIR || 'dist');
 
 const GENERIC_LOCAL_OUTCOMES = [
   "Upgraded technical and strategic competencies in modern public and private sector operations",

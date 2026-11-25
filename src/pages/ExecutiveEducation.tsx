@@ -86,7 +86,7 @@ export default function ExecutiveEducation() {
                 Foreign Executive Training <em className="italic text-forest-700">Hubs.</em>
               </h2>
               <p className="mt-3 max-w-prose type-body">
-                In technical partnership with the Pacific Institute of Technology, Georgia, USA.
+
               </p>
             </Reveal>
           </div>
@@ -165,7 +165,7 @@ export default function ExecutiveEducation() {
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="font-mono text-xs font-semibold text-forest-300">04</span>
-                  <span>Full GIBS &amp; CMD accredited certification for all participants</span>
+                  <span>GIBS-issued certificates of completion for participants</span>
                 </li>
               </ul>
             </div>

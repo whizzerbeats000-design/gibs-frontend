@@ -25,6 +25,7 @@ const Admissions = lazy(() => import("./pages/Admissions"));
 const ConciergePage = lazy(() => import("./pages/ConciergePage"));
 const About = lazy(() => import("./pages/About"));
 const LocationDetail = lazy(() => import("./pages/LocationDetail"));
+const NewsMedia = lazy(() => import("./pages/NewsMedia"));
 
 /**
  * Resolves a path to a page.
@@ -65,6 +66,8 @@ function RouteView({ path }: { path: string }) {
       return <Admissions />;
     case "/about":
       return <About />;
+    case "/news-media":
+      return <NewsMedia />;
     case "/gallery":
       return <Gallery />;
     case "/contact":

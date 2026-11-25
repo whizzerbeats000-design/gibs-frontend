@@ -3,6 +3,8 @@ import { motion } from "framer-motion";
 import { Link } from "../lib/router";
 import { scrubRetiredNumbersInProse } from "../lib/phones";
 import { suppressExpiredSchedule } from "../lib/suppressExpiredDates";
+import { ACTIVE_STATIC_PAGE_PATHS } from "../lib/activeStaticRoutes";
+import { MEDIA_COVERAGE } from "../lib/mediaCoverage.mjs";
 import { useBodyScrollLock, useEscape, useFocusTrap } from "../lib/hooks";
 import { EASE } from "./motion";
 import { SearchIcon, CloseIcon, ArrowUpRight } from "./icons";
@@ -31,9 +33,7 @@ async function loadIndex(): Promise<SearchItem[]> {
       group: "Programmes" as const,
       keywords: `${p.code} ${p.title} ${p.category} ${p.destination} ${p.targetAudience} ${p.schedule} ${p.fees} ${p.summary} ${p.duration}`,
     })),
-    ...STATIC_PAGES.filter(
-      (p) => !["/faculty", "/research-insights", "/events", "/campus"].includes(p.to)
-    ).map((p) => {
+    ...STATIC_PAGES.filter((p) => ACTIVE_STATIC_PAGE_PATHS.has(p.to)).map((p) => {
       /* STATIC_PAGES blurbs in data.ts contain "nomination" and "subscribe"
          terminology. Transform at the render layer — data.ts is byte-locked. */
       let blurb = p.blurb;
@@ -50,6 +50,13 @@ async function loadIndex(): Promise<SearchItem[]> {
         keywords: `${p.to === "/admissions" ? "Programme Enquiries" : p.title} ${blurb}`,
       };
     }),
+    {
+      title: MEDIA_COVERAGE.pageTitle,
+      blurb: MEDIA_COVERAGE.searchDescription,
+      to: MEDIA_COVERAGE.path,
+      group: "Pages" as const,
+      keywords: `${MEDIA_COVERAGE.headline} ${MEDIA_COVERAGE.publication} Federal Ministry of Justice public service rules ethics training`,
+    },
   ];
   return cachedIndex;
 }

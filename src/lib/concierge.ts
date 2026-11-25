@@ -1,4 +1,4 @@
-import { INSTITUTIONAL_DATA } from "./data";
+import { CAMPUS_LOCATIONS, INSTITUTIONAL_DATA } from "./data";
 import { activePhoneNumbers, scrubRetiredNumbersInProse } from "./phones";
 
 /* ==========================================================================
@@ -31,6 +31,9 @@ async function loadProgrammes() {
    generator, so the three cannot drift apart. This list is what the
    concierge surfaces in its contact reply. */
 const ACTIVE_PHONE_NUMBERS: string[] = activePhoneNumbers(INSTITUTIONAL_DATA.phoneNumbers);
+const CAMPUS_LOCATION_SUMMARY = CAMPUS_LOCATIONS
+  .map((location) => `${location.name}: ${location.address}`)
+  .join("; ");
 
 export type ConciergeCard =
   | { kind: "link"; label: string; to: string; detail?: string | null }
@@ -377,7 +380,7 @@ const RULES: Rule[] = [
     id: "campus-locations",
     test: /\b(campus|visit|location|address|ilorin|abuja|ibafo|facilities|accommodation|lodge|hall)\b/i,
     reply: {
-      text: `GIBS operates across 3 permanent centers: Ilorin Main HQ (No 81, Olorunsogo St, Upper Gaa-Akanbi, Kwara State), Abuja Center (Plot 194, Lugbe 1, Airport Rd), and Ibafo Center (KM 36, Lagos-Ibadan Express Rd), plus off-campus centers across Nigeria. Our campuses feature modern lecture suites, conference halls, and executive guest facilities. Would you like to schedule a visit or explore training at one of our locations?`,
+      text: `GIBS lists these training locations: ${CAMPUS_LOCATION_SUMMARY}. Contact GIBS to confirm current access, facilities, and availability. Would you like to schedule a visit or explore training at one of these locations?`,
       cards: [
         { kind: "link", label: "Campus Locations", to: "/about", detail: "Ilorin, Abuja and Ibafo addresses" },
         { kind: "link", label: "Book a Visit or Facility", to: "/contact?type=Campus+Facility+Booking+%26+Enquiries" },
@@ -387,9 +390,9 @@ const RULES: Rule[] = [
   {
     test: /\b(faculty|governance|board|council|advisor|director|who|accredit|cac|cmd|itf|nstif)\b/i,
     reply: {
-      text: `GIBS is governed by a Governing Council of 4 Directors under the Chairman of the Council, supported by a 20-member management and advisory board. It is registered with the Corporate Affairs Commission (CAC), RC 1178333, and accredited by the Centre For Management Development (CMD), with ITF and NSTIF compliance certifications. Would you like more details on governance or to contact the registry?`,
+      text: `GIBS is governed by a Governing Council of 4 Directors under the Chairman of the Council, supported by a 20-member management and advisory board. It is registered with the Corporate Affairs Commission (CAC), RC 1178333. Specific recognitions should be verified directly with the respective agencies. Would you like more details on governance or to contact the registry?`,
       cards: [
-        { kind: "link", label: "Governance & Accreditations", to: "/about" },
+        { kind: "link", label: "Governance & Legal Registration", to: "/about" },
         { kind: "link", label: "Contact GIBS", to: "/contact" },
       ],
     },

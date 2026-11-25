@@ -34,6 +34,7 @@ const FOOTER_PHONE_LINES: string[] = activePhoneNumbers(
 const CORE_NAV = [
   { label: "All Programmes", to: "/programmes" },
   { label: "About GIBS", to: "/about" },
+  { label: "News & Media", to: "/news-media" },
   { label: "Gallery", to: "/gallery" },
   { label: "Contact & Registry", to: "/contact" },
 ];
@@ -377,6 +378,7 @@ const FOOTER_COLUMNS = [
     title: "About GIBS",
     links: [
       { label: "About GIBS", to: "/about" },
+      { label: "News & Media", to: "/news-media" },
       { label: "Gallery", to: "/gallery" },
     ],
   },
@@ -536,8 +538,8 @@ export function GlobalFooter() {
           </p>
         </div>
         <div className="mt-6 flex flex-col gap-2 border-t rule-light pt-6 text-[11px] text-ivory/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>Technical Academic Partner: Pacific Institute of Technology, Georgia, USA</p>
           <p>Overseas Hubs: Kigali · Dubai · London · Houston</p>
+          <p>Ilorin Headquarters · Abuja and Ibafo Training Locations</p>
         </div>
       </div>
     </footer>

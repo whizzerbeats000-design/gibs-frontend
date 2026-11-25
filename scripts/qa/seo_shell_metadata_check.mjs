@@ -3,6 +3,8 @@ import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { PROGRAMMES } from "../../src/lib/data.ts";
+import { findScheduleRanges } from "../../src/lib/scheduleDates.mjs";
+import { MEDIA_COVERAGE } from "../../src/lib/mediaCoverage.mjs";
 
 const CANONICAL_DOMAIN = 'https://gibs.com.ng';
 const root = process.cwd();
@@ -89,6 +91,7 @@ const home = readShell("");
 const contact = readShell("contact");
 const category = readShell("programmes/category/accounting-and-financial-management");
 const programme = readShell("programmes/course-1-public-sector-accounting-procedure-and-standards");
+const newsMedia = readShell("news-media");
 
 assert.equal(
   metaValue(home, "og:title", "property"),
@@ -121,7 +124,7 @@ checkSocialPair(contact, {
 });
 checkSocialPair(category, {
   title: "Accounting and Financial Management Training Programmes | Goshen International Business School",
-  description: "Accounting and Financial Management programmes address public-sector financial controls, International Public Sector Accounting Standards (IPSAS), IFRS…",
+  description: "Explore executive training programmes in Accounting and Financial Management at Goshen International Business School.",
   canonical: "https://gibs.com.ng/programmes/category/accounting-and-financial-management",
   shell: "category",
 });
@@ -176,7 +179,16 @@ for (const shell of shells) {
 }
 
 
-assert.equal((readFileSync(join(distDir, "sitemap.xml"), "utf8").match(/<url>/g) ?? []).length, 162);
+assert.equal((readFileSync(join(distDir, "sitemap.xml"), "utf8").match(/<url>/g) ?? []).length, 163);
+assert.equal(titleValue(newsMedia), "News & Media | Goshen International Business School");
+assert.equal(canonicalValue(newsMedia), `${CANONICAL_DOMAIN}/news-media`);
+assert.match(newsMedia, /GIBS Trains Federal Ministry of Justice Staff on Public Service Rules/);
+assert.match(newsMedia, /Leadership Newspaper/);
+assert.match(newsMedia, /Read Original Publication/);
+assert.match(newsMedia, /https:\/\/leadership\.ng\/gib-school-trains-justice-ministry-staff-on-public-service-rules\//);
+assert.match(newsMedia, /"@type":"NewsArticle"/);
+assert.match(readFileSync(join(distDir, "sitemap.xml"), "utf8"), /<loc>https:\/\/gibs\.com\.ng\/news-media<\/loc>/);
+assert.match(readShell(""), /GIBS in the News[\s\S]*?GIBS Trains Federal Ministry of Justice Staff on Public Service Rules/);
 const sitemap = readFileSync(join(distDir, "sitemap.xml"), "utf8");
 assert.equal(
   (sitemap.match(/<loc>https:\/\/gibs\.com\.ng\/privacy-policy<\/loc>/g) ?? []).length,
@@ -216,27 +228,27 @@ checkStaticShell("privacy-policy", {
 });
 
 checkStaticShell("locations/ilorin", {
-  title: "Ilorin Training Headquarters | Goshen International Business School",
-  description: "Official training headquarters of Goshen International Business School (GIBS) in Ilorin, Kwara State. Features 12 lecture rooms, 100-seat hall, and lodge.",
+  title: "Ilorin Headquarters (Main HQ) | Goshen International Business School",
+  description: "Ilorin Headquarters of GIBS. Contact GIBS to confirm current venue availability.",
   canonical: "https://gibs.com.ng/locations/ilorin",
-  h1: "Ilorin Training Headquarters | Goshen International Business School",
-  intro: "The primary administrative and executive training headquarters of Goshen International Business School (GIBS), located in Upper Gaa-Akanbi, Ilorin, Kwara State. Features 12 modern lecture rooms, a 100-seat multi-purpose hall, executive guest accommodation, and sports grounds.",
+  h1: "Ilorin Headquarters (Main HQ) | Goshen International Business School",
+  intro: "Ilorin Headquarters of GIBS. Contact GIBS to confirm current venue availability. Address: No 81, Olorunsogo Street, Off Agbabiaka Road, Upper Gaa - Akanbi, Ilorin, Kwara State, Nigeria Facilities listed in GIBS catalogue: 12 Lecture Rooms, Library, 100-person capacity Hall, 20-Room Guest Facility",
 });
 
 checkStaticShell("locations/abuja", {
-  title: "Abuja Executive Training Centre | Goshen International Business School",
-  description: "Executive training centre for Goshen International Business School (GIBS) in Lugbe, Airport Road, Abuja. Features 2 conference halls and 7 lecture rooms.",
+  title: "Abuja Center | Goshen International Business School",
+  description: "Abuja Center of GIBS. Contact GIBS to confirm current venue availability.",
   canonical: "https://gibs.com.ng/locations/abuja",
-  h1: "Abuja Executive Training Centre | Goshen International Business School",
-  intro: "Purpose-built executive training facility in FHA Lugbe, Airport Road, Abuja. Strategically positioned for Federal Ministries, Departments, Agencies (MDAs), and corporate organisations across the Federal Capital Territory.",
+  h1: "Abuja Center | Goshen International Business School",
+  intro: "Abuja Center of GIBS. Contact GIBS to confirm current venue availability. Address: Plot 194, Lugbe 1 Layout, Near Okay Centre, Direct Behind Rainoil filling station, FHA Lugbe, Airport Road, Abuja Facilities listed in GIBS catalogue: 2 Halls (100-person capacity each), 7 Lecture Rooms, 2 Administrative offices, 2 Syndicate rooms, 3-Room guest facility, 2 standby power generating sets, 18 toilets, large parking lot",
 });
 
 checkStaticShell("locations/ibafo", {
-  title: "Ibafo Training Centre | Goshen International Business School",
-  description: "GIBS executive training centre at KM 36 Lagos-Ibadan Expressway, Ibafo, Ogun State. Features executive conference hall, lecture halls, and syndicate rooms.",
+  title: "Ibafo (Ogun State) Center | Goshen International Business School",
+  description: "Ibafo Center of GIBS. Contact GIBS to confirm current venue availability.",
   canonical: "https://gibs.com.ng/locations/ibafo",
-  h1: "Ibafo Training Centre | Goshen International Business School",
-  intro: "Executive training centre situated at KM 36 on the Lagos-Ibadan Expressway, serving corporate and public-sector organisations across Lagos, Ogun, and the South-West commercial corridor with dedicated seminar and syndicate rooms.",
+  h1: "Ibafo (Ogun State) Center | Goshen International Business School",
+  intro: "Ibafo Center of GIBS. Contact GIBS to confirm current venue availability. Address: KM 36, Lagos - Ibadan Express Road, Adjacent Dap-Mude Hotel, Behind World Oil Station, Ibafo, Ogun State, Nigeria Facilities listed in GIBS catalogue: 1 Hall, 4 Lecture Rooms, 4 Syndicate Rooms",
 });
 
 // Location shell capacity & arithmetic verification
@@ -466,7 +478,7 @@ console.log(`Expired schedule suppression: ${suppressedSchedules} / ${programmeS
 
 // --- Expired Date Suppression in Metadata (all 135 programme pages) ---
 // Verify no meta description, og:description, or twitter:description contains
-// expired 2026 schedule dates (March 2, April 13, Sept 7).
+// a schedule range whose final day has passed. Current/future dates are valid.
 let expiredMetaDescCount = 0;
 let expiredOgDescCount = 0;
 let expiredTwitterDescCount = 0;
@@ -475,15 +487,19 @@ for (const shell of programmeShells) {
   const metaDesc = metaValue(html, 'description');
   const ogDesc = metaValue(html, 'og:description', 'property');
   const twitterDesc = metaValue(html, 'twitter:description');
-  const expiredPatterns = ['March 2', 'April 13', 'Sept 7', 'Scheduled across'];
-  if (expiredPatterns.some(p => metaDesc.includes(p))) expiredMetaDescCount++;
-  if (expiredPatterns.some(p => ogDesc.includes(p))) expiredOgDescCount++;
-  if (expiredPatterns.some(p => twitterDesc.includes(p))) expiredTwitterDescCount++;
+  const containsExpiredRange = (description) => findScheduleRanges(description)
+    .some((range) => range.end.getTime() < Date.now());
+  if (containsExpiredRange(metaDesc)) expiredMetaDescCount++;
+  if (containsExpiredRange(ogDesc)) expiredOgDescCount++;
+  if (containsExpiredRange(twitterDesc)) expiredTwitterDescCount++;
 }
 assert.equal(expiredMetaDescCount, 0, `${expiredMetaDescCount} programme pages have expired dates in meta description`);
 assert.equal(expiredOgDescCount, 0, `${expiredOgDescCount} programme pages have expired dates in og:description`);
 assert.equal(expiredTwitterDescCount, 0, `${expiredTwitterDescCount} programme pages have expired dates in twitter:description`);
 console.log(`Expired date suppression in metadata: 0 / ${programmeShells.length} pages contain expired 2026 dates`);
+const decemberProgramme = readShell("programmes/course-111-organizational-design-development");
+assert.match(decemberProgramme, /Dec 7–11/);
+assert.doesNotMatch(decemberProgramme, /Contact GIBS for the current programme schedule/);
 
 // --- Homepage Metadata Consistency ---
 // Homepage <title> must match og:title and twitter:title
@@ -555,12 +571,13 @@ const homeLinks = [...homeMain[1].matchAll(/<a\s+[^>]*href=["']([^"']+)["'][^>]*
   text: decodeEntities(m[2].trim()),
 }));
 
-assert.ok(homeLinks.length >= 22, `homepage must have at least 22 static internal links (got ${homeLinks.length})`);
+assert.ok(homeLinks.length >= 23, `homepage must have at least 23 static links (got ${homeLinks.length})`);
 
-// 3. Verify all 8 primary institutional routes are present
+// 3. Verify all primary institutional routes are present
 const expectedInstitutional = [
   "/programmes",
   "/about",
+  MEDIA_COVERAGE.path,
   "/contact",
   "/admissions",
   "/executive-education",
@@ -603,6 +620,11 @@ for (const slug of expectedCategories) {
 
 // 5. Verify every generated internal link on homepage points to a valid generated route file on disk
 for (const link of homeLinks) {
+  if (link.href.startsWith("https://")) {
+    assert.equal(link.href, MEDIA_COVERAGE.originalUrl, `unexpected external link on homepage: ${link.href}`);
+    assert.match(homeMain[1], /target="_blank" rel="noopener noreferrer">Read Original Publication/);
+    continue;
+  }
   assert.ok(link.href.startsWith("/"), `internal link must be root-relative: ${link.href}`);
   const htmlPath = join(distDir, `${link.href}.html`);
   const indexPath = join(distDir, link.href, "index.html");

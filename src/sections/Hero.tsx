@@ -107,7 +107,7 @@ export default function Hero() {
               transition={{ duration: 0.6, ease: EASE_KINETIC, delay: 0.18 }}
               className="mb-4 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] text-ivory/80"
             >
-              Accredited Executive Education · RC 1178333
+              Executive Training · CAC RC 1178333
             </motion.p>
 
             <h1

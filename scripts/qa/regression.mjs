@@ -39,7 +39,7 @@ await new Promise((r) => server.listen(0, "127.0.0.1", r));
 const BASE = `http://127.0.0.1:${server.address().port}`;
 
 const VIEWPORTS = process.env.CI
-  ? [[320, 720], [390, 844], [768, 1024], [1440, 900]]
+  ? [[320, 720], [390, 844], [768, 1024], [1024, 768], [1440, 900], [1920, 1080]]
   : [
       [320, 720], [360, 800], [375, 812], [390, 844], [412, 915], [430, 932],
       [600, 960], [640, 960], [768, 1024], [834, 1112], [1024, 768],
@@ -52,6 +52,7 @@ const ROUTES = [
   "/executive-education",
   "/admissions",
   "/about",
+  "/news-media",
   "/gallery",
   "/contact",
   "/concierge",
@@ -188,12 +189,12 @@ for (const route of ROUTES) {
 }
 
 /* ---------- 4. Geometry visual QA (clip / tiny / target) ---------- */
-console.log("4. Geometry visual QA (320/390/768/920/1440/1920)");
+console.log("4. Geometry visual QA (320/390/768/1024/1440/1920)");
 let hiddenTotal = 0;
-const gqaRoutes = ["/", "/programmes", "/about", "/admissions", "/contact",
+const gqaRoutes = ["/", "/programmes", "/about", "/news-media", "/admissions", "/contact",
   "/executive-education", "/gallery", "/concierge", "/privacy-policy",
   "/programmes/course-1-public-sector-accounting-procedure-and-standards"];
-for (const w of [320, 390, 768, 920, 1440, 1920]) {
+for (const w of [320, 390, 768, 1024, 1440, 1920]) {
   for (const route of gqaRoutes) {
     const page = await browser.newPage({ viewport: { width: w, height: 900 }, reducedMotion: "reduce" });
     await page.goto(`${BASE}/#${route}`, { waitUntil: "domcontentloaded" });

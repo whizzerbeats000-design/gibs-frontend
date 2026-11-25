@@ -55,6 +55,8 @@ const SUBSCRIPTION_STEPS_RENDER = SUBSCRIPTION_STEPS.map((step) =>
 const PUBLISHED_PHONES = activePhoneNumbers(INSTITUTIONAL_DATA.phoneNumbers);
 
 const SUBSCRIPTION_FAQS_RENDER = SUBSCRIPTION_FAQS.map((faq) => {
+  if (faq.q === "What accreditations back GIBS certificates?")
+    return { q: "What recognition supports GIBS programmes?", a: "GIBS is registered with the Corporate Affairs Commission (CAC), RC 1178333. Corporate registration is not educational accreditation. Contact the relevant agency to verify any specific recognition." };
   if (faq.q === "How do MDAs and corporate organizations nominate staff to subscribe?")
     return { q: "How do MDAs and corporate organisations enquire about staff training?", a: `Organisations can email gibsilorin@gmail.com / goshenibs22@gmail.com, or contact the training desk via ${PUBLISHED_PHONES[0]} or ${CURRENT_TRAINING_DESK_NUMBER} to request a programme enquiry.` };
   if (faq.q === "Are concessions available for group subscriptions and nominations?")

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { test } from "node:test";
 import { PROGRAMMES, ENQUIRY_TYPES, getProgramme } from "../../src/lib/data.ts";
 
@@ -21,7 +21,7 @@ test("every programme in catalogue can be resolved by slug, code, and id", () =>
 });
 
 test("static programme shells contain canonical enquiry links with valid enquiry type and programme slug", () => {
-  const distDir = join(process.cwd(), "dist");
+  const distDir = resolve(process.cwd(), process.env.GIBS_DIST_DIR || "dist");
   if (!existsSync(distDir)) return; // skip if dist not built
 
   for (const p of PROGRAMMES) {

@@ -9,7 +9,7 @@ export default function About() {
   useSeo({
     title: "About GIBS — Goshen International Business School Limited (RC 1178333)",
     description:
-      "Institutional profile, founding history, governing council, accreditations, and training locations for Goshen International Business School.",
+      "Institutional profile, founding history, governing council, legal registration, and training locations for Goshen International Business School.",
   });
 
   return (
@@ -145,13 +145,13 @@ export default function About() {
         </div>
       </section>
 
-      {/* Accreditations & Technical Partner */}
+      {/* Institutional Registration & Recognition */}
       <section className="bg-forest-950 section-y text-ivory">
         <div className="container-x">
           <Reveal>
-            <p className="eyebrow-light">Institutional Registration &amp; Global Partnerships</p>
+            <p className="eyebrow-light">Institutional Registration & Recognition</p>
             <h2 className="type-h2 mt-4">
-              Institutional standing and global reach
+              Institutional standing and partnerships
             </h2>
           </Reveal>
 
@@ -159,12 +159,12 @@ export default function About() {
             <div className="rounded-panel border border-ivory/20 bg-forest-900/80 p-8 sm:p-10 shadow-spatial lg:col-span-7">
               <h3 className="display-serif text-2xl text-ivory">Company Registration</h3>
               <p className="mt-4 max-w-prose text-[14.5px] leading-relaxed text-ivory/85">
-                Registered with the Corporate Affairs Commission (CAC), RC 1178333.
+                Registered with the Corporate Affairs Commission (CAC), RC 1178333 (incorporated 17 March 2014).
               </p>
-              <h3 className="mt-8 display-serif text-2xl text-ivory">Accreditations &amp; Certifications</h3>
+              <h3 className="mt-8 display-serif text-2xl text-ivory">Recognitions & Certifications</h3>
               <ul className="mt-6 space-y-3.5">
                 {INSTITUTIONAL_DATA.accreditations
-                  .filter((acc) => !acc.startsWith("Corporate Affairs Commission"))
+                  .filter((acc) => acc.startsWith("Corporate Affairs Commission"))
                   .map((acc) => (
                   <li key={acc} className="flex items-start gap-3 text-[14.5px] text-ivory/85 max-w-prose">
                     <CheckIcon className="mt-1 h-4 w-4 shrink-0 text-forest-300" />
@@ -172,20 +172,15 @@ export default function About() {
                   </li>
                   ))}
               </ul>
+              <p className="mt-4 text-[13.5px] text-ivory/70 max-w-prose">
+                GIBS is an executive training and capacity-building institution. Its certificates are institution-issued completion certificates for professional development programmes. Corporate registration with the CAC establishes legal personality only and does not confer degree-awarding authority. Specific recognitions should be verified directly with the respective agencies.
+              </p>
             </div>
 
             <div className="rounded-panel border border-ivory/20 bg-forest-900/80 p-8 sm:p-10 shadow-spatial lg:col-span-5">
-              <h3 className="display-serif text-2xl text-ivory">International Technical Partnership</h3>
-              <p className="mt-4 text-[15px] font-bold text-ivory">
-                {INSTITUTIONAL_DATA.technicalPartner}
-              </p>
+              <h3 className="display-serif text-2xl text-ivory">International Training Hubs</h3>
+              <p className="mt-4 text-[15px] font-bold text-ivory">Current active hubs for 2026 foreign executive programmes:</p>
               <div className="mt-4 flex flex-wrap gap-2">
-                {/* Only hubs with active programmes in the catalogue are shown,
-                    matching the footer and llms.txt (F-06). The eight entries in
-                    INSTITUTIONAL_DATA.overseasHubs include historical or planned
-                    locations (Miami, Cape Town & Durban, Netherlands, Ghana) that
-                    have no programmes in the 2026 catalogue; rendering them as
-                    active hubs would misrepresent GIBS' current footprint. */}
                 {INSTITUTIONAL_DATA.overseasHubs
                   .filter((hub) => PROGRAMMES.some((p) => p.destination === hub.split(" (")[0]))
                   .map((hub) => (
@@ -194,6 +189,9 @@ export default function About() {
                     </span>
                   ))}
               </div>
+              <p className="mt-4 text-[13.5px] text-ivory/70 max-w-prose">
+                Previous international centres included Florida (USA), Amsterdam (Netherlands), and South Africa. Current active hubs are Kigali (Rwanda), Dubai (UAE), London (UK), and Houston (USA).
+              </p>
             </div>
           </div>
         </div>
@@ -304,6 +302,9 @@ export default function About() {
             </BtnLink>
             <BtnLink to="/contact" variant="outline-ink" size="lg">
               Contact Registry
+            </BtnLink>
+            <BtnLink to="/news-media" variant="outline-ink" size="lg">
+              GIBS in the News
             </BtnLink>
           </>
         }

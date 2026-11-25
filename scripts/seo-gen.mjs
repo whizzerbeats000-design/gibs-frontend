@@ -3,6 +3,8 @@ import path from 'path';
 import { tmpdir } from 'os';
 import { categoryToSlug, formatCategoryDisplayName } from '../src/lib/categoryUtils.ts';
 import { activePhoneNumbers, scrubRetiredNumbersInProse } from '../src/lib/phones.ts';
+import { MEDIA_COVERAGE } from '../src/lib/mediaCoverage.mjs';
+import { suppressExpiredDatesInSummary, suppressExpiredDatesInTagline, suppressExpiredFaqAnswer, suppressExpiredSchedule } from '../src/lib/suppressExpiredDates.ts';
 
 const CANONICAL_DOMAIN = 'https://gibs.com.ng';
 const DIST_DIR = path.resolve(process.env.GIBS_DIST_DIR || 'dist');
@@ -17,63 +19,6 @@ const CLEAN_TEMPLATE_PATH = path.join(tmpdir(), 'gibs-master-template.html');
  * data.ts category verbatim, so published output is byte-identical to the
  * verified catalogue. data.ts is never edited. */
 const APPLY_CATEGORY_CORRECTIONS = process.env.APPLY_CATEGORY_CORRECTIONS === 'true';
-
-/* Programme schedules in src/lib/data.ts reference 2026 calendar sessions.
-   As of November 2026, all 2026 dates have passed. Suppress expired schedule
-   information in generated shells without modifying the protected catalogue.
-   Replace with an enquiry message. */
-const EXPIRED_SCHEDULE_MESSAGE = 'Contact GIBS for the current programme schedule.';
-const EXPIRED_FAQ_MESSAGE = 'Contact GIBS for the current programme schedule and dates.';
-
-function suppressExpiredSchedule(schedule) {
-  if (!schedule) return schedule;
-  return EXPIRED_SCHEDULE_MESSAGE;
-}
-
-function suppressExpiredFaqAnswer(answer) {
-  if (!answer) return answer;
-  if (/2026 calendar sessions/.test(answer)) {
-    return EXPIRED_FAQ_MESSAGE;
-  }
-  // Foreign programme FAQs: "The programme takes place in [place] on the confirmed dates: [dates]."
-  if (/confirmed dates:.*/.test(answer)) {
-    return EXPIRED_FAQ_MESSAGE;
-  }
-  return answer;
-}
-
-/* Suppress expired 2026 schedule dates from programme summaries used in
- * meta descriptions, Open Graph descriptions, Twitter descriptions, and
- * Course JSON-LD. All programme summaries in data.ts end with a date
- * schedule that has passed as of November 2026. Remove only the date
- * schedule, preserving the accurate programme name, audience, duration,
- * and description. Handles both " Scheduled across ...:" and " Dates: ..."
- * patterns. */
-function suppressExpiredDatesInSummary(text) {
-  if (!text) return text;
-  // Remove expired schedule: " Scheduled across [locations] and regional hubs: [dates]."
-  let result = text.replace(/\s+Scheduled across.*$/, '');
-  // Remove expired schedule: " Dates: [dates]." (foreign programmes)
-  result = result.replace(/\s+Dates:.*$/, '');
-  // Clean up double periods left behind (e.g. "Dept.." → "Dept.")
-  result = result.replace(/\.\./g, '.');
-  return result.trim();
-}
-
-/* Suppress expired 2026 schedule dates from programme taglines used in
- * PageHero intros. Taglines end with " · [dates]." which has passed. */
-function suppressExpiredDatesInTagline(text) {
-  if (!text) return text;
-  const dotIndex = text.lastIndexOf('\u00b7');
-  if (dotIndex > 0) {
-    const afterDot = text.slice(dotIndex + 1).trim();
-    // Check if after · contains date patterns
-    if (/\d[\u2013\-]\d/.test(afterDot) || /2026/.test(afterDot)) {
-      return text.slice(0, dotIndex).trim();
-    }
-  }
-  return text;
-}
 
 /* Vite build manifest (dist/manifest.json) maps source modules to their
  * emitted chunk file. Loaded in run() so every static shell can emit a
@@ -368,6 +313,68 @@ function extractInstitutionalString(instContent, key) {
   return m ? decodeJsonString(m[1]) : null;
 }
 
+function extractCampusLocations() {
+  const source = fs.readFileSync('src/lib/data.ts', 'utf8');
+  const match = source.match(/export const CAMPUS_LOCATIONS\s*:\s*CampusLocation\[\]\s*=\s*\[/);
+  if (!match) throw new Error('Could not find CAMPUS_LOCATIONS in data.ts');
+  let i = match.index + match[0].length;
+  let arrayDepth = 1;
+  let quote = null;
+  let escaped = false;
+  let body = '';
+  while (i < source.length && arrayDepth > 0) {
+    const ch = source[i++];
+    if (quote) {
+      body += ch;
+      if (escaped) escaped = false;
+      else if (ch === '\\') escaped = true;
+      else if (ch === quote) quote = null;
+      continue;
+    }
+    if (ch === '"' || ch === "'" || ch === '`') quote = ch;
+    if (ch === '[') arrayDepth++;
+    if (ch === ']') {
+      arrayDepth--;
+      if (arrayDepth === 0) break;
+    }
+    body += ch;
+  }
+
+  const records = [];
+  let current = '';
+  let objectDepth = 0;
+  let nestedArrayDepth = 0;
+  quote = null;
+  escaped = false;
+  for (const ch of body) {
+    if (quote) {
+      current += ch;
+      if (escaped) escaped = false;
+      else if (ch === '\\') escaped = true;
+      else if (ch === quote) quote = null;
+      continue;
+    }
+    if (ch === '"' || ch === "'" || ch === '`') quote = ch;
+    if (ch === '{') objectDepth++;
+    if (ch === '}') objectDepth--;
+    if (ch === '[') nestedArrayDepth++;
+    if (ch === ']') nestedArrayDepth--;
+    if (ch === ',' && objectDepth === 0 && nestedArrayDepth === 0) {
+      if (current.trim()) records.push(current.trim());
+      current = '';
+    } else current += ch;
+  }
+  if (current.trim()) records.push(current.trim());
+
+  return records.map((record) => ({
+    id: extractInstitutionalString(record, 'id'),
+    name: extractInstitutionalString(record, 'name'),
+    address: extractInstitutionalString(record, 'address'),
+    academicFacilities: extractInstitutionalString(record, 'academicFacilities'),
+    highlights: extractInstitutionalArray(record, 'highlights'),
+  }));
+}
+
 function escapeHtml(text) {
   return text
     .replace(/&/g, '&amp;')
@@ -487,7 +494,7 @@ function getOrgSchema(inst) {
     "slogan": inst.slogan,
     "url": CANONICAL_DOMAIN,
     "logo": `${CANONICAL_DOMAIN}/images/gibs-logo.webp`,
-    "description": "Goshen International Business School Limited (RC 1178333) is an accredited executive education and capacity-building institution offering 113 local programmes across Ilorin, Abuja, and Ibafo, and 22 foreign executive programmes across Kigali, Dubai, London, and Houston.",
+    "description": "Goshen International Business School Limited (CAC RC 1178333) offers professional development and executive training programmes in Nigeria and international destinations listed in its programme catalogue.",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": inst.postalAddress,
@@ -717,7 +724,8 @@ function extractInstitutionalData() {
 
 const PRIMARY_INSTITUTIONAL_ROUTES = [
   { path: '/programmes', label: '2026 Training Calendar (135 Programmes)' },
-  { path: '/about', label: 'About Us — Mission, Governance & Accreditations' },
+  { path: '/about', label: 'About Us — Mission, Governance & Legal Registration' },
+  { path: MEDIA_COVERAGE.path, label: MEDIA_COVERAGE.pageTitle },
   { path: '/contact', label: 'Contact & Training Registry' },
   { path: '/locations/ilorin', label: 'Ilorin Training Headquarters' },
   { path: '/locations/abuja', label: 'Abuja Executive Training Centre' },
@@ -761,6 +769,7 @@ function generateLlmsTxt(inst, allProgrammes, contentLayer) {
   const progApproved = Object.values(contentLayer.programmes || {}).filter((c) => c.status === 'approved').length;
   const catPending = Object.values(contentLayer.categories || {}).filter((c) => c.status === 'pending-verification').length;
   const catApproved = Object.values(contentLayer.categories || {}).filter((c) => c.status === 'approved').length;
+  const catAuthored = Object.keys(contentLayer.categories || {}).length;
   const categoryLinks = categories
     .map((cat, idx) => {
       const slug = categoryToSlug(cat);
@@ -773,42 +782,43 @@ function generateLlmsTxt(inst, allProgrammes, contentLayer) {
 
   return `# Goshen International Business School (GIBS)
 
-> ${inst.positioningStatement || 'Goshen International Business School Limited (GIBS) is a premier Nigerian business school and executive education institution offering accredited professional development, executive management programmes, and institutional training.'}
+> ${inst.positioningStatement || 'Goshen International Business School Limited (GIBS) is a Nigerian executive training and capacity-building institution offering professional development and executive management programmes.'}
 
 ## Institutional Metadata & Governance
 - Legal Name: ${inst.legalName}
 - Short Name: GIBS
 - CAC Registration: RC 1178333
+- Incorporation Date: 17 March 2014
 - Slogan: ${inst.slogan}
 - Website: ${CANONICAL_DOMAIN}
 - Postal Address: ${inst.postalAddress}
 - Primary Phone Numbers: ${activePhones.join(', ')}
 - Email: ${inst.emails.join(', ')}
-- Technical Partner: ${inst.technicalPartner}
-- Accreditations: ${inst.accreditations.join(', ')}
-- Overseas Executive Hubs: ${inst.overseasHubs.filter((h) => /Kigali|Dubai|London|Houston/.test(h)).join(', ')}
-- Domestic Training Centres: Ilorin, Abuja, Lagos, Ibafo
+- Corporate registration: ${inst.accreditations.find((a) => a.startsWith('Corporate Affairs Commission')) || 'details available from GIBS'}
+- Overseas Executive Hubs: Kigali (Rwanda), Dubai (UAE), London (UK), Houston (USA)
+- Domestic Training Centres: Ilorin, Abuja, Ibafo
 
 ## 2026 Training Programme Catalogue
 - Total Canonical Programmes: ${allProgrammes.length}
-- Local Open Programmes: ${localCount} programmes (5-day intensive onsite courses in Ilorin, Abuja, Lagos, Ibafo)
+- Local Open Programmes: ${localCount} programmes (5-day intensive onsite courses in Ilorin, Abuja, Ibafo)
 - Foreign Executive Programmes: ${foreignCount} programmes (Kigali, Dubai, London, Houston)
 - Local Tuition Fees: ₦300,000 to ₦800,000 NGN
 - Foreign Tuition Fees: $4,800 USD to $9,500 USD / £4,800 GBP
 
 ## Programme Content & Curriculum Architecture
 - Canonical 2026 Catalogue: ${allProgrammes.length} programmes across ${categories.length} industry categories
-- Category introductions with topic-specific curricula: ${catApproved} of ${categories.length} categories approved (${catPending} pending institutional verification)
-- Supplementary content layer: ${Object.keys(contentLayer.programmes || {}).length} per-programme records (${progApproved} approved, ${progPending} pending verification) and ${Object.keys(contentLayer.categories || {}).length} category-page introductions (${catApproved} approved, ${catPending} pending verification)
-- Verified catalogue metadata: Every programme specifies official course code, category, destination, duration, 2026 calendar sessions, tuition fee, and target executive audience
-- Quality gate policy: Unverified claims are strictly barred; pages render verified catalogue values and approved syllabus content only
+- Category introductions: ${catAuthored} authored; ${catPending} pending curriculum and approval verification; ${catApproved} approved
+- Supplementary content layer: ${Object.keys(contentLayer.programmes || {}).length} per-programme records (${progApproved} approved, ${progPending} pending verification) and ${catAuthored} category introductions (${catPending} pending verification)
+- Catalogue fields include programme code, category, destination, duration, published schedule, tuition fee, and target audience; GIBS should confirm current details before enrolment
+- Publication policy: supplementary curriculum copy is published only after explicit approval; current dates and terms should be confirmed with GIBS
 
 ## Programme Categories & Specialisations
 ${categoryLinks}
 
 ## Key Institutional Routes & Physical Centres
 - 2026 Training Calendar (Full Catalogue): ${CANONICAL_DOMAIN}/programmes
-- About Us (Mission, Governance & Accreditations): ${CANONICAL_DOMAIN}/about
+- About Us (Mission, Governance & Legal Registration): ${CANONICAL_DOMAIN}/about
+- News & Media: ${CANONICAL_DOMAIN}${MEDIA_COVERAGE.path}
 - Admissions & Enquiry Desk: ${CANONICAL_DOMAIN}/admissions
 - Contact & Campus Registry: ${CANONICAL_DOMAIN}/contact
 - Ilorin Headquarters: ${CANONICAL_DOMAIN}/locations/ilorin
@@ -819,10 +829,14 @@ ${categoryLinks}
 - GIBS Programme Assistant: ${CANONICAL_DOMAIN}/concierge
 - Privacy Policy: ${CANONICAL_DOMAIN}/privacy-policy
 - XML Sitemap: ${CANONICAL_DOMAIN}/sitemap.xml
+
+## Historical Context
+- Previous international training centres included Florida (USA), Amsterdam (Netherlands), and South Africa; current active hubs are Kigali, Dubai, London, and Houston.
+- Lagos is used as an ad-hoc training venue; no permanent centre is maintained there.
 `;
 }
 
-function generateStaticBody(route, programme, contentByCode, inst, allProgrammes) {
+function generateStaticBody(route, programme, contentByCode, inst, allProgrammes, location = null) {
   const catMatch = route.match(/^\/programmes\/category\/(.+)$/);
   const progMatch = route.match(/^\/programmes\/(.+)$/);
 
@@ -832,13 +846,30 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
     const vision = escapeHtml(inst.vision || '');
     const instNav = generateInstitutionalNav();
     const catNav = generateCategoryNav(allProgrammes);
+    const mediaCoverage = `<section aria-labelledby="gibs-news-heading"><h2 id="gibs-news-heading">GIBS in the News</h2><article><p><strong>${escapeHtml(MEDIA_COVERAGE.publication)}</strong> &middot; ${escapeHtml(MEDIA_COVERAGE.publicationDate)}</p><h3>${escapeHtml(MEDIA_COVERAGE.headline)}</h3><p>${escapeHtml(MEDIA_COVERAGE.summary)}</p><p><a href="${MEDIA_COVERAGE.path}">News &amp; Media</a> &middot; <a href="${escapeHtml(MEDIA_COVERAGE.originalUrl)}" target="_blank" rel="noopener noreferrer">Read Original Publication</a></p></article></section>`;
     return `<main>
       <h1>Goshen International Business School (GIBS)</h1>
       <p>${positioning}</p>
       <p><strong>Mission:</strong> ${mission}</p>
       <p><strong>Vision:</strong> ${vision}</p>
+      ${mediaCoverage}
       ${instNav}
       ${catNav}
+    </main>`;
+  }
+
+  if (route === MEDIA_COVERAGE.path) {
+    return `<main>
+      <h1>${escapeHtml(MEDIA_COVERAGE.pageTitle)}</h1>
+      <p>${escapeHtml(MEDIA_COVERAGE.pageDescription)}</p>
+      <article>
+        <p><strong>${escapeHtml(MEDIA_COVERAGE.publication)}</strong> &middot; ${escapeHtml(MEDIA_COVERAGE.publicationDate)}</p>
+        <h2>${escapeHtml(MEDIA_COVERAGE.headline)}</h2>
+        <p>${escapeHtml(MEDIA_COVERAGE.summary)}</p>
+        <p>${escapeHtml(MEDIA_COVERAGE.ceoStatement)}</p>
+        <p><strong>Original source:</strong> ${escapeHtml(MEDIA_COVERAGE.publication)}</p>
+        <p><a href="${escapeHtml(MEDIA_COVERAGE.originalUrl)}" target="_blank" rel="noopener noreferrer">Read Original Publication</a></p>
+      </article>
     </main>`;
   }
 
@@ -850,7 +881,10 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
     const principles = inst.guidingPrinciples.map((p) => `<li>${escapeHtml(p)}</li>`).join('');
     const values = inst.coreValues.map((v) => `<li>${escapeHtml(v)}</li>`).join('');
     const focusAreas = inst.strategicFocusAreas.map((a) => `<li>${escapeHtml(a)}</li>`).join('');
-    const accreds = inst.accreditations.map((a) => `<li>${escapeHtml(a)}</li>`).join('');
+    const accreds = inst.accreditations
+      .filter((a) => a.startsWith('Corporate Affairs Commission'))
+      .map((a) => `<li>${escapeHtml(a)}</li>`)
+      .join('');
     return `<main>
       <h1>About GIBS — Goshen International Business School</h1>
       <p>${positioning}</p>
@@ -865,8 +899,12 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
       <ul>${values}</ul>
       <h2>Strategic Focus Areas</h2>
       <ul>${focusAreas}</ul>
-      <h2>Accreditations</h2>
+      <h2>Recognitions & Certifications</h2>
       <ul>${accreds}</ul>
+      <p class="mt-4 text-[13.5px] text-ivory/70 max-w-prose">
+        GIBS is an executive training and capacity-building institution. Its certificates are institution-issued completion certificates for professional development programmes. Corporate registration with the CAC establishes legal personality only and does not confer degree-awarding authority. Specific recognitions should be verified directly with the respective agencies.
+      </p>
+      <p><a href="${MEDIA_COVERAGE.path}">GIBS in the News &amp; Media</a></p>
     </main>`;
   }
 
@@ -909,7 +947,6 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
       .filter((h) => /Kigali|Dubai|London|Houston/.test(h))
       .map((h) => `<li>${escapeHtml(h)}</li>`)
       .join('');
-    const partner = escapeHtml(inst.technicalPartner || '');
     const foreignProgrammes = (allProgrammes || []).filter((p) => p.destination !== 'Local');
     const foreignLinks = foreignProgrammes
       .map(
@@ -920,10 +957,9 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
     const enquiryHref = '/contact?type=' + encodeURIComponent('Foreign Training Programmes (Kigali, Dubai, London, Houston)');
     return `<main>
       <h1>Foreign Executive Training | GIBS</h1>
-      <p>${escapeHtml(inst.positioningStatement || 'GIBS offers executive training programmes across global hubs in Kigali, Dubai, London, and Houston.')} The foreign executive portfolio is delivered in partnership with ${escapeHtml(inst.technicalPartner || '')}; each of the ${foreignProgrammes.length} programmes below links to its schedule and fee.</p>
+      <p>${escapeHtml(inst.positioningStatement || 'GIBS offers executive training programmes across global hubs in Kigali, Dubai, London, and Houston.')} The foreign executive portfolio is delivered across Kigali, Dubai, London, and Houston; each of the ${foreignProgrammes.length} programmes below links to its schedule and fee.</p>
       <h2>Overseas Training Hubs</h2>
       <ul>${hubs}</ul>
-      <p><strong>Technical Partner:</strong> ${partner}</p>
       <h2>Foreign Executive Programmes (${foreignProgrammes.length})</h2>
       <p>Each programme below links to its full detail shell (duration, schedule, fee and target audience):</p>
       <ul>${foreignLinks}</ul>
@@ -959,24 +995,10 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
     </main>`;
   }
 
-  if (route === '/locations/ilorin') {
+  if (route.startsWith('/locations/') && location) {
     return `<main>
-      <h1>Ilorin Training Headquarters | Goshen International Business School</h1>
-      <p>The primary administrative and executive training headquarters of Goshen International Business School (GIBS), located in Upper Gaa-Akanbi, Ilorin, Kwara State. Features 12 modern lecture rooms, a 100-seat multi-purpose hall, executive guest accommodation, and sports grounds.</p>
-    </main>`;
-  }
-
-  if (route === '/locations/abuja') {
-    return `<main>
-      <h1>Abuja Executive Training Centre | Goshen International Business School</h1>
-      <p>Purpose-built executive training facility in FHA Lugbe, Airport Road, Abuja. Strategically positioned for Federal Ministries, Departments, Agencies (MDAs), and corporate organisations across the Federal Capital Territory.</p>
-    </main>`;
-  }
-
-  if (route === '/locations/ibafo') {
-    return `<main>
-      <h1>Ibafo Training Centre | Goshen International Business School</h1>
-      <p>Executive training centre situated at KM 36 on the Lagos-Ibadan Expressway, serving corporate and public-sector organisations across Lagos, Ogun, and the South-West commercial corridor with dedicated seminar and syndicate rooms.</p>
+      <h1>${escapeHtml(location.title)}</h1>
+      <p>${escapeHtml(location.desc)} Address: ${escapeHtml(location.address)} Facilities listed in GIBS catalogue: ${escapeHtml(location.academicFacilities)}</p>
     </main>`;
   }
 
@@ -1180,6 +1202,7 @@ function moduleSuffixForRoute(route) {
     case '/admissions': return ['pages/Admissions.tsx'];
     case '/contact': return ['pages/Contact.tsx'];
     case '/concierge': return ['pages/ConciergePage.tsx'];
+    case MEDIA_COVERAGE.path: return ['pages/NewsMedia.tsx'];
     default: return [];
   }
 }
@@ -1431,7 +1454,8 @@ routes.push(...programmeRoutes);
     // 2. Institutional
     const instRoutes = [
       { path: '/programmes', title: '2026 Training Calendar (135 Programmes) | Goshen International Business School', desc: 'Complete 2026 GIBS Training Calendar: 113 Local Open Programmes and 22 Foreign Executive Programmes.' },
-      { path: '/about', title: 'About Us | Goshen International Business School (RC 1178333)', desc: 'Learn about our mission, vision, governing council, accreditations, and training centres.' },
+      { path: '/about', title: 'About Us | Goshen International Business School (RC 1178333)', desc: 'Learn about our mission, vision, governing council, legal registration, and training centres.' },
+      { path: MEDIA_COVERAGE.path, title: `${MEDIA_COVERAGE.pageTitle} | Goshen International Business School`, desc: MEDIA_COVERAGE.pageDescription },
       { path: '/contact', title: 'Contact Us | Goshen International Business School', desc: 'Get in touch with GIBS for programme registration, in-plant training, and campus visits.' },
       { path: '/admissions', title: 'Programme Enquiries — Goshen International Business School', desc: 'The GIBS programme enquiry process: browse the 2026 calendar, make an enquiry, and GIBS handles the rest.' },
       { path: '/executive-education', title: 'Foreign Executive Training | Goshen International Business School', desc: 'Global training hubs in Kigali, Dubai, London and Houston.' },
@@ -1448,50 +1472,53 @@ routes.push(...programmeRoutes);
         { name: r.title.split('|')[0].trim(), url: `${CANONICAL_DOMAIN}${r.path}` }
       ]);
       const webPageJson = getWebPageSchema({ title: boundedTitle, description: r.desc, url: `${CANONICAL_DOMAIN}${r.path}` });
-      const combinedJsonLd = `[${breadcrumbsJson}, ${webPageJson}]`;
+      const newsArticleJson = r.path === MEDIA_COVERAGE.path
+        ? JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'NewsArticle',
+            headline: MEDIA_COVERAGE.headline,
+            description: `${MEDIA_COVERAGE.summary} ${MEDIA_COVERAGE.ceoStatement}`,
+            url: `${CANONICAL_DOMAIN}${MEDIA_COVERAGE.path}`,
+            mainEntityOfPage: { '@type': 'WebPage', '@id': `${CANONICAL_DOMAIN}${MEDIA_COVERAGE.path}` },
+            isBasedOn: MEDIA_COVERAGE.originalUrl,
+            citation: MEDIA_COVERAGE.originalUrl,
+            sourceOrganization: { '@type': 'Organization', name: MEDIA_COVERAGE.publication },
+            publisher: { '@type': 'Organization', name: 'Goshen International Business School Limited', url: CANONICAL_DOMAIN },
+            inLanguage: 'en',
+          })
+        : null;
+      const combinedJsonLd = newsArticleJson
+        ? `[${breadcrumbsJson}, ${webPageJson}, ${newsArticleJson}]`
+        : `[${breadcrumbsJson}, ${webPageJson}]`;
       const shellHtml = generateShell(masterHtml, r.path, { title: boundedTitle, description: r.desc }, generateStaticBody(r.path, null, contentByCode, inst, programmes), combinedJsonLd);
       writeShell(r.path, shellHtml);
     }
 
     // 2.5. Dedicated Physical Locations
-    const locationRoutes = [
-      {
-        path: '/locations/ilorin',
-        slug: 'ilorin',
-        name: 'Ilorin Training Headquarters',
-        shortName: 'Ilorin Headquarters',
-        title: 'Ilorin Training Headquarters | Goshen International Business School',
-        desc: 'Official training headquarters of Goshen International Business School (GIBS) in Ilorin, Kwara State. Features 12 lecture rooms, 100-seat hall, and lodge.',
-        address: 'No 81, Olorunsogo Street, Off Agbabiaka Road, Upper Gaa - Akanbi',
-        city: 'Ilorin',
-        state: 'Kwara State',
-        telephone: '+2348160010401'
-      },
-      {
-        path: '/locations/abuja',
-        slug: 'abuja',
-        name: 'Abuja Executive Training Centre',
-        shortName: 'Abuja Centre',
-        title: 'Abuja Executive Training Centre | Goshen International Business School',
-        desc: 'Executive training centre for Goshen International Business School (GIBS) in Lugbe, Airport Road, Abuja. Features 2 conference halls and 7 lecture rooms.',
-        address: 'Plot 194, Lugbe 1 Layout, Near Okay Centre, Direct Behind Rainoil filling station, FHA Lugbe, Airport Road',
-        city: 'Abuja',
-        state: 'Federal Capital Territory',
-        telephone: '+2348160010401'
-      },
-      {
-        path: '/locations/ibafo',
-        slug: 'ibafo',
-        name: 'Ibafo Training Centre',
-        shortName: 'Ibafo Centre',
-        title: 'Ibafo Training Centre | Goshen International Business School',
-        desc: 'GIBS executive training centre at KM 36 Lagos-Ibadan Expressway, Ibafo, Ogun State. Features executive conference hall, lecture halls, and syndicate rooms.',
-        address: 'KM 36, Lagos - Ibadan Express Road, Adjacent Dap-Mude Hotel, Behind World Oil Station',
-        city: 'Ibafo',
-        state: 'Ogun State',
-        telephone: '+2348160010401'
-      }
-    ];
+    const locationRouteDetails = {
+      'ilorin-hq': { slug: 'ilorin', shortName: 'Ilorin Headquarters', city: 'Ilorin', state: 'Kwara State' },
+      'abuja-center': { slug: 'abuja', shortName: 'Abuja Center', city: 'Abuja', state: 'Federal Capital Territory' },
+      'ibafo-center': { slug: 'ibafo', shortName: 'Ibafo Center', city: 'Ibafo', state: 'Ogun State' },
+    };
+    const activePhone = formatE164(activePhoneNumbers(inst.phoneNumbers)[0] || '+2348160010401');
+    const locationRoutes = extractCampusLocations().map((campus) => {
+      const details = locationRouteDetails[campus.id];
+      if (!details || !campus.name || !campus.address) throw new Error(`Incomplete campus source record: ${campus.id}`);
+      const route = `/locations/${details.slug}`;
+      const title = `${campus.name} | Goshen International Business School`;
+      const desc = `${details.shortName} of GIBS. Contact GIBS to confirm current venue availability.`;
+      return {
+        path: route,
+        ...details,
+        id: campus.id,
+        name: campus.name,
+        title,
+        desc,
+        address: campus.address,
+        academicFacilities: campus.academicFacilities || 'Contact GIBS for current facility details.',
+        telephone: activePhone,
+      };
+    });
 
     for (const loc of locationRoutes) {
       routes.push({ path: loc.path, meta: { title: loc.title, description: loc.desc } });
@@ -1504,7 +1531,7 @@ routes.push(...programmeRoutes);
       const webPageJson = getWebPageSchema({ title: loc.title, description: loc.desc, url: `${CANONICAL_DOMAIN}${loc.path}` });
       const locSchema = getLocationSchema(loc);
       const combinedJsonLd = `[${locSchema}, ${breadcrumbsJson}, ${webPageJson}]`;
-      const shellHtml = generateShell(masterHtml, loc.path, { title: loc.title, description: loc.desc }, generateStaticBody(loc.path, null, contentByCode, inst, programmes), combinedJsonLd);
+      const shellHtml = generateShell(masterHtml, loc.path, { title: loc.title, description: loc.desc }, generateStaticBody(loc.path, null, contentByCode, inst, programmes, loc), combinedJsonLd);
       writeShell(loc.path, shellHtml);
     }
 
@@ -1560,14 +1587,8 @@ routes.push(...programmeRoutes);
     fs.mkdirSync(wellKnownDir, { recursive: true });
     fs.writeFileSync(path.join(wellKnownDir, 'llms.txt'), llmsContent);
 
-    // Also persist in public/ directory so it stays in source control and Vite build
-    const publicDir = path.resolve('public');
-    if (fs.existsSync(publicDir)) {
-      fs.writeFileSync(path.join(publicDir, 'llms.txt'), llmsContent);
-      const publicWellKnown = path.join(publicDir, '.well-known');
-      fs.mkdirSync(publicWellKnown, { recursive: true });
-      fs.writeFileSync(path.join(publicWellKnown, 'llms.txt'), llmsContent);
-    }
+    // Generated discovery documents belong to the build output. Never rewrite
+    // tracked public/ inputs during an ordinary build.
 
     // 6. Inject homepage-specific hero image preload into master shell (dist/index.html)
     // Preloads the exact responsive image selected by src/sections/Hero.tsx without leaking to other routes.

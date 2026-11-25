@@ -8,7 +8,7 @@ import { getProgramme, relatedProgrammes } from "../lib/data";
 import type { Programme } from "../types/data";
 import { approvedContent, resolveRenderedCategory } from "../lib/programme-content";
 import { scrubRetiredNumbersInProse } from "../lib/phones";
-import { suppressExpiredSchedule } from "../lib/suppressExpiredDates";
+import { suppressExpiredDatesInSummary, suppressExpiredDatesInTagline, suppressExpiredSchedule } from "../lib/suppressExpiredDates";
 import { useSeo } from "../lib/router";
 import { Reveal } from "../components/motion";
 import NotFound from "./NotFound";
@@ -44,37 +44,6 @@ function FactCard({ label, value, valueClass = "text-ink" }: { label: string; va
       <h3 className={`display-serif mt-3 text-lg tabular-nums ${valueClass}`}>{value}</h3>
     </div>
   );
-}
-
-/* Suppress expired 2026 schedule dates from programme summaries and taglines
-   used in meta descriptions, Open Graph descriptions, Twitter descriptions,
-   visible page content, and PageHero intros. All programme summaries in
-   data.ts end with a date schedule ("… Scheduled across GIBS training
-   centres and regional hubs: March 2–6 (Ibafo), April 13–17 (Ilorin),
-   Sept 7–11 (Abuja).") that has passed as of November 2026. Remove only
-   the date schedule, preserving the accurate programme name, audience,
-   duration, and description. */
-function suppressExpiredDatesInSummary(text: string | undefined | null): string {
-  if (!text) return '';
-  let result = text!.replace(/\s+Scheduled across.*$/, '');
-  // Remove expired schedule: " Dates: [dates]." (foreign programmes)
-  result = result!.replace(/\s+Dates:.*$/, '');
-  // Clean up double periods left behind (e.g. "Dept.." → "Dept.")
-  result = result.replace(/\.\./g, '.');
-  return result.trim();
-}
-
-function suppressExpiredDatesInTagline(text: string | undefined | null): string {
-  if (!text) return '';
-  const dotIndex = text!.lastIndexOf('\u00b7');
-  if (dotIndex > 0) {
-    const afterDot = text!.slice(dotIndex + 1).trim();
-    // Check if after · contains date patterns
-    if (/\d[\u2013\-]\d/.test(afterDot) || /2026/.test(afterDot)) {
-      return text!.slice(0, dotIndex).trim();
-    }
-  }
-  return text.trim();
 }
 
 export default function ProgrammeDetail({ slug }: { slug: string }) {
@@ -280,8 +249,7 @@ export default function ProgrammeDetail({ slug }: { slug: string }) {
                     expert lectures, and live institutional problem-solving.
                   </p>
                   <p>
-                    Delivered in strict accordance with the standards of the Centre For Management
-                    Development (CMD) and the Industrial Training Fund (ITF).
+                    Delivered in accordance with GIBS quality standards.
                   </p>
                 </div>
               </div>

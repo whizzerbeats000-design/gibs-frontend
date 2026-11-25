@@ -68,7 +68,7 @@ test("a local campus hub question reaches the campus locations guidance", async 
   ]) {
     const reply = await getConciergeReply(question);
 
-    assert.match(reply.text, /Ilorin Main HQ/i);
+    assert.match(reply.text, /Ilorin Headquarters \(Main HQ\)/i);
     assert.doesNotMatch(reply.text, /Foreign Executive Training Programmes/i);
   }
 });
@@ -154,7 +154,7 @@ test("new question correctly resets and replaces stale context", async () => {
     { role: "concierge", text: "Here are leadership programmes..." },
   ];
   const reply = await getConciergeReply("Where is your Ilorin office?", history);
-  assert.match(reply.text, /Ilorin Main HQ/i);
+  assert.match(reply.text, /Ilorin Headquarters \(Main HQ\)/i);
   assert.doesNotMatch(reply.text, /leadership/i);
 });
 
@@ -217,7 +217,7 @@ test("location questions for all GIBS cities return the campus reply without con
   // and Ibafo, with no prior conversation so the case cannot lean on context.
   for (const city of ["Ilorin", "Abuja", "Ibafo"]) {
     const reply = await getConciergeReply(`Where is your ${city} office?`, []);
-    assert.match(reply.text, /Ilorin Main HQ/i, `${city}: must return the campus-locations reply`);
+    assert.match(reply.text, /Ilorin Headquarters \(Main HQ\)/i, `${city}: must return the campus-locations reply`);
     assert.doesNotMatch(
       reply.text,
       /closest matches from programme/i,
@@ -248,7 +248,7 @@ test("a programme query that names a GIBS city still returns programme recommend
   );
   assert.doesNotMatch(
     reply.text,
-    /Ilorin Main HQ/i,
+    /Ilorin Headquarters \(Main HQ\)/i,
     "must not be hijacked to the campus-address reply"
   );
 });

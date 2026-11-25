@@ -2,68 +2,33 @@ import { PageHero } from "../components/PageHero";
 import { BtnLink, ClosingQuiet } from "../components/ui";
 import { Reveal } from "../components/motion";
 import { useSeo } from "../lib/router";
-import { PROGRAMMES } from "../lib/data";
+import { CAMPUS_LOCATIONS, INSTITUTIONAL_DATA, PROGRAMMES } from "../lib/data";
+import { activePhoneNumbers } from "../lib/phones";
 import { MapPinIcon } from "../components/icons";
 import { gibsResponsiveImage } from "../lib/gibsResponsiveImages";
 
 export type LocationSlug = "ilorin" | "abuja" | "ibafo";
 
 interface LocationConfig {
-  id: string;
   slug: LocationSlug;
-  name: string;
   shortName: string;
   eyebrow: string;
   title: string;
   italic: string;
   heroImage: string;
   heroImageAlt: string;
-  intro: string;
-  address: string;
-  postal?: string;
-  city: string;
-  state: string;
-  telephone: string;
-  email: string;
-  highlights: string[];
-  academicFacilities: string;
-  recreationalFacilities?: string;
-  facilityDescription: string;
-  capacityNote: string;
   galleryImages: { src: string; alt: string; caption: string }[];
 }
 
 const LOCATION_DATA: Record<LocationSlug, LocationConfig> = {
   ilorin: {
-    id: "ilorin-hq",
     slug: "ilorin",
-    name: "Ilorin Training Headquarters",
     shortName: "Ilorin Headquarters",
-    eyebrow: "Permanent Headquarters · Kwara State",
+    eyebrow: "Training Location · Kwara State",
     title: "Ilorin Training",
     italic: "Headquarters.",
     heroImage: "/images/gibs-hq-architecture-edited-branded.webp",
     heroImageAlt: "Goshen International Business School headquarters architecture and signage in Ilorin",
-    intro: "The primary administrative and executive training headquarters of Goshen International Business School (GIBS), located in Upper Gaa-Akanbi, Ilorin. Features 12 modern lecture rooms, a 100-seat multi-purpose hall, executive guest accommodation, and comprehensive sports grounds.",
-    address: "No 81, Olorunsogo Street, Off Agbabiaka Road, Upper Gaa - Akanbi, Ilorin, Kwara State, Nigeria",
-    postal: "P.O. Box 63, Ilorin General Post Office, Kwara State",
-    city: "Ilorin",
-    state: "Kwara State",
-    telephone: "+2348160010401",
-    email: "info@gibs.com.ng",
-    highlights: [
-      "12 Modern Lecture Rooms with Multimedia Integration",
-      "Comprehensive Reference Library for Executive Research",
-      "100-Person Multi-Purpose Conference Hall",
-      "20-Room Executive Guest Lodge for Residential Cohorts",
-      "Olympic-Size Lawn Tennis Court & Keep-Fit Grounds",
-      "Dedicated Transportation Fleet (16-Seater and 6-Seater Vehicles)",
-      "24/7 Dedicated Power Supply and Perimeter Security",
-    ],
-    academicFacilities: "12 Lecture Rooms, Reference Library, 100-person capacity Hall, 20-Room Executive Guest Facility",
-    recreationalFacilities: "Olympic-size Lawn Tennis court, International standard Table Tennis, Open space keep-fit grounds, 3 medium-size breakout halls, 24/7 dedicated power supply, assured security",
-    facilityDescription: "Designed for concurrent syndicate workshops, executive seminars, and plenary sessions in the 100-person multi-purpose conference hall, supported by an on-site 20-room executive guest lodge and modern reference library.",
-    capacityNote: "Plenary conference hall capacity of 100 delegates, with 12 lecture rooms supporting concurrent syndicate workshop streams.",
     galleryImages: [
       {
         src: "/images/gibs-hq-classroom-branded.webp",
@@ -83,33 +48,13 @@ const LOCATION_DATA: Record<LocationSlug, LocationConfig> = {
     ],
   },
   abuja: {
-    id: "abuja-center",
     slug: "abuja",
-    name: "Abuja Executive Training Centre",
-    shortName: "Abuja Centre",
-    eyebrow: "Federal Capital Territory Center",
+    shortName: "Abuja Center",
+    eyebrow: "Training Location · Federal Capital Territory",
     title: "Abuja Executive",
     italic: "Training Centre.",
     heroImage: "/images/gibs-abuja-architecture-branded.webp",
     heroImageAlt: "GIBS Abuja executive training facility in FHA Lugbe",
-    intro: "Purpose-built executive training facility in FHA Lugbe, Airport Road, Abuja. Strategically positioned for Federal Ministries, Departments, Agencies (MDAs), and corporate organisations across the Federal Capital Territory.",
-    address: "Plot 194, Lugbe 1 Layout, Near Okay Centre, Direct Behind Rainoil filling station, FHA Lugbe, Airport Road, Abuja",
-    postal: "FHA Lugbe, Airport Road, Abuja, FCT",
-    city: "Abuja",
-    state: "Federal Capital Territory",
-    telephone: "+2348160010401",
-    email: "info@gibs.com.ng",
-    highlights: [
-      "2 Large Conference Halls (100-Person Capacity Each)",
-      "7 Air-Conditioned Executive Lecture Rooms",
-      "2 Dedicated Syndicate & Syndicate Breakout Rooms",
-      "3-Room Executive Guest Facility",
-      "2 Standby Heavy-Duty Power Generating Sets",
-      "18 Modern Restrooms and Secure On-Site Parking",
-    ],
-    academicFacilities: "2 Halls (100-person capacity each), 7 Lecture Rooms, 2 Administrative offices, 2 Syndicate rooms, 3-Room guest facility",
-    facilityDescription: "Configured for executive seminars, concurrent syndicate groups, and conference sessions across two 100-person capacity halls and dedicated breakout rooms.",
-    capacityNote: "Two conference halls with 100-person capacity each (up to 200 delegates total across both halls), supplemented by 7 lecture rooms and 2 breakout syndicate rooms.",
     galleryImages: [
       {
         src: "/images/gibs-abuja-office-branded.webp",
@@ -124,32 +69,13 @@ const LOCATION_DATA: Record<LocationSlug, LocationConfig> = {
     ],
   },
   ibafo: {
-    id: "ibafo-center",
     slug: "ibafo",
-    name: "Ibafo Training Centre",
-    shortName: "Ibafo Centre",
-    eyebrow: "Lagos-Ibadan Corridor Center · Ogun State",
+    shortName: "Ibafo Center",
+    eyebrow: "Training Location · Ogun State",
     title: "Ibafo Training",
     italic: "Centre.",
     heroImage: "/images/gibs-ibafo-architecture-branded.webp",
     heroImageAlt: "GIBS Ibafo training facility along Lagos-Ibadan Expressway",
-    intro: "Situated at KM 36 on the Lagos-Ibadan Expressway, serving corporate and public-sector organisations across Lagos, Ogun, and the South-West commercial corridor with dedicated seminar and syndicate rooms.",
-    address: "KM 36, Lagos - Ibadan Express Road, Adjacent Dap-Mude Hotel, Behind World Oil Station, Ibafo, Ogun State, Nigeria",
-    postal: "KM 36 Lagos-Ibadan Expressway, Ibafo, Ogun State",
-    city: "Ibafo",
-    state: "Ogun State",
-    telephone: "+2348160010401",
-    email: "info@gibs.com.ng",
-    highlights: [
-      "1 Main Executive Conference Hall",
-      "4 Air-Conditioned Lecture Rooms",
-      "4 Syndicate & Breakout Rooms",
-      "Strategic Lagos-Ibadan Expressway Corridor Access",
-      "Dedicated Standby Generator Power",
-    ],
-    academicFacilities: "1 Hall, 4 Lecture Rooms, 4 Syndicate Rooms",
-    facilityDescription: "Purpose-built for corporate seminars, intensive management retreats, and syndicate breakout sessions serving organisations along the Lagos-Ibadan industrial corridor.",
-    capacityNote: "Executive conference hall and 4 lecture rooms supplemented by 4 dedicated breakout syndicate rooms. Specific seating arrangements are configured per session upon enquiry.",
     galleryImages: [
       {
         src: "/images/gibs-ibafo-front-gate-branded.webp",
@@ -161,11 +87,27 @@ const LOCATION_DATA: Record<LocationSlug, LocationConfig> = {
 };
 
 export default function LocationDetail({ locationId }: { locationId: LocationSlug }) {
-  const config = LOCATION_DATA[locationId] || LOCATION_DATA.ilorin;
+  const visualConfig = LOCATION_DATA[locationId];
+  const campusId = locationId === "ilorin" ? "ilorin-hq" : locationId === "abuja" ? "abuja-center" : "ibafo-center";
+  const campus = CAMPUS_LOCATIONS.find((item) => item.id === campusId);
+  if (!campus) throw new Error(`Missing campus catalogue entry for ${locationId}`);
+  const telephone = activePhoneNumbers(INSTITUTIONAL_DATA.phoneNumbers)[0] || "+2348160010401";
+  const config = {
+    ...visualConfig,
+    name: campus.name,
+    address: campus.address,
+    academicFacilities: campus.academicFacilities,
+    recreationalFacilities: campus.recreationalFacilities,
+    highlights: campus.highlights,
+    intro: `Training location listed in GIBS catalogue at ${campus.address}. Contact GIBS to confirm current venue access and arrangements.`,
+    facilityDescription: "Contact GIBS to confirm current room setup, services, and availability.",
+    capacityNote: campus.academicFacilities,
+    telephone,
+  };
 
   useSeo({
     title: `${config.name} | Goshen International Business School`,
-    description: `${config.shortName} of Goshen International Business School (GIBS). Located at ${config.address}. Verified executive capacity-building facilities, lecture halls, and delegate amenities.`,
+    description: `${config.shortName} of GIBS. Contact GIBS to confirm current venue availability.`,
   });
 
   // Filter programmes scheduled at this campus
@@ -195,7 +137,7 @@ export default function LocationDetail({ locationId }: { locationId: LocationSlu
         <div className="container-x section-y grid gap-12 lg:grid-cols-12">
           <div className="min-w-0 lg:col-span-7">
             <Reveal>
-              <p className="eyebrow">Verified Capacity</p>
+              <p className="eyebrow">Venue Information</p>
               <h2 className="type-h2 mt-4 text-ink">
                 Academic &amp; Training <em className="italic text-forest-700">Facilities.</em>
               </h2>
@@ -236,19 +178,13 @@ export default function LocationDetail({ locationId }: { locationId: LocationSlu
                 </div>
                 <h3 className="type-h3 mt-3 text-ink break-words">{config.name}</h3>
                 <p className="type-body mt-3 text-ink/80 break-words">{config.address}</p>
-                {config.postal && (
-                  <p className="type-caption mt-2 text-muted break-words">
-                    <strong>Postal Reference:</strong> {config.postal}
-                  </p>
-                )}
-
                 <div className="mt-6 border-t border-line/70 pt-4">
                   <p className="font-mono text-xs uppercase tracking-wider text-muted">Institutional Registry</p>
                   <p className="type-body mt-1 text-ink font-medium break-words">
                     Goshen International Business School Limited (RC 1178333)
                   </p>
                   <p className="type-caption text-ink/70 break-words">
-                    Accredited by Centre for Management Development (CMD) · ITF &amp; NSITF Compliant
+                    Company registration is not an educational accreditation. Please contact GIBS for current recognition details.
                   </p>
                 </div>
 
@@ -273,9 +209,9 @@ export default function LocationDetail({ locationId }: { locationId: LocationSlu
             {/* Campus Capacity Metric */}
             <Reveal delay={0.15}>
               <div className="mt-6 rounded-panel border border-forest-600/20 bg-forest-50/50 p-5">
-                <p className="font-mono text-xs font-semibold uppercase tracking-wider text-forest-800">Operational Capacity</p>
+                <p className="font-mono text-xs font-semibold uppercase tracking-wider text-forest-800">Reported Venue Configuration</p>
                 <p className="type-caption mt-1 text-ink/85 break-words">
-                  {config.capacityNote}
+                  {config.capacityNote} Contact GIBS to confirm current availability and room setup.
                 </p>
               </div>
             </Reveal>
@@ -293,7 +229,7 @@ export default function LocationDetail({ locationId }: { locationId: LocationSlu
                 Facility <em className="italic text-forest-700">Photographs.</em>
               </h2>
               <p className="type-body mt-2 max-w-2xl text-ink/75">
-                Verified images of the training rooms, administration offices, and delegate facilities at our {config.shortName}.
+                Images of training rooms, administration offices, and delegate facilities at our {config.shortName}.
               </p>
             </Reveal>
 

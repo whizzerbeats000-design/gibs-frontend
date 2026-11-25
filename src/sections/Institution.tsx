@@ -14,8 +14,8 @@ const PERSPECTIVES = [
     v: "Foreign executive programmes run in Kigali, Dubai, London and Houston.",
   },
   {
-    k: "Technical partner",
-    v: "Pacific Institute of Technology, Georgia, United States.",
+    k: "International hubs",
+    v: "Kigali (Rwanda), Dubai (UAE), London (UK), Houston (USA).",
   },
 ];
 

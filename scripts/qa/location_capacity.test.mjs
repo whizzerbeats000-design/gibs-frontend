@@ -2,11 +2,12 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import { resolve, join } from "node:path";
+import { CAMPUS_LOCATIONS } from "../../src/lib/data.ts";
 
 const ROOT = resolve(process.cwd());
 const LOCATION_DETAIL_PATH = join(ROOT, "src/pages/LocationDetail.tsx");
 const SEO_GEN_PATH = join(ROOT, "scripts/seo-gen.mjs");
-const DIST_DIR = join(ROOT, "dist");
+const DIST_DIR = resolve(ROOT, process.env.GIBS_DIST_DIR || "dist");
 
 test("LocationDetail.tsx does not import or render unverified CAMPUS_CAPACITY", () => {
   const content = readFileSync(LOCATION_DETAIL_PATH, "utf8");
@@ -63,34 +64,25 @@ test("LocationDetail.tsx enforces arithmetic consistency for class and delegate 
   );
 });
 
-test("LocationDetail.tsx defines verified, non-contradictory capacity notes for all 3 centres", () => {
+test("LocationDetail derives all institutional location facts from the protected campus catalogue", () => {
   const content = readFileSync(LOCATION_DETAIL_PATH, "utf8");
+  assert.match(content, /CAMPUS_LOCATIONS\.find/);
+  assert.match(content, /campus\.academicFacilities/);
+  assert.match(content, /highlights: campus\.highlights/);
+  assert.match(content, /recreationalFacilities: campus\.recreationalFacilities/);
 
-  // Ilorin: hall is 100-person capacity
-  assert.match(
-    content,
-    /ilorin[\s\S]*?100-person(?:\s*capacity)?\s*(?:Multi-Purpose|conference)?\s*hall/i,
-    "Ilorin must reference its verified 100-person capacity hall"
-  );
+  const presentation = content.slice(content.indexOf("const LOCATION_DATA"), content.indexOf("export default function LocationDetail"));
+  assert.doesNotMatch(presentation, /100-person|capacity each|Lecture Rooms|Olorunsogo Street|Plot 194|Lagos - Ibadan/);
 
-  // Abuja: 2 halls of 100 each (up to 200 total)
-  assert.match(
-    content,
-    /abuja[\s\S]*?100-person\s*capacity\s*each/i,
-    "Abuja must state 100-person capacity each"
+  assert.deepEqual(
+    CAMPUS_LOCATIONS.map((campus) => campus.id),
+    ["ilorin-hq", "abuja-center", "ibafo-center"],
+    "the canonical campus catalogue must contain the three routed locations"
   );
-
-  // Ibafo: has 4 lecture rooms and does not claim 6 classes
-  assert.match(
-    content,
-    /ibafo[\s\S]*?4\s*(?:Executive\s*)?Lecture\s*Rooms/i,
-    "Ibafo must list 4 lecture rooms"
-  );
-  assert.equal(
-    /ibafo[\s\S]*?6\s*classes/i.test(content),
-    false,
-    "Ibafo cannot claim 6 classes because it only has 4 lecture rooms"
-  );
+  for (const campus of CAMPUS_LOCATIONS) {
+    assert.ok(campus.address, `${campus.id} has a catalogue address`);
+    assert.ok(campus.academicFacilities, `${campus.id} has catalogue facility details`);
+  }
 });
 
 test("scripts/seo-gen.mjs has no contradictory capacity statements in static bodies", () => {

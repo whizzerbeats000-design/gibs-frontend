@@ -10,7 +10,7 @@ const COMMITMENTS = [
   },
   {
     title: "Registered, and answerable",
-    body: "Incorporated in 2014 with the Corporate Affairs Commission (RC 1178333), and registered with the Centre for Management Development, the Industrial Training Fund and NSTIF.",
+    body: "Incorporated in 2014 with the Corporate Affairs Commission (RC 1178333). Additional recognitions should be verified directly with the respective agencies.",
   },
   {
     title: "A catalogue with real range",

@@ -10,7 +10,7 @@ const TOPICS = [
   { title: "Programme Enquiries", body: "Programme selection, enrolment process, published fee schedules, and registration details." },
   { title: "Executive Education", body: "Overseas training hubs (Kigali, Dubai, London, Houston) and customized in-plant workshops." },
   { title: "Training Locations", body: "Ilorin Headquarters, Abuja Center, Ibafo (Ogun State) Center, and off-campus domestic venues." },
-  { title: "Institutional Team", body: "Governing Council, 20 Advisors and subject matter experts, and Pacific Institute of Technology technical partnership." },
+  { title: "Institutional Team", body: "Governing Council, 20 Advisors and subject matter experts." },
 ];
 
 export default function ConciergePage() {

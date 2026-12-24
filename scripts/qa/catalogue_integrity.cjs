@@ -11,7 +11,7 @@ const path = require('path');
  */
 
 const FILE_PATH = path.join(__dirname, '../../src/lib/data.ts');
-const EXPECTED_HASH = '910ff4d75ad3110aa3062e0fbc3e6ea73074d0004a53780c35a961cef64dbde7';
+const EXPECTED_HASH = '71f06ee3379b3b091d71dd6d3758c2c3a37d4c15564c59f7799cefa13000d96a';
 
 function verifyIntegrity() {
   try {

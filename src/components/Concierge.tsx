@@ -51,7 +51,7 @@ type Message = {
 const WELCOME: Message = {
   id: 0,
   role: "concierge",
-  text: "Welcome to GIBS AI. I can help with 2026 programmes, foreign training hubs, training locations, and programme enquiries. What would you like to explore?",
+  text: "Welcome to GIBS AI. I can help with 2027 programmes, foreign training hubs, training locations, and programme enquiries. What would you like to explore?",
 };
 
 const STORAGE_KEY = "gibs-concierge-v2";
@@ -395,7 +395,6 @@ export function ConciergeLauncher({ suppressed = false }: { suppressed?: boolean
         hidden && "pointer-events-none opacity-0"
       )}
     >
-      <span className="h-2 w-2 shrink-0 rounded-full bg-gold-300" aria-hidden="true" />
       <ChatIcon className="h-4.5 w-4.5" />
       <span className="hidden sm:inline">GIBS AI</span>
     </button>

@@ -12,7 +12,6 @@ const STEPS_RENDER = ADMISSIONS_STEPS.map((step) =>
 export default function AdmissionsTeaser() {
   return (
     <section id="subscription" className="relative overflow-hidden bg-forest-800 text-ivory">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(90%_120%_at_88%_-20%,rgba(235,211,117,0.16),transparent_50%)]" aria-hidden="true" />
       <div className="container-x relative section-y">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
@@ -53,7 +52,7 @@ export default function AdmissionsTeaser() {
               ))}
             </ol>
             <div className="mt-7">
-              <DataNote light label="2026 Calendar Open">
+              <DataNote light label="2027 Calendar Open">
                 Active &amp; upcoming quarterly cohorts and custom in-plant workshops are accepting enquiries.
               </DataNote>
             </div>

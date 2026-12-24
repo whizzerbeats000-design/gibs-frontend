@@ -113,14 +113,14 @@ export function Header({
 
         {/* Desktop nav — primary bar plus an Explore disclosure carrying
             the secondary destinations, so no public section is lost at wider breakpoints. */}
-        <nav aria-label="Primary" className="hidden items-center gap-6 lg:flex xl:gap-7">
+        <nav aria-label="Primary" className="hidden items-center gap-4 lg:flex xl:gap-3">
           {CORE_NAV.map((link) => (
             <Link
               key={link.to}
               to={link.to}
               aria-current={isActive(link.to) ? "page" : undefined}
               className={cn(
-                "relative py-2 text-[13.5px] font-semibold tracking-[-0.01em] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-forest-600 focus-visible:outline-offset-4 rounded-xs",
+                "relative whitespace-nowrap py-2 text-[13.5px] font-semibold tracking-[-0.01em] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-forest-600 focus-visible:outline-offset-4 rounded-xs",
                 isActive(link.to) ? "text-forest-700" : "text-ink/75 hover:text-forest-700"
               )}
             >
@@ -290,7 +290,7 @@ export function MobileNav({
                   <em className="text-forest-600">Goshen.</em>
                 </h2>
                 <p className="mt-5 max-w-md text-[14px] leading-[1.55] text-muted">
-                  Explore the 2026 Training Calendar of 113 Local and 22 Foreign
+                  Explore the 2027 Training Calendar of 130 Local and 22 Foreign
                   Executive Programmes, or ask the Programme Assistant to guide you.
                 </p>
 

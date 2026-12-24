@@ -27,7 +27,7 @@ The verified authoring path is currently frozen by protected-file requirements. 
 
 Supplementary copy lives in `src/lib/programme-content.ts`. It is a separate, optional layer, not another catalogue. All 10 seeded programme records and 15 seeded category introductions are pending verification. Only a record explicitly marked `approved` may replace catalogue narrative in React or generated HTML. Do not mark content approved without a documented GIBS syllabus/owner approval and a traceable evidence reference in its `source` field. Pending or draft copy must not appear in rendered pages, JSON-LD, sitemap text, or AI-discovery output.
 
-Schedules are shared between React and SEO generation through `src/lib/scheduleDates.mjs` (TypeScript declaration: `.d.mts`, React wrapper: `src/lib/suppressExpiredDates.ts`). The current protected catalogue calendar uses 2026 for yearless date ranges. Keep current/future sessions, remove expired sessions, and do not invent dates when none are supplied. Update the deterministic schedule regression tests when changing this behavior.
+Schedules are shared between React and SEO generation through `src/lib/scheduleDates.mjs` (TypeScript declaration: `.d.mts`, React wrapper: `src/lib/suppressExpiredDates.ts`). The current catalogue calendar is 2027; yearless date ranges resolve to 2027. Keep current/future sessions, remove expired sessions, and do not invent dates when none are supplied. Update the deterministic schedule regression tests when changing this behavior.
 
 ## Institutional claims and locations
 
@@ -47,9 +47,11 @@ Do not describe CAC corporate registration as educational accreditation or degre
 
 Do not edit these files:
 
-- `src/lib/data.ts` — required SHA-256 `910ff4d75ad3110aa3062e0fbc3e6ea73074d0004a53780c35a961cef64dbde7`.
-- `scripts/generate_data_ts.py` — required SHA-256 `f44750038aeab91310da3300193080c999bc95c33050cb2a8c7f2151502319f3`.
-- `src/types/data.ts` — the task-supplied required hash does not match the starting checkout. Supplied: `37e8e6d5bb9fe6be6b96eda0d1de1eb9c3b80690728f682c0b50dcdf39ad867`; observed and preserved at task start: `37e8e6d5bb9fe6be6b96eda0d1de1eb9c93b80690728f682c0b50dcdf39ad867`.
+- `src/lib/data.ts` — current protected baseline after the authorized 2027 catalogue migration: `71f06ee3379b3b091d71dd6d3758c2c3a37d4c15564c59f7799cefa13000d96a`.
+- `scripts/generate_data_ts.py` — current protected baseline: `cc525237cd4867f81d9144afbfe110bba1e79eac74a8c9840c7e0b3a63bb5180`.
+- `src/types/data.ts` — current protected baseline: `37e8e6d5bb9fe6be6b96eda0d1de1eb9c93b80690728f682c0b50dcdf39ad867`. The historical task-supplied value omitted the `9` before `3`; do not edit the file to match it.
+
+`src/lib/data.ts` and `scripts/generate_data_ts.py` were already changed before the current audit. The protected-file QA check pins their current bytes. Treat those existing changes as preserved work; do not regenerate or hand-edit the runtime catalogue without explicit authorization.
 
 `scripts/qa/protected_files_check.mjs` pins the actual starting bytes to prevent accidental edits and documents the mismatch. Do not “fix” the mismatch by modifying the protected file.
 

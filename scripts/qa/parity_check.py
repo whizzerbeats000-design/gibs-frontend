@@ -39,8 +39,8 @@ from _programme_source import (  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent.parent
 
-EXPECTED_TOTAL = 135
-EXPECTED_DESTINATIONS = {"Local": 113, "Kigali": 8, "Dubai": 5, "London": 4,
+EXPECTED_TOTAL = 152
+EXPECTED_DESTINATIONS = {"Local": 130, "Kigali": 8, "Dubai": 5, "London": 4,
                          "Houston": 5}
 EXPECTED_CATEGORIES = 15
 # int-houston-3 / -4 / -5 publish a feeNotes string that overrides the formatted
@@ -129,10 +129,11 @@ def check_source_invariants(snapshot: dict) -> list[dict]:
     title_counts = Counter(p["title"] for p in programmes)
     repeated = {t: c for t, c in title_counts.items() if c > 1}
     extra = sum(c - 1 for c in repeated.values())
-    # 7 titles are shared; one is delivered at three hubs (Kigali, London,
-    # Houston) and six at two, giving 8 extra records in total.
+    # 8 titles are shared; "Capacity Building Workshop on ICT Literacy and
+    # Security Awareness" runs at three foreign hubs, seven at two, giving
+    # 9 extra records in total.
     check("duplicated titles are preserved, not deduplicated",
-          len(repeated) == 7 and extra == 8,
+          len(repeated) == 8 and extra == 9,
           f"{len(repeated)} titles shared by {extra} extra records")
 
     check("destination names match the seeded set",
@@ -150,8 +151,8 @@ def check_source_invariants(snapshot: dict) -> list[dict]:
           f"exceptions: {mismatch}")
 
     secondary = sorted(p["id"] for p in programmes if p.get("feeSecondary") is not None)
-    check("secondary fee tiers are the known two",
-          secondary == ["int-houston-3", "int-houston-4"],
+    check("secondary fee tiers are the known three",
+          secondary == ["int-houston-3", "int-houston-4", "int-houston-5"],
           f"{secondary}")
 
     start_dupes = [p["id"] for p in programmes

@@ -4,11 +4,11 @@ import { FaqAccordion } from "../components/cards";
 import { ProgrammeNav, type ProgrammeSection } from "../components/ProgrammeNav";
 import { CheckIcon, ArrowUpRight, ArrowLeft, Diamond } from "../components/icons";
 import { Link } from "../lib/router";
-import { getProgramme, relatedProgrammes } from "../lib/data";
+import { getProgramme, relatedProgrammes, PROGRAMMES } from "../lib/data";
 import type { Programme } from "../types/data";
 import { approvedContent, resolveRenderedCategory } from "../lib/programme-content";
 import { scrubRetiredNumbersInProse } from "../lib/phones";
-import { suppressExpiredDatesInSummary, suppressExpiredDatesInTagline, suppressExpiredSchedule } from "../lib/suppressExpiredDates";
+import { suppressExpiredDatesInSummary, suppressExpiredDatesInTagline, suppressExpiredFaqAnswer, suppressExpiredSchedule } from "../lib/suppressExpiredDates";
 import { useSeo } from "../lib/router";
 import { Reveal } from "../components/motion";
 import NotFound from "./NotFound";
@@ -56,7 +56,7 @@ export default function ProgrammeDetail({ slug }: { slug: string }) {
 
   if (!programme) return <NotFound />;
 
-  /* Suppress expired 2026 dates from the summary used in meta description
+  /* Suppress expired dates from the summary used in meta description
    * and visible page content. Both static shell and React render must agree. */
   const resolvedSummary = suppressExpiredDatesInSummary(content?.summary ?? programme.summary ?? '');
   const resolvedTagline = suppressExpiredDatesInTagline(programme.tagline ?? '');
@@ -84,7 +84,7 @@ export default function ProgrammeDetail({ slug }: { slug: string }) {
         title={programme.title}
         intro={content?.intro ?? resolvedTagline ?? resolvedSummary}
         breadcrumbs={[
-          { label: "2026 Calendar", to: "/programmes" },
+          { label: "2027 Calendar", to: "/programmes" },
           { label: programme.code },
         ]}
         meta={
@@ -289,13 +289,7 @@ export default function ProgrammeDetail({ slug }: { slug: string }) {
             <FaqAccordion
               items={faqs.map((faq) => ({
                 ...faq,
-                a: scrubRetiredNumbersInProse(
-                  faq.a.includes("2026 calendar sessions")
-                    ? "Contact GIBS for the current programme schedule and dates."
-                    : faq.a.includes("confirmed dates:")
-                    ? "Contact GIBS for the current programme schedule and dates."
-                    : faq.a,
-                ),
+                a: scrubRetiredNumbersInProse(suppressExpiredFaqAnswer(faq.a)),
               }))}
             />
           </div>
@@ -339,7 +333,7 @@ export default function ProgrammeDetail({ slug }: { slug: string }) {
               className="group inline-flex items-center gap-2 text-sm font-bold text-gold-300"
             >
               <ArrowLeft className="h-4 w-4 transition-transform duration-300 group-hover:-translate-x-1" />
-              View full calendar (135)
+              View full calendar ({PROGRAMMES.length})
             </Link>
           </div>
           <div className="mt-10 grid gap-px overflow-hidden border rule-light sm:grid-cols-3">

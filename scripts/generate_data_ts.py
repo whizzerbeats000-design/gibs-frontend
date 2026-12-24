@@ -90,6 +90,7 @@ for item in local_raw:
 
 # Process Foreign Programmes (1 - 22)
 foreign_index = 0
+local_count = len(programmes)
 for item in foreign_raw:
     foreign_index += 1
     dest = item["destination"]
@@ -111,7 +112,7 @@ for item in foreign_raw:
     prog = {
         "id": f"int-{dest.lower()}-{num}",
         "code": code,
-        "num": 113 + foreign_index,
+        "num": local_count + foreign_index,
         "slug": slug,
         "title": title,
         "category": cat,

@@ -1,6 +1,6 @@
 /** Shared schedule date handling for React and the static SEO generator.
  * Catalogue date lists without an explicit year use the published calendar
- * year (2026). A date range is current through its final day, UTC inclusive.
+ * year (2027). A date range is current through its final day, UTC inclusive.
  */
 const MONTHS = new Map([
   ...["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
@@ -16,7 +16,7 @@ function monthIndex(value) {
   return MONTHS.get(value.toLowerCase().replace(/\.$/, "").replace(/^sept$/, "sep"));
 }
 
-export function findScheduleRanges(value, defaultYear = 2026) {
+export function findScheduleRanges(value, defaultYear = 2027) {
   if (typeof value !== "string" || !value.trim()) return [];
   const ranges = [];
   DATE_RANGE.lastIndex = 0;

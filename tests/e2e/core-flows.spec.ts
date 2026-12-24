@@ -31,6 +31,43 @@ test.describe('Core User Journeys', () => {
     await expect(page.locator('h1')).toContainText('Programmes');
   });
 
+  test('homepage interactive guide omits the welcome card and retains enquiry actions', async ({ page }) => {
+    await page.goto('/');
+    const guideHeading = page.getByRole('heading', { name: /The digital programme guide/ });
+    const guide = guideHeading.locator('xpath=ancestor::section');
+
+    await expect(guideHeading).toBeVisible();
+    await expect(guide.getByText(/answers questions directly about the 2027 programme catalogue/)).toBeVisible();
+    await expect(guide.getByRole('button', { name: 'Open GIBS AI' })).toBeVisible();
+    await expect(guide.getByRole('link', { name: 'GIBS AI page' })).toBeVisible();
+    await expect(guide.locator('figure')).toHaveCount(0);
+    await expect(guide.getByText('DIGITAL PROGRAMME ASSISTANT', { exact: true })).toHaveCount(0);
+    await expect(guide.getByText('Welcome to GIBS AI. How can we help?', { exact: true })).toHaveCount(0);
+    await expect(guide.getByText('PROGRAMME AND ENQUIRY GUIDE', { exact: true })).toHaveCount(0);
+    await expect(page.locator('#subscription').getByRole('heading', { name: 'How to enquire' })).toBeVisible();
+  });
+
+  test('homepage local and foreign catalogue rows hide IDs and open matching details', async ({ page }) => {
+    await page.goto('/');
+    const catalogue = page.locator('#programmes');
+    const groups = ['Local Programmes', 'Foreign Executive Programmes'];
+
+    for (const groupName of groups) {
+      const group = catalogue.getByRole('heading', { name: groupName }).locator('xpath=..');
+      await expect(group.getByText(/GIBS-(LOC|FOR)-\d{3}/)).toHaveCount(0);
+      const programmeLink = group.getByRole('link').first();
+      const title = (await programmeLink.locator('.card-title').textContent())?.trim();
+      const href = await programmeLink.getAttribute('href');
+      expect(title).toBeTruthy();
+      expect(href).toMatch(/^#\/programmes\/(course|foreign)-/);
+
+      await programmeLink.click();
+      await expect(page).toHaveURL(new RegExp(`${href}$`));
+      await expect(page.getByRole('heading', { level: 1, name: title })).toBeVisible();
+      await page.goto('/');
+    }
+  });
+
   test('Privacy Policy is directly reachable and keyboard-accessible from the footer', async ({ page }) => {
     await page.goto('/');
     const policyLink = page.getByRole('link', { name: 'Privacy Policy' });
@@ -59,12 +96,12 @@ test.describe('Core User Journeys', () => {
     await page.getByRole('link', { name: 'Explore programmes' }).first().click();
     await expect(page.locator('h1')).toContainText('Programmes');
 
-    await expect(page).toHaveTitle('2026 Training Calendar (135 Programmes) — GIBS');
+    await expect(page).toHaveTitle('2027 Training Calendar (152 Programmes) — GIBS');
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://gibs.com.ng/programmes');
     await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', 'https://gibs.com.ng/programmes');
-    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', '2026 Training Calendar (135 Programmes) — GIBS');
-    await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute('content', '2026 Training Calendar (135 Programmes) — GIBS');
-    await expect(page.locator('meta[name="twitter:description"]')).toHaveAttribute('content', 'Complete 2026 GIBS Training Calendar: 113 Local Open Programmes and 22 Foreign Executive Programmes in Kigali, Dubai, London, and Houston.');
+    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', '2027 Training Calendar (152 Programmes) — GIBS');
+    await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute('content', '2027 Training Calendar (152 Programmes) — GIBS');
+    await expect(page.locator('meta[name="twitter:description"]')).toHaveAttribute('content', 'Complete 2027 GIBS Training Calendar: 130 Local Open Programmes and 22 Foreign Executive Programmes in Kigali, Dubai, London, and Houston.');
   });
 
   test('keyboard focus reveals interactive content inside a pending scroll reveal', async ({ page }) => {

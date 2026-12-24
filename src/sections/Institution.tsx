@@ -47,7 +47,6 @@ export default function GlobalPerspective() {
 
         {/* Statement half */}
         <div className="relative flex items-center lg:col-span-6">
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(100%_80%_at_100%_0%,rgba(235,211,117,0.1),transparent_55%)]" />
           <div className="w-full px-6 py-20 sm:px-12 sm:py-24 lg:px-16">
             <Reveal>
               <p className="eyebrow-light">Global Perspective</p>

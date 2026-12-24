@@ -62,9 +62,9 @@ const UNPUBLISHED_MARKERS = ['"pending-verification"', '"draft"'];
 const PENDING_CATEGORY_CORRECTIONS = {
   'GIBS-LOC-005': { from: 'Accounting and Financial Management', to: 'General Administration and Management' },
   'GIBS-LOC-035': { from: 'Telecom & Utilities Regulation',     to: 'General Administration and Management' },
-  'GIBS-LOC-039': { from: 'Consumer Protection & Utilities',     to: 'Telecom & Utilities Regulation' },
-  'GIBS-LOC-043': { from: 'Consumer Protection & Utilities',     to: 'Information Technology Workshops' },
-  'GIBS-LOC-044': { from: 'Consumer Protection & Utilities',     to: 'Information Technology Workshops' },
+  'GIBS-LOC-039': { from: 'Telecom & Utilities Regulation',     to: 'Telecom & Utilities Regulation' },
+  'GIBS-LOC-043': { from: 'Telecom & Utilities Regulation',     to: 'Information Technology Workshops' },
+  'GIBS-LOC-044': { from: 'Telecom & Utilities Regulation',     to: 'Information Technology Workshops' },
   'GIBS-LOC-076': { from: 'Power & Energy Sector',               to: 'Oil & Gas Sector' },
   'GIBS-LOC-077': { from: 'Power & Energy Sector',               to: 'Environmental Sustainability & Management' },
   'GIBS-LOC-083': { from: 'Power & Energy Sector',               to: 'General Administration and Management' },
@@ -438,7 +438,7 @@ function main() {
 
   // --- INFORMATIONAL baseline report (does not block) ---
   console.log('\nBaseline (data.ts, byte-locked) findings—reported, not failures:');
-  console.log('  · distinct outcome sets among 135 programmes: ' + duplicateOutcomeSets + ' (audit: 2 shared sets)');
+  console.log('  · distinct outcome sets among ' + recs.length + ' programmes: ' + duplicateOutcomeSets + ' (audit: 2 shared sets)');
   console.log('  · templated summary pattern in catalogue: ' + templateSummaries + ' / ' + recs.length);
   console.log('  · pending category corrections (approval-gated, not applied to data.ts): ' +
     Object.keys(PENDING_CATEGORY_CORRECTIONS).length);

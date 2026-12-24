@@ -10,19 +10,26 @@ import {
   type Programme,
 } from "../lib/data";
 
-/*
- * The curated homepage selection, resolved to real programme records.
- *
- * `HOME_PROGRAMME_BANDS` is the four editorial bands this section has always
- * drawn from — three local, one covering the four foreign hubs — each a list of
- * slugs. Flattening and resolving them keeps the selection canonical: titles,
- * codes and destinations come straight from PROGRAMMES, and partitioning on
- * `destination` yields the twelve local and four foreign programmes with no
- * slug hard-coded here. Group totals are read from the derived LOCAL/FOREIGN
- * arrays the catalogue pages use, so the copy cannot drift from PROGRAMMES.
- */
-const SELECTED_PROGRAMMES = HOME_PROGRAMME_BANDS.flatMap((band) => band.slugs)
+/* Keep the three authored local highlight bands. The old foreign band points
+ * at positional catalogue records, which now resolve mostly to local courses.
+ * Foreign highlights instead come from the existing runtime catalogue, one
+ * record for each destination, so destination grouping cannot drift with array
+ * ordering and no programme facts are duplicated here. */
+const LOCAL_BAND_SLUGS = HOME_PROGRAMME_BANDS
+  .filter((band) => band.band !== "Foreign Executive Training Hubs")
+  .flatMap((band) => band.slugs);
+
+const SELECTED_LOCAL_PROGRAMMES = LOCAL_BAND_SLUGS
   .map((slug) => PROGRAMMES.find((p) => p.slug === slug))
+  .filter((p): p is Programme => Boolean(p))
+  .filter((p) => p.destination === "Local");
+
+const SELECTED_FOREIGN_PROGRAMMES = [
+  ...new Set(FOREIGN_PROGRAMMES.map((programme) => programme.destination)),
+]
+  .map((destination) =>
+    FOREIGN_PROGRAMMES.find((programme) => programme.destination === destination)
+  )
   .filter((p): p is Programme => Boolean(p));
 
 const PROGRAMME_GROUPS = [
@@ -31,18 +38,18 @@ const PROGRAMME_GROUPS = [
     body: `${LOCAL_PROGRAMMES.length} programmes across Nigeria, with training locations including Ilorin, Abuja and Ibafo.`,
     cta: "View Local Programmes",
     to: "/programmes",
-    selected: SELECTED_PROGRAMMES.filter((p) => p.destination === "Local"),
+    selected: SELECTED_LOCAL_PROGRAMMES,
   },
   {
     title: "Foreign Executive Programmes",
     body: `${FOREIGN_PROGRAMMES.length} international executive programmes across Kigali, Dubai, London and Houston.`,
     cta: "View Foreign Executive Programmes",
     to: "/executive-education",
-    selected: SELECTED_PROGRAMMES.filter((p) => p.destination !== "Local"),
+    selected: SELECTED_FOREIGN_PROGRAMMES,
   },
 ];
 
-/** One row of the editorial list: real title, quiet provenance, detail link.
+/** One row of the editorial list: real title, destination where applicable, detail link.
     Sized to scan rather than to describe — the catalogue carries the copy. */
 function ProgrammeListItem({ programme }: { programme: Programme }) {
   const isForeign = programme.destination !== "Local";
@@ -53,9 +60,8 @@ function ProgrammeListItem({ programme }: { programme: Programme }) {
           <span className="card-title block wrap-anywhere group-hover:text-forest-800 group-focus-visible:text-forest-700 transition-colors">
             {programme.title}
           </span>
-          <span className="meta mt-1 block">
-            {isForeign ? `${programme.destination} Hub · ` : ""}
-            <span className="font-mono text-xs font-medium text-muted">{programme.code}</span>
+          <span className="meta mt-1 block min-h-[1.5em]">
+            {isForeign ? `${programme.destination} Hub` : null}
           </span>
         </span>
         <ArrowUpRight className="mt-1 h-4 w-4 shrink-0 text-forest-600 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-focus-visible:-translate-y-0.5 group-focus-visible:translate-x-0.5" />
@@ -75,7 +81,7 @@ export default function ProgrammeDiscovery() {
             </Reveal>
             <Reveal delay={0.08} y={28}>
               <h2 className="type-h2 mt-5 text-ink">
-                2026 Programme Catalogue
+                2027 Programme Catalogue
               </h2>
             </Reveal>
           </div>

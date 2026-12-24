@@ -723,7 +723,7 @@ function extractInstitutionalData() {
 // ----- Static Body Content Generation -----
 
 const PRIMARY_INSTITUTIONAL_ROUTES = [
-  { path: '/programmes', label: '2026 Training Calendar (135 Programmes)' },
+  { path: '/programmes', label: '2027 Training Calendar' },
   { path: '/about', label: 'About Us — Mission, Governance & Legal Registration' },
   { path: MEDIA_COVERAGE.path, label: MEDIA_COVERAGE.pageTitle },
   { path: '/contact', label: 'Contact & Training Registry' },
@@ -798,15 +798,15 @@ function generateLlmsTxt(inst, allProgrammes, contentLayer) {
 - Overseas Executive Hubs: Kigali (Rwanda), Dubai (UAE), London (UK), Houston (USA)
 - Domestic Training Centres: Ilorin, Abuja, Ibafo
 
-## 2026 Training Programme Catalogue
+## 2027 Training Programme Catalogue
 - Total Canonical Programmes: ${allProgrammes.length}
-- Local Open Programmes: ${localCount} programmes (5-day intensive onsite courses in Ilorin, Abuja, Ibafo)
+- Local Open Programmes: ${localCount} programmes with published schedules and durations that vary by course
 - Foreign Executive Programmes: ${foreignCount} programmes (Kigali, Dubai, London, Houston)
-- Local Tuition Fees: ₦300,000 to ₦800,000 NGN
+- Local Tuition Fees: ₦300,000 to ₦900,000 NGN
 - Foreign Tuition Fees: $4,800 USD to $9,500 USD / £4,800 GBP
 
 ## Programme Content & Curriculum Architecture
-- Canonical 2026 Catalogue: ${allProgrammes.length} programmes across ${categories.length} industry categories
+- Canonical 2027 Catalogue: ${allProgrammes.length} programmes across ${categories.length} industry categories
 - Category introductions: ${catAuthored} authored; ${catPending} pending curriculum and approval verification; ${catApproved} approved
 - Supplementary content layer: ${Object.keys(contentLayer.programmes || {}).length} per-programme records (${progApproved} approved, ${progPending} pending verification) and ${catAuthored} category introductions (${catPending} pending verification)
 - Catalogue fields include programme code, category, destination, duration, published schedule, tuition fee, and target audience; GIBS should confirm current details before enrolment
@@ -816,7 +816,7 @@ function generateLlmsTxt(inst, allProgrammes, contentLayer) {
 ${categoryLinks}
 
 ## Key Institutional Routes & Physical Centres
-- 2026 Training Calendar (Full Catalogue): ${CANONICAL_DOMAIN}/programmes
+- 2027 Training Calendar (Full Catalogue): ${CANONICAL_DOMAIN}/programmes
 - About Us (Mission, Governance & Legal Registration): ${CANONICAL_DOMAIN}/about
 - News & Media: ${CANONICAL_DOMAIN}${MEDIA_COVERAGE.path}
 - Admissions & Enquiry Desk: ${CANONICAL_DOMAIN}/admissions
@@ -977,14 +977,14 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
   if (route === '/gallery') {
     return `<main>
       <h1>${escapeHtml('The GIBS campus')}</h1>
-      <p>${escapeHtml('Photographs of GIBS headquarters architecture, classroom, reception and guest residence, and the Ibafo facility.')}</p>
+      <p>${escapeHtml('Photographs of GIBS facilities, training sessions and staff.')}</p>
     </main>`;
   }
 
   if (route === '/concierge') {
     return `<main>
       <h1>${escapeHtml('Find the right programme')}</h1>
-      <p>${escapeHtml('Ask about the 2026 training catalogue, overseas destinations, training locations or how to enquire.')}</p>
+      <p>${escapeHtml('Ask about the 2027 training catalogue, overseas destinations, training locations or how to enquire.')}</p>
     </main>`;
   }
 
@@ -1004,7 +1004,7 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
 
   if (route === '/programmes') {
     const desc = escapeHtml(
-      'Complete 2026 GIBS Training Calendar: 113 Local Open Programmes and 22 Foreign Executive Training Programmes in Kigali, Dubai, London, and Houston.',
+      `Complete 2027 GIBS Training Calendar: ${(allProgrammes || []).filter((p) => p.destination === 'Local').length} Local Open Programmes and ${(allProgrammes || []).filter((p) => p.destination !== 'Local').length} Foreign Executive Training Programmes in Kigali, Dubai, London, and Houston.`,
     );
     const catNav = generateCategoryNav(allProgrammes);
     const localCount = (allProgrammes || []).filter((p) => p.destination === 'Local').length;
@@ -1013,17 +1013,17 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
       .map((p) => `<li><a href="/programmes/${p.slug}">${escapeHtml(p.code)} — ${escapeHtml(p.title)}</a></li>`)
       .join('');
     return `<main>
-      <h1>2026 Training Calendar (135 Programmes) | GIBS</h1>
+      <h1>2027 Training Calendar (${allProgrammes.length} Programmes) | GIBS</h1>
       <p>${desc}</p>
       <nav aria-label="Breadcrumb">
         <ol>
           <li><a href="/">Home</a></li>
-          <li><span>2026 Training Calendar</span></li>
+          <li><span>2027 Training Calendar</span></li>
         </ol>
       </nav>
       ${catNav}
       <section>
-        <h2>2026 Programme Directory</h2>
+        <h2>2027 Programme Directory</h2>
         <p>Canonical listing of all ${allProgrammes.length} programmes: ${localCount} Local Open Training and ${foreignCount} Foreign Executive Training programmes. Each link reaches the full programme shell.</p>
         <ul>${programmeLinks}</ul>
       </section>
@@ -1453,14 +1453,14 @@ routes.push(...programmeRoutes);
 
     // 2. Institutional
     const instRoutes = [
-      { path: '/programmes', title: '2026 Training Calendar (135 Programmes) | Goshen International Business School', desc: 'Complete 2026 GIBS Training Calendar: 113 Local Open Programmes and 22 Foreign Executive Programmes.' },
+      { path: '/programmes', title: `2027 Training Calendar (${programmes.length} Programmes) | Goshen International Business School`, desc: `Complete 2027 GIBS Training Calendar: ${programmes.filter((p) => p.destination === 'Local').length} Local Open Programmes and ${programmes.filter((p) => p.destination !== 'Local').length} Foreign Executive Programmes.` },
       { path: '/about', title: 'About Us | Goshen International Business School (RC 1178333)', desc: 'Learn about our mission, vision, governing council, legal registration, and training centres.' },
       { path: MEDIA_COVERAGE.path, title: `${MEDIA_COVERAGE.pageTitle} | Goshen International Business School`, desc: MEDIA_COVERAGE.pageDescription },
       { path: '/contact', title: 'Contact Us | Goshen International Business School', desc: 'Get in touch with GIBS for programme registration, in-plant training, and campus visits.' },
-      { path: '/admissions', title: 'Programme Enquiries — Goshen International Business School', desc: 'The GIBS programme enquiry process: browse the 2026 calendar, make an enquiry, and GIBS handles the rest.' },
+      { path: '/admissions', title: 'Programme Enquiries — Goshen International Business School', desc: 'The GIBS programme enquiry process: browse the 2027 calendar, make an enquiry, and GIBS handles the rest.' },
       { path: '/executive-education', title: 'Foreign Executive Training | Goshen International Business School', desc: 'Global training hubs in Kigali, Dubai, London and Houston.' },
-      { path: '/gallery', title: 'Campus & Facility Gallery — GIBS', desc: 'Photographs of GIBS headquarters architecture, training rooms, guest residence and the Ibafo facility.' },
-      { path: '/concierge', title: 'GIBS Programme Assistant — Ask about programmes & locations', desc: 'Ask the GIBS Programme Assistant about our 135 2026 executive training programmes, overseas locations, and how to enquire.' },
+      { path: '/gallery', title: 'Campus & Facility Gallery — GIBS', desc: 'Photographs of GIBS facilities, training sessions and staff.' },
+      { path: '/concierge', title: 'GIBS Programme Assistant — Ask about programmes & locations', desc: `Ask the GIBS Programme Assistant about our ${programmes.length} 2027 executive training programmes, overseas locations, and how to enquire.` },
       { path: '/privacy-policy', title: 'Privacy Policy | Goshen International Business School', desc: 'Learn how GIBS handles your information, stores concierge history, and your data-protection rights.' },
     ];
     for (const r of instRoutes) {
@@ -1607,8 +1607,8 @@ routes.push(...programmeRoutes);
 
       // FIX: The homepage (dist/index.html) uses a different meta description source than institutional routes.
       // We must explicitly ensure its metadata is bounded.
-      const homeDesc = 'Goshen International Business School Limited — 113 Local Open Programmes and 22 Foreign Executive Training Programmes across Kigali, Dubai, London, and Houston. Registered with the Corporate Affairs Commission (CAC), RC 1178333.';
-      const homeTitle = 'GIBS 2026 Executive Training — Goshen International Business School';
+      const homeDesc = `Goshen International Business School Limited — ${programmes.filter((p) => p.destination === 'Local').length} Local Open Programmes and ${programmes.filter((p) => p.destination !== 'Local').length} Foreign Executive Training Programmes across Kigali, Dubai, London, and Houston. Registered with the Corporate Affairs Commission (CAC), RC 1178333.`;
+      const homeTitle = 'GIBS 2027 Executive Training — Goshen International Business School';
       // Explicitly set the homepage <title> to match og:title so static HTML
       // and runtime metadata are consistent. The Vite master shell's default
       // title is replaced here; useSeo() at runtime sets the same value.

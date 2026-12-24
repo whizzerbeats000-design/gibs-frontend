@@ -95,22 +95,22 @@ const newsMedia = readShell("news-media");
 
 assert.equal(
   metaValue(home, "og:title", "property"),
-  "GIBS 2026 Executive Training — Goshen International Business School",
+  "GIBS 2027 Executive Training — Goshen International Business School",
   `homepage: og:title`
 );
 assert.equal(
   metaValue(home, "twitter:title"),
-  "GIBS 2026 Executive Training — Goshen International Business School",
+  "GIBS 2027 Executive Training — Goshen International Business School",
   `homepage: twitter:title`
 );
 assert.equal(
   metaValue(home, "og:description", "property"),
-  "Goshen International Business School Limited — 113 Local Open Programmes and 22 Foreign Executive Training Programmes across Kigali, Dubai, London, and…",
+  "Goshen International Business School Limited — 130 Local Open Programmes and 22 Foreign Executive Training Programmes across Kigali, Dubai, London, and…",
   `homepage: description`
 );
 assert.equal(
   metaValue(home, "twitter:description"),
-  "Goshen International Business School Limited — 113 Local Open Programmes and 22 Foreign Executive Training Programmes across Kigali, Dubai, London, and…",
+  "Goshen International Business School Limited — 130 Local Open Programmes and 22 Foreign Executive Training Programmes across Kigali, Dubai, London, and…",
   `homepage: description`
 );
 assert.equal(canonicalValue(home), "https://gibs.com.ng/");
@@ -179,7 +179,7 @@ for (const shell of shells) {
 }
 
 
-assert.equal((readFileSync(join(distDir, "sitemap.xml"), "utf8").match(/<url>/g) ?? []).length, 163);
+assert.equal((readFileSync(join(distDir, "sitemap.xml"), "utf8").match(/<url>/g) ?? []).length, 180);
 assert.equal(titleValue(newsMedia), "News & Media | Goshen International Business School");
 assert.equal(canonicalValue(newsMedia), `${CANONICAL_DOMAIN}/news-media`);
 assert.match(newsMedia, /GIBS Trains Federal Ministry of Justice Staff on Public Service Rules/);
@@ -199,24 +199,24 @@ assert.match(readFileSync(join(distDir, "robots.txt"), "utf8"), /Sitemap:\s*http
 
 checkStaticShell("admissions", {
   title: "Programme Enquiries — Goshen International Business School",
-  description: "The GIBS programme enquiry process: browse the 2026 calendar, make an enquiry, and GIBS handles the rest.",
+  description: "The GIBS programme enquiry process: browse the 2027 calendar, make an enquiry, and GIBS handles the rest.",
   canonical: "https://gibs.com.ng/admissions",
   h1: "Enquire About a programme.",
   intro: "Discover a programme, make an enquiry, and GIBS handles the rest. Whether you are an individual professional or an organisation enquiring about staff training, our team guides you through the process.",
 });
 checkStaticShell("gallery", {
   title: "Campus & Facility Gallery — GIBS",
-  description: "Photographs of GIBS headquarters architecture, training rooms, guest residence and the Ibafo facility.",
+  description: "Photographs of GIBS facilities, training sessions and staff.",
   canonical: "https://gibs.com.ng/gallery",
   h1: "The GIBS campus",
-  intro: "Photographs of GIBS headquarters architecture, classroom, reception and guest residence, and the Ibafo facility.",
+  intro: "Photographs of GIBS facilities, training sessions and staff.",
 });
 checkStaticShell("concierge", {
   title: "GIBS Programme Assistant — Ask about programmes & locations",
-  description: "Ask the GIBS Programme Assistant about our 135 2026 executive training programmes, overseas locations, and how to enquire.",
+  description: "Ask the GIBS Programme Assistant about our 152 2027 executive training programmes, overseas locations, and how to enquire.",
   canonical: "https://gibs.com.ng/concierge",
   h1: "Find the right programme",
-  intro: "Ask about the 2026 training catalogue, overseas destinations, training locations or how to enquire.",
+  intro: "Ask about the 2027 training catalogue, overseas destinations, training locations or how to enquire.",
 });
 
 checkStaticShell("privacy-policy", {
@@ -298,7 +298,7 @@ assert.ok(telLinks >= 1, `/contact static shell must contain a tel: link (found 
 assert.ok(mailtoLinks >= 1, `/contact static shell must contain a mailto: link (found ${mailtoLinks})`);
 
 // Crawlability: the /programmes directory shell must publish a static <a> for
-// every canonical programme so crawlers can reach all 135 programme pages.
+// every canonical programme so crawlers can reach the complete programme set.
 const programmesDirShell = readShell("programmes");
 let linkedProgrammes = 0;
 for (const p of PROGRAMMES) {
@@ -450,7 +450,7 @@ console.log(`JSON-LD validation: ${jsonLdPages} pages with JSON-LD, ${coursePage
 console.log(`Unique canonicals: ${new Set(allCanonicals).size} / ${allCanonicals.length}`);
 
 if (expiredDateWarnings.length > 0) {
-  console.warn(`WARNING: ${expiredDateWarnings.length} pages may contain expired 2026 dates:`);
+  console.warn(`WARNING: ${expiredDateWarnings.length} pages may contain expired programme dates:`);
   expiredDateWarnings.forEach(w => console.warn(`  ${w}`));
 }
 
@@ -465,7 +465,7 @@ if (selfReferentialSameAsWarnings.length > 0) {
 }
 
 // --- Expired Schedule Suppression Checks ---
-// Verify that no static shell presents 2026 dates as upcoming schedule info
+// All catalogue schedules resolve to 2027; only missing/expired schedules show contact guidance.
 const programmeShells = shells.filter(s => s.route.startsWith('/programmes/course-') || s.route.startsWith('/programmes/foreign-'));
 let suppressedSchedules = 0;
 for (const shell of programmeShells) {
@@ -474,9 +474,9 @@ for (const shell of programmeShells) {
     suppressedSchedules++;
   }
 }
-console.log(`Expired schedule suppression: ${suppressedSchedules} / ${programmeShells.length} programme shells suppress expired 2026 dates`);
+console.log(`Expired schedule suppression: ${suppressedSchedules} / ${programmeShells.length} programme shells show contact guidance`);
 
-// --- Expired Date Suppression in Metadata (all 135 programme pages) ---
+// --- Expired Date Suppression in Metadata (all catalogue programme pages) ---
 // Verify no meta description, og:description, or twitter:description contains
 // a schedule range whose final day has passed. Current/future dates are valid.
 let expiredMetaDescCount = 0;
@@ -496,9 +496,9 @@ for (const shell of programmeShells) {
 assert.equal(expiredMetaDescCount, 0, `${expiredMetaDescCount} programme pages have expired dates in meta description`);
 assert.equal(expiredOgDescCount, 0, `${expiredOgDescCount} programme pages have expired dates in og:description`);
 assert.equal(expiredTwitterDescCount, 0, `${expiredTwitterDescCount} programme pages have expired dates in twitter:description`);
-console.log(`Expired date suppression in metadata: 0 / ${programmeShells.length} pages contain expired 2026 dates`);
-const decemberProgramme = readShell("programmes/course-111-organizational-design-development");
-assert.match(decemberProgramme, /Dec 7–11/);
+console.log(`Expired date suppression in metadata: 0 / ${programmeShells.length} pages contain expired schedule dates`);
+const decemberProgramme = readShell("programmes/course-65-strategies-against-cybersecurity-vulnerability-and-threats");
+assert.match(decemberProgramme, /December 6–19/);
 assert.doesNotMatch(decemberProgramme, /Contact GIBS for the current programme schedule/);
 
 // --- Homepage Metadata Consistency ---
@@ -545,7 +545,7 @@ const genContent = readFileSync(join(root, "scripts", "generate_data_ts.py"), "u
 const genSha = createHash("sha256").update(genContent).digest("hex");
 assert.equal(
   genSha,
-  "f44750038aeab91310da3300193080c999bc95c33050cb2a8c7f2151502319f3",
+  "cc525237cd4867f81d9144afbfe110bba1e79eac74a8c9840c7e0b3a63bb5180",
   "scripts/generate_data_ts.py must maintain protected SHA-256 checksum"
 );
 
@@ -554,7 +554,7 @@ const dataTsContent = readFileSync(join(root, "src", "lib", "data.ts"), "utf8");
 const catalogueSha = createHash("sha256").update(dataTsContent).digest("hex");
 assert.equal(
   catalogueSha,
-  "910ff4d75ad3110aa3062e0fbc3e6ea73074d0004a53780c35a961cef64dbde7",
+  "71f06ee3379b3b091d71dd6d3758c2c3a37d4c15564c59f7799cefa13000d96a",
   "src/lib/data.ts must maintain protected SHA-256 checksum"
 );
 

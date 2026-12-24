@@ -14,7 +14,7 @@ const COMMITMENTS = [
   },
   {
     title: "A catalogue with real range",
-    body: "The 2026 calendar carries 113 local and 22 foreign executive programmes, from two-week certificates to in-plant programmes written for a single organisation.",
+    body: "The 2027 calendar carries 130 local and 22 foreign executive programmes, from two-week courses to in-plant programmes written for a single organisation.",
   },
 ];
 

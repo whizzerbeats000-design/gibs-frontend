@@ -38,12 +38,14 @@ async function loadIndex(): Promise<SearchItem[]> {
          terminology. Transform at the render layer — data.ts is byte-locked. */
       let blurb = p.blurb;
       if (p.to === "/admissions") {
-        blurb = "Browse the 2026 calendar and make an enquiry for any programme.";
+        blurb = "Browse the 2027 calendar and make an enquiry for any programme.";
+      } else if (p.to === "/programmes") {
+        blurb = "Browse the 2027 catalogue of 130 local and 22 foreign training programmes.";
       } else if (p.to === "/concierge") {
         blurb = "Ask about programmes, locations and how to enquire.";
       }
       return {
-        title: p.to === "/admissions" ? "Programme Enquiries" : p.title,
+        title: p.to === "/admissions" ? "Programme Enquiries" : p.to === "/programmes" ? "2027 Training Calendar" : p.title,
         blurb,
         to: p.to,
         group: "Pages" as const,

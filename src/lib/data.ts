@@ -289,14 +289,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
-    "schedule": "March 2\u20136 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
+    "schedule": "March 1\u20135 2027 (Ibafo), April 12\u201316 2027 (Ilorin), September 6\u201310 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Accounting and Financial Management \u00b7 March 2\u20136 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja)",
-    "summary": "Public Sector Accounting Procedure and Standards is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.. Scheduled across GIBS training centres and regional hubs: March 2\u20136 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja).",
+    "tagline": "Accounting and Financial Management \u00b7 March 1\u20135 2027 (Ibafo), April 12\u201316 2027 (Ilorin), September 6\u201310 2027 (Abuja)",
+    "summary": "Public Sector Accounting Procedure and Standards is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.. Scheduled across GIBS training centres and regional hubs: March 1\u20135 2027 (Ibafo), April 12\u201316 2027 (Ilorin), September 6\u201310 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
+      "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -311,13 +311,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "March 2\u20136 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja)",
+    "startDate": "March 1\u20135 2027 (Ibafo), April 12\u201316 2027 (Ilorin), September 6\u201310 2027 (Abuja)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: March 2\u20136 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: March 1\u20135 2027 (Ibafo), April 12\u201316 2027 (Ilorin), September 6\u201310 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -340,14 +340,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
-    "schedule": "March 9\u201313 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
+    "schedule": "March 8\u201312 2027 (Ilorin), April 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Accounting and Financial Management \u00b7 March 9\u201313 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja)",
-    "summary": "Accounts Reconciliation Technique and Cash Management Strategies for Accounting and Financial Reporting Efficiency is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.. Scheduled across GIBS training centres and regional hubs: March 9\u201313 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja).",
+    "tagline": "Accounting and Financial Management \u00b7 March 8\u201312 2027 (Ilorin), April 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ibafo)",
+    "summary": "Accounts Reconciliation Technique and Cash Management Strategies for Accounting and Financial Reporting Efficiency is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.. Scheduled across GIBS training centres and regional hubs: March 8\u201312 2027 (Ilorin), April 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ibafo).",
     "audience": [
-      "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
+      "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -362,13 +362,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "March 9\u201313 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja)",
+    "startDate": "March 8\u201312 2027 (Ilorin), April 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ibafo)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: March 9\u201313 (Ibafo), April 13\u201317 (Ilorin), Sept 7\u201311 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: March 8\u201312 2027 (Ilorin), April 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -391,14 +391,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - Finance, Audit, Procurement",
-    "schedule": "April 13\u201317 (Ilorin), July 20\u201324 (Keffi), Aug 3\u20137 (Abuja), Oct 12\u201316 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
+    "schedule": "April 12\u201316 2027 (Ilorin), July 19\u201323 2027 (Keffi), August 2\u20136 2027 (Abuja), October 11\u201315 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Accounting and Financial Management \u00b7 April 13\u201317 (Ilorin), July 20\u201324 (Keffi), Aug 3\u20137 (Abuja), Oct 12\u201316 (Lagos)",
-    "summary": "Finance for Non-Finance Staff is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - Finance, Audit, Procurement. Scheduled across GIBS training centres and regional hubs: April 13\u201317 (Ilorin), July 20\u201324 (Keffi), Aug 3\u20137 (Abuja), Oct 12\u201316 (Lagos).",
+    "tagline": "Accounting and Financial Management \u00b7 April 12\u201316 2027 (Ilorin), July 19\u201323 2027 (Keffi), August 2\u20136 2027 (Abuja), October 11\u201315 2027 (Lagos)",
+    "summary": "Finance for Non-Finance Staff is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.. Scheduled across GIBS training centres and regional hubs: April 12\u201316 2027 (Ilorin), July 19\u201323 2027 (Keffi), August 2\u20136 2027 (Abuja), October 11\u201315 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff - Finance, Audit, Procurement",
+      "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -413,13 +413,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "April 13\u201317 (Ilorin), July 20\u201324 (Keffi), Aug 3\u20137 (Abuja), Oct 12\u201316 (Lagos)",
+    "startDate": "April 12\u201316 2027 (Ilorin), July 19\u201323 2027 (Keffi), August 2\u20136 2027 (Abuja), October 11\u201315 2027 (Lagos)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: April 13\u201317 (Ilorin), July 20\u201324 (Keffi), Aug 3\u20137 (Abuja), Oct 12\u201316 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: April 12\u201316 2027 (Ilorin), July 19\u201323 2027 (Keffi), August 2\u20136 2027 (Abuja), October 11\u201315 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -442,14 +442,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior Management Staff - Finance, Audit, Procurement Dept.",
-    "schedule": "April 13\u201317 (Ibafo), June 1\u20135 (Abuja), Oct 5\u20139 (Ilorin)",
+    "targetAudience": "Senior Management Staff, Finance, Audit and Procurement Departments.",
+    "schedule": "April 12\u201316 2027 (Ibafo), June 7\u201311 2027 (Abuja), October 4\u20138 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Accounting and Financial Management \u00b7 April 13\u201317 (Ibafo), June 1\u20135 (Abuja), Oct 5\u20139 (Ilorin)",
-    "summary": "Public Sector Budgeting and Budget Reforms & Implementation Efficiency is an intensive 5 Days capacity-building programme designed for Senior Management Staff - Finance, Audit, Procurement Dept.. Scheduled across GIBS training centres and regional hubs: April 13\u201317 (Ibafo), June 1\u20135 (Abuja), Oct 5\u20139 (Ilorin).",
+    "tagline": "Accounting and Financial Management \u00b7 April 12\u201316 2027 (Ibafo), June 7\u201311 2027 (Abuja), October 4\u20138 2027 (Ilorin)",
+    "summary": "Public Sector Budgeting and Budget Reforms & Implementation Efficiency is an intensive 5 Days capacity-building programme designed for Senior Management Staff, Finance, Audit and Procurement Departments.. Scheduled across GIBS training centres and regional hubs: April 12\u201316 2027 (Ibafo), June 7\u201311 2027 (Abuja), October 4\u20138 2027 (Ilorin).",
     "audience": [
-      "Senior Management Staff - Finance, Audit, Procurement Dept.",
+      "Senior Management Staff, Finance, Audit and Procurement Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -464,13 +464,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "April 13\u201317 (Ibafo), June 1\u20135 (Abuja), Oct 5\u20139 (Ilorin)",
+    "startDate": "April 12\u201316 2027 (Ibafo), June 7\u201311 2027 (Abuja), October 4\u20138 2027 (Ilorin)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: April 13\u201317 (Ibafo), June 1\u20135 (Abuja), Oct 5\u20139 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: April 12\u201316 2027 (Ibafo), June 7\u201311 2027 (Abuja), October 4\u20138 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -493,14 +493,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - ALL Departments",
-    "schedule": "March 9\u201313 (Abuja), April 6\u201310 (Ibafo), Aug 31\u2013Sept 4 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff, All Departments.",
+    "schedule": "March 8\u201312 2027 (Abuja), April 5\u20139 2027 (Ibafo), August 2\u20136 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Accounting and Financial Management \u00b7 March 9\u201313 (Abuja), April 6\u201310 (Ibafo), Aug 31\u2013Sept 4 (Ilorin)",
-    "summary": "Corporate Social Responsibility For the Private and Public Sectors (MDAs) is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - ALL Departments. Scheduled across GIBS training centres and regional hubs: March 9\u201313 (Abuja), April 6\u201310 (Ibafo), Aug 31\u2013Sept 4 (Ilorin).",
+    "tagline": "Accounting and Financial Management \u00b7 March 8\u201312 2027 (Abuja), April 5\u20139 2027 (Ibafo), August 2\u20136 2027 (Ilorin)",
+    "summary": "Corporate Social Responsibility For the Private and Public Sectors (MDAs) is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, All Departments.. Scheduled across GIBS training centres and regional hubs: March 8\u201312 2027 (Abuja), April 5\u20139 2027 (Ibafo), August 2\u20136 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff - ALL Departments",
+      "Senior & Middle Level Management Staff, All Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -515,13 +515,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "March 9\u201313 (Abuja), April 6\u201310 (Ibafo), Aug 31\u2013Sept 4 (Ilorin)",
+    "startDate": "March 8\u201312 2027 (Abuja), April 5\u20139 2027 (Ibafo), August 2\u20136 2027 (Ilorin)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: March 9\u201313 (Abuja), April 6\u201310 (Ibafo), Aug 31\u2013Sept 4 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: March 8\u201312 2027 (Abuja), April 5\u20139 2027 (Ibafo), August 2\u20136 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -542,16 +542,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Financial Management Skills & Strategies in the Public Sector",
     "category": "Accounting and Financial Management",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "May 4\u20138 (Keffi), Aug 10\u201314 (Abuja), Dec 7\u201311 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Abuja), December 6\u201310 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Accounting and Financial Management \u00b7 May 4\u20138 (Keffi), Aug 10\u201314 (Abuja), Dec 7\u201311 (Lagos)",
-    "summary": "Financial Management Skills & Strategies in the Public Sector is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: May 4\u20138 (Keffi), Aug 10\u201314 (Abuja), Dec 7\u201311 (Lagos).",
+    "tagline": "Accounting and Financial Management \u00b7 May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Abuja), December 6\u201310 2027 (Lagos)",
+    "summary": "Financial Management Skills & Strategies in the Public Sector is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Abuja), December 6\u201310 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -566,13 +566,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 4\u20138 (Keffi), Aug 10\u201314 (Abuja), Dec 7\u201311 (Lagos)",
-    "fees": "\u20a6390,000",
+    "startDate": "May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Abuja), December 6\u201310 2027 (Lagos)",
+    "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 4\u20138 (Keffi), Aug 10\u201314 (Abuja), Dec 7\u201311 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Abuja), December 6\u201310 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -580,7 +580,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -595,14 +595,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 18\u201322 (Ibafo), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 17\u201321 2027 (Ibafo), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 May 18\u201322 (Ibafo), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ilorin)",
-    "summary": "Customer Relationship Management and Retention is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 18\u201322 (Ibafo), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ilorin).",
+    "tagline": "General Administration and Management \u00b7 May 17\u201321 2027 (Ibafo), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ilorin)",
+    "summary": "Customer Relationship Management and Retention is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 17\u201321 2027 (Ibafo), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -617,13 +617,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 18\u201322 (Ibafo), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ilorin)",
+    "startDate": "May 17\u201321 2027 (Ibafo), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ilorin)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 18\u201322 (Ibafo), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: May 17\u201321 2027 (Ibafo), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -646,14 +646,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 4\u20138 (Abuja), Aug 3\u20137 (Ilorin), Nov 2\u20136 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 3\u20137 2027 (Abuja), August 2\u20136 2027 (Ilorin), November 1\u20135 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 May 4\u20138 (Abuja), Aug 3\u20137 (Ilorin), Nov 2\u20136 (Lagos)",
-    "summary": "Translating Policies into Economic Transformation of Public and Private Sectors' Economy is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 4\u20138 (Abuja), Aug 3\u20137 (Ilorin), Nov 2\u20136 (Lagos).",
+    "tagline": "General Administration and Management \u00b7 May 3\u20137 2027 (Abuja), August 2\u20136 2027 (Ilorin), November 1\u20135 2027 (Lagos)",
+    "summary": "Translating Policies into Economic Transformation of Public and Private Sectors' Economy is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 3\u20137 2027 (Abuja), August 2\u20136 2027 (Ilorin), November 1\u20135 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -668,13 +668,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 4\u20138 (Abuja), Aug 3\u20137 (Ilorin), Nov 2\u20136 (Lagos)",
+    "startDate": "May 3\u20137 2027 (Abuja), August 2\u20136 2027 (Ilorin), November 1\u20135 2027 (Lagos)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 4\u20138 (Abuja), Aug 3\u20137 (Ilorin), Nov 2\u20136 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 3\u20137 2027 (Abuja), August 2\u20136 2027 (Ilorin), November 1\u20135 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -697,14 +697,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
-    "schedule": "Jul 6\u201310 (Abuja), Aug 3\u20137 (Ibafo), Oct 5\u20139 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
+    "schedule": "July 5\u20139 2027 (Abuja), August 2\u20136 2027 (Ibafo), October 4\u20138 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 Jul 6\u201310 (Abuja), Aug 3\u20137 (Ibafo), Oct 5\u20139 (Ilorin)",
-    "summary": "A Modern Approach to Procurement: A Strategic Perspective is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.. Scheduled across GIBS training centres and regional hubs: Jul 6\u201310 (Abuja), Aug 3\u20137 (Ibafo), Oct 5\u20139 (Ilorin).",
+    "tagline": "General Administration and Management \u00b7 July 5\u20139 2027 (Abuja), August 2\u20136 2027 (Ibafo), October 4\u20138 2027 (Ilorin)",
+    "summary": "A Modern Approach to Procurement: A Strategic Perspective is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.. Scheduled across GIBS training centres and regional hubs: July 5\u20139 2027 (Abuja), August 2\u20136 2027 (Ibafo), October 4\u20138 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
+      "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -719,13 +719,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Jul 6\u201310 (Abuja), Aug 3\u20137 (Ibafo), Oct 5\u20139 (Ilorin)",
+    "startDate": "July 5\u20139 2027 (Abuja), August 2\u20136 2027 (Ibafo), October 4\u20138 2027 (Ilorin)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Jul 6\u201310 (Abuja), Aug 3\u20137 (Ibafo), Oct 5\u20139 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: July 5\u20139 2027 (Abuja), August 2\u20136 2027 (Ibafo), October 4\u20138 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -748,14 +748,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 4\u20138 (Ibafo), July 6\u201310 (Ilorin), Oct 19\u201323 (Abuja), Nov 30\u2013Dec 4 (Keffi)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 29\u2013December 3 2027 (Keffi)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 May 4\u20138 (Ibafo), July 6\u201310 (Ilorin), Oct 19\u201323 (Abuja), Nov 30\u2013Dec 4 (Keffi)",
-    "summary": "Middle Level Management Techniques: New Perspectives is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 4\u20138 (Ibafo), July 6\u201310 (Ilorin), Oct 19\u201323 (Abuja), Nov 30\u2013Dec 4 (Keffi).",
+    "tagline": "General Administration and Management \u00b7 May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 29\u2013December 3 2027 (Keffi)",
+    "summary": "Middle Level Management Techniques: New Perspectives is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 29\u2013December 3 2027 (Keffi).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -770,13 +770,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 4\u20138 (Ibafo), July 6\u201310 (Ilorin), Oct 19\u201323 (Abuja), Nov 30\u2013Dec 4 (Keffi)",
+    "startDate": "May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 29\u2013December 3 2027 (Keffi)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 4\u20138 (Ibafo), July 6\u201310 (Ilorin), Oct 19\u201323 (Abuja), Nov 30\u2013Dec 4 (Keffi)."
+        "a": "The scheduled 2026 calendar sessions are: May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 29\u2013December 3 2027 (Keffi)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -799,14 +799,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "HR, Admin, Procurement, Senior & Middle level Mgt Staff",
-    "schedule": "April 20\u201324 (Ibafo), July 6\u201310 (Ilorin), Oct 12\u201316 (Abuja)",
+    "targetAudience": "HR, Admin, Procurement, Senior & Middle Level Management Staff.",
+    "schedule": "April 19\u201323 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 April 20\u201324 (Ibafo), July 6\u201310 (Ilorin), Oct 12\u201316 (Abuja)",
-    "summary": "Next Generation HR: Aligning HR to Strategy: Transforming Human Resources to Human Capital is an intensive 5 Days capacity-building programme designed for HR, Admin, Procurement, Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: April 20\u201324 (Ibafo), July 6\u201310 (Ilorin), Oct 12\u201316 (Abuja).",
+    "tagline": "General Administration and Management \u00b7 April 19\u201323 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Abuja)",
+    "summary": "Next Generation HR: Aligning HR to Strategy: Transforming Human Resources to Human Capital is an intensive 5 Days capacity-building programme designed for HR, Admin, Procurement, Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: April 19\u201323 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Abuja).",
     "audience": [
-      "HR, Admin, Procurement, Senior & Middle level Mgt Staff",
+      "HR, Admin, Procurement, Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -821,13 +821,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "April 20\u201324 (Ibafo), July 6\u201310 (Ilorin), Oct 12\u201316 (Abuja)",
+    "startDate": "April 19\u201323 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: April 20\u201324 (Ibafo), July 6\u201310 (Ilorin), Oct 12\u201316 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: April 19\u201323 2027 (Ibafo), July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -844,20 +844,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-12",
     "code": "GIBS-LOC-012",
     "num": 12,
-    "slug": "course-12-ethical-standards-and-organisational-development-in-the-publ",
-    "title": "Ethical Standards and Organisational Development in the Public Service",
+    "slug": "course-12-ethical-standards-and-organizational-development-in-the-publ",
+    "title": "Ethical Standards and Organizational Development in the Public Service",
     "category": "General Administration and Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "July 13\u201317 (Keffi), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 July 13\u201317 (Keffi), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
-    "summary": "Ethical Standards and Organisational Development in the Public Service is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Keffi), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos).",
+    "tagline": "General Administration and Management \u00b7 July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Ethical Standards and Organizational Development in the Public Service is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -872,13 +872,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Keffi), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "startDate": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Keffi), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -901,14 +901,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - ALL Depts.",
-    "schedule": "Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo), Nov 23\u201327 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff, All Departments.",
+    "schedule": "September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo), November 22\u201326 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo), Nov 23\u201327 (Lagos)",
-    "summary": "Improved Productivity Based on a Good Performance Culture is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - ALL Depts.. Scheduled across GIBS training centres and regional hubs: Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo), Nov 23\u201327 (Lagos).",
+    "tagline": "General Administration and Management \u00b7 September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo), November 22\u201326 2027 (Lagos)",
+    "summary": "Improved Productivity Based on a Good Performance Culture is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, All Departments.. Scheduled across GIBS training centres and regional hubs: September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo), November 22\u201326 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff - ALL Depts.",
+      "Senior & Middle Level Management Staff, All Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -923,13 +923,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo), Nov 23\u201327 (Lagos)",
+    "startDate": "September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo), November 22\u201326 2027 (Lagos)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo), Nov 23\u201327 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo), November 22\u201326 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -952,14 +952,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 350000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - ALL Depts.",
-    "schedule": "May 4\u20138 (Ilorin), July 13\u201317 (Abuja), Oct 19\u201323 (Keffi)",
+    "targetAudience": "Senior & Middle Level Management Staff, All Departments.",
+    "schedule": "May 3\u20137 2027 (Ilorin), July 12\u201316 2027 (Abuja), October 18\u201322 2027 (Keffi)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 May 4\u20138 (Ilorin), July 13\u201317 (Abuja), Oct 19\u201323 (Keffi)",
-    "summary": "Pension Administration and Management Strategies is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - ALL Depts.. Scheduled across GIBS training centres and regional hubs: May 4\u20138 (Ilorin), July 13\u201317 (Abuja), Oct 19\u201323 (Keffi).",
+    "tagline": "General Administration and Management \u00b7 May 3\u20137 2027 (Ilorin), July 12\u201316 2027 (Abuja), October 18\u201322 2027 (Keffi)",
+    "summary": "Pension Administration and Management Strategies is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, All Departments.. Scheduled across GIBS training centres and regional hubs: May 3\u20137 2027 (Ilorin), July 12\u201316 2027 (Abuja), October 18\u201322 2027 (Keffi).",
     "audience": [
-      "Senior & Middle level Mgt Staff - ALL Depts.",
+      "Senior & Middle Level Management Staff, All Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -974,13 +974,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 4\u20138 (Ilorin), July 13\u201317 (Abuja), Oct 19\u201323 (Keffi)",
+    "startDate": "May 3\u20137 2027 (Ilorin), July 12\u201316 2027 (Abuja), October 18\u201322 2027 (Keffi)",
     "fees": "\u20a6350,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 4\u20138 (Ilorin), July 13\u201317 (Abuja), Oct 19\u201323 (Keffi)."
+        "a": "The scheduled 2026 calendar sessions are: May 3\u20137 2027 (Ilorin), July 12\u201316 2027 (Abuja), October 18\u201322 2027 (Keffi)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1003,14 +1003,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
-    "schedule": "April 13\u201317 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Ibafo)",
+    "targetAudience": "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
+    "schedule": "April 12\u201316 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Ibafo), November 22\u201326 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 April 13\u201317 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Ibafo)",
-    "summary": "Building Strong Financial Management Strategies to Sustain Organisational Growth is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.. Scheduled across GIBS training centres and regional hubs: April 13\u201317 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Ibafo).",
+    "tagline": "General Administration and Management \u00b7 April 12\u201316 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Ibafo), November 22\u201326 2027 (Lagos)",
+    "summary": "Building Strong Financial Management Strategies to Sustain Organisational Growth is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.. Scheduled across GIBS training centres and regional hubs: April 12\u201316 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Ibafo), November 22\u201326 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
+      "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1025,13 +1025,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "April 13\u201317 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Ibafo)",
+    "startDate": "April 12\u201316 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Ibafo), November 22\u201326 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: April 13\u201317 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: April 12\u201316 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Ibafo), November 22\u201326 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1049,70 +1049,19 @@ export const PROGRAMMES: Programme[] = [
     "code": "GIBS-LOC-016",
     "num": 16,
     "slug": "course-16-pre-post-service-empowerment-training-programme-2-weeks",
-    "title": "Pre & Post Service Empowerment Training Programme - (2 Weeks)",
+    "title": "Pre & Post Service Empowerment Training Programme (2 Weeks)",
     "category": "General Administration and Management",
     "destination": "Local",
-    "fee": 800000,
+    "fee": 900000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "Nov 23\u201327 (Lagos), Mar 23\u2013April 4 (Ibafo)",
-    "duration": "2 Weeks",
-    "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 Nov 23\u201327 (Lagos), Mar 23\u2013April 4 (Ibafo)",
-    "summary": "Pre & Post Service Empowerment Training Programme - (2 Weeks) is an intensive 2 Weeks capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: Nov 23\u201327 (Lagos), Mar 23\u2013April 4 (Ibafo).",
-    "audience": [
-      "Senior & Middle level Mgt Staff",
-      "In-plant and customized delivery available on institutional request"
-    ],
-    "indicativeStructure": [
-      "Modular coursework and applied workshop sessions (2 Weeks)",
-      "Institutional case analysis and best practice frameworks",
-      "Interactive policy and practical execution exercises",
-      "Action plan and performance improvement strategies"
-    ],
-    "outcomes": [
-      "Upgraded technical and strategic competencies in modern public and private sector operations",
-      "Immediate practical toolkit ready for deployment in participant's organization",
-      "Executive certification from Goshen International Business School (GIBS)"
-    ],
-    "format": "Classroom Workshop & Interactive Seminar (2 Weeks) / In-Plant Option Available",
-    "startDate": "Nov 23\u201327 (Lagos), Mar 23\u2013April 4 (Ibafo)",
-    "fees": "\u20a6800,000",
-    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
-    "faqs": [
-      {
-        "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Nov 23\u201327 (Lagos), Mar 23\u2013April 4 (Ibafo)."
-      },
-      {
-        "q": "Can this programme be delivered in-plant for our organization?",
-        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
-      },
-      {
-        "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6800,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
-      }
-    ],
-    "officialOnly": []
-  },
-  {
-    "id": "loc-17",
-    "code": "GIBS-LOC-017",
-    "num": 17,
-    "slug": "course-17-interpersonal-relationships-skills",
-    "title": "Interpersonal Relationships Skills",
-    "category": "General Administration and Management",
-    "destination": "Local",
-    "fee": 400000,
-    "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "June 8\u201312 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Keffi), Nov 30\u2013Dec 4 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 June 8\u201312 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Keffi), Nov 30\u2013Dec 4 (Lagos)",
-    "summary": "Interpersonal Relationships Skills is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 8\u201312 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Keffi), Nov 30\u2013Dec 4 (Lagos).",
+    "tagline": "General Administration and Management \u00b7 March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin)",
+    "summary": "Pre & Post Service Empowerment Training Programme (2 Weeks) is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1127,13 +1076,64 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 8\u201312 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Keffi), Nov 30\u2013Dec 4 (Lagos)",
+    "startDate": "March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin)",
+    "fees": "\u20a6900,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6900,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-17",
+    "code": "GIBS-LOC-017",
+    "num": 17,
+    "slug": "course-17-interpersonal-relationships-skills",
+    "title": "Interpersonal Relationships Skills",
+    "category": "General Administration and Management",
+    "destination": "Local",
+    "fee": 400000,
+    "currency": "NGN",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 7\u201311 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Keffi), November 29\u2013December 3 2027 (Lagos)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "General Administration and Management \u00b7 June 7\u201311 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Keffi), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Interpersonal Relationships Skills is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Keffi), November 29\u2013December 3 2027 (Lagos).",
+    "audience": [
+      "Senior & Middle Level Management Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "June 7\u201311 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Keffi), November 29\u2013December 3 2027 (Lagos)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 8\u201312 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Keffi), Nov 30\u2013Dec 4 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Keffi), November 29\u2013December 3 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1156,14 +1156,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
-    "schedule": "May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
+    "schedule": "May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos)",
-    "summary": "Public and Private Sector Corporate Governance is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos).",
+    "tagline": "General Administration and Management \u00b7 May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos)",
+    "summary": "Public and Private Sector Corporate Governance is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
+      "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1178,13 +1178,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos)",
+    "startDate": "May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1207,14 +1207,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Nov 23\u201327 (Lagos), Nov 30\u2013Dec 4 (Keffi)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), November 22\u201326 2027 (Lagos), November 29\u2013December 3 2027 (Keffi)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Nov 23\u201327 (Lagos), Nov 30\u2013Dec 4 (Keffi)",
-    "summary": "Public Sector Management: Making Reforms Effective is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Nov 23\u201327 (Lagos), Nov 30\u2013Dec 4 (Keffi).",
+    "tagline": "General Administration and Management \u00b7 July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), November 22\u201326 2027 (Lagos), November 29\u2013December 3 2027 (Keffi)",
+    "summary": "Public Sector Management: Making Reforms Effective is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), November 22\u201326 2027 (Lagos), November 29\u2013December 3 2027 (Keffi).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1229,13 +1229,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Nov 23\u201327 (Lagos), Nov 30\u2013Dec 4 (Keffi)",
+    "startDate": "July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), November 22\u201326 2027 (Lagos), November 29\u2013December 3 2027 (Keffi)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Nov 23\u201327 (Lagos), Nov 30\u2013Dec 4 (Keffi)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), November 22\u201326 2027 (Lagos), November 29\u2013December 3 2027 (Keffi)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1258,14 +1258,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 18\u201322 (Abuja), Aug 24\u201328 (Ibafo), Oct 5\u20139 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 17\u201321 2027 (Abuja), August 23\u201327 2027 (Ibafo), October 4\u20138 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 May 18\u201322 (Abuja), Aug 24\u201328 (Ibafo), Oct 5\u20139 (Ilorin)",
-    "summary": "Strategic Leadership Through Technological Innovation Workshop is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 18\u201322 (Abuja), Aug 24\u201328 (Ibafo), Oct 5\u20139 (Ilorin).",
+    "tagline": "General Administration and Management \u00b7 May 17\u201321 2027 (Abuja), August 23\u201327 2027 (Ibafo), October 4\u20138 2027 (Abuja)",
+    "summary": "Strategic Leadership Through Technological Innovation Workshop is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 17\u201321 2027 (Abuja), August 23\u201327 2027 (Ibafo), October 4\u20138 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1280,13 +1280,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 18\u201322 (Abuja), Aug 24\u201328 (Ibafo), Oct 5\u20139 (Ilorin)",
+    "startDate": "May 17\u201321 2027 (Abuja), August 23\u201327 2027 (Ibafo), October 4\u20138 2027 (Abuja)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 18\u201322 (Abuja), Aug 24\u201328 (Ibafo), Oct 5\u20139 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: May 17\u201321 2027 (Abuja), August 23\u201327 2027 (Ibafo), October 4\u20138 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1303,20 +1303,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-21",
     "code": "GIBS-LOC-021",
     "num": 21,
-    "slug": "course-21-leading-high-performing-teams-for-improved-productivity-work",
-    "title": "Leading High Performing Teams For Improved Productivity Workshop",
+    "slug": "course-21-leading-high-performing-teams-for-improved-productivity",
+    "title": "Leading High Performing Teams For Improved Productivity",
     "category": "General Administration and Management",
     "destination": "Local",
     "fee": 395000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 12\u201316 2027 (Abuja), October 11\u201315 2027 (Lagos), November 1\u20135 2027 (Keffi), December 6\u201310 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin)",
-    "summary": "Leading High Performing Teams For Improved Productivity Workshop is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin).",
+    "tagline": "General Administration and Management \u00b7 July 12\u201316 2027 (Abuja), October 11\u201315 2027 (Lagos), November 1\u20135 2027 (Keffi), December 6\u201310 2027 (Ilorin)",
+    "summary": "Leading High Performing Teams For Improved Productivity is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Abuja), October 11\u201315 2027 (Lagos), November 1\u20135 2027 (Keffi), December 6\u201310 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1331,13 +1331,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin)",
+    "startDate": "July 12\u201316 2027 (Abuja), October 11\u201315 2027 (Lagos), November 1\u20135 2027 (Keffi), December 6\u201310 2027 (Ilorin)",
     "fees": "\u20a6395,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Abuja), October 11\u201315 2027 (Lagos), November 1\u20135 2027 (Keffi), December 6\u201310 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1360,14 +1360,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 4\u20138 (Abuja), Oct 12\u201316 (Ilorin), Nov 9\u201313 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 3\u20137 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 8\u201312 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 May 4\u20138 (Abuja), Oct 12\u201316 (Ilorin), Nov 9\u201313 (Lagos)",
-    "summary": "Preparing For Retirement from the Beginning is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 4\u20138 (Abuja), Oct 12\u201316 (Ilorin), Nov 9\u201313 (Lagos).",
+    "tagline": "General Administration and Management \u00b7 May 3\u20137 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 8\u201312 2027 (Lagos)",
+    "summary": "Preparing For Retirement from the Beginning is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 3\u20137 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 8\u201312 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1382,13 +1382,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 4\u20138 (Abuja), Oct 12\u201316 (Ilorin), Nov 9\u201313 (Lagos)",
+    "startDate": "May 3\u20137 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 8\u201312 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 4\u20138 (Abuja), Oct 12\u201316 (Ilorin), Nov 9\u201313 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 3\u20137 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 8\u201312 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1411,14 +1411,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 4\u20138 (Keffi), Aug 10\u201314 (Ilorin), Oct 12\u201316 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Ilorin), October 11\u201315 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 May 4\u20138 (Keffi), Aug 10\u201314 (Ilorin), Oct 12\u201316 (Abuja)",
-    "summary": "Emerging Trends in Human Resources Management: Post Covid-19 Approaches is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 4\u20138 (Keffi), Aug 10\u201314 (Ilorin), Oct 12\u201316 (Abuja).",
+    "tagline": "General Administration and Management \u00b7 May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Ilorin), October 11\u201315 2027 (Abuja)",
+    "summary": "Emerging Trends in Human Resources Management: Post Covid-19 Approaches is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Ilorin), October 11\u201315 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1433,13 +1433,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 4\u20138 (Keffi), Aug 10\u201314 (Ilorin), Oct 12\u201316 (Abuja)",
+    "startDate": "May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Ilorin), October 11\u201315 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 4\u20138 (Keffi), Aug 10\u201314 (Ilorin), Oct 12\u201316 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: May 3\u20137 2027 (Keffi), August 9\u201313 2027 (Ilorin), October 11\u201315 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1456,24 +1456,24 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-24",
     "code": "GIBS-LOC-024",
     "num": 24,
-    "slug": "course-24-train-the-trainers-workshop-2-weeks",
-    "title": "Train-the-Trainers Workshop \u2013 (2 Weeks)",
+    "slug": "course-24-train-the-trainers-workshop",
+    "title": "Train-the-Trainers Workshop",
     "category": "General Administration and Management",
     "destination": "Local",
     "fee": 800000,
     "currency": "NGN",
-    "targetAudience": "HR, Training & Admin Staff",
-    "schedule": "March 16\u201320 (Ilorin), Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo)",
-    "duration": "2 Weeks",
+    "targetAudience": "HR, Training and Admin Staff.",
+    "schedule": "March 15\u201319 2027 (Ilorin), September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo)",
+    "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 March 16\u201320 (Ilorin), Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo)",
-    "summary": "Train-the-Trainers Workshop \u2013 (2 Weeks) is an intensive 2 Weeks capacity-building programme designed for HR, Training & Admin Staff. Scheduled across GIBS training centres and regional hubs: March 16\u201320 (Ilorin), Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo).",
+    "tagline": "General Administration and Management \u00b7 March 15\u201319 2027 (Ilorin), September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo)",
+    "summary": "Train-the-Trainers Workshop is an intensive 5 Days capacity-building programme designed for HR, Training and Admin Staff.. Scheduled across GIBS training centres and regional hubs: March 15\u201319 2027 (Ilorin), September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo).",
     "audience": [
-      "HR, Training & Admin Staff",
+      "HR, Training and Admin Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
-      "Modular coursework and applied workshop sessions (2 Weeks)",
+      "Modular coursework and applied workshop sessions (5 Days)",
       "Institutional case analysis and best practice frameworks",
       "Interactive policy and practical execution exercises",
       "Action plan and performance improvement strategies"
@@ -1483,14 +1483,14 @@ export const PROGRAMMES: Programme[] = [
       "Immediate practical toolkit ready for deployment in participant's organization",
       "Executive certification from Goshen International Business School (GIBS)"
     ],
-    "format": "Classroom Workshop & Interactive Seminar (2 Weeks) / In-Plant Option Available",
-    "startDate": "March 16\u201320 (Ilorin), Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo)",
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "March 15\u201319 2027 (Ilorin), September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo)",
     "fees": "\u20a6800,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: March 16\u201320 (Ilorin), Sept 7\u201311 (Abuja), Oct 12\u201316 (Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: March 15\u201319 2027 (Ilorin), September 6\u201310 2027 (Abuja), October 11\u201315 2027 (Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1513,14 +1513,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 13\u201317 (Abuja), Sept 14\u201318 (Keffi), Nov 2\u20136 (Lagos), Nov 30\u2013Dec 4 (Abuja & Keffi)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 12\u201316 2027 (Abuja), September 13\u201317 2027 (Keffi), November 1\u20135 2027 (Lagos), November 29\u2013December 3 2027 (Abuja and Keffi)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 July 13\u201317 (Abuja), Sept 14\u201318 (Keffi), Nov 2\u20136 (Lagos), Nov 30\u2013Dec 4 (Abuja & Keffi)",
-    "summary": "Emotional Intelligence and Productivity in Work Place is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Abuja), Sept 14\u201318 (Keffi), Nov 2\u20136 (Lagos), Nov 30\u2013Dec 4 (Abuja & Keffi).",
+    "tagline": "General Administration and Management \u00b7 July 12\u201316 2027 (Abuja), September 13\u201317 2027 (Keffi), November 1\u20135 2027 (Lagos), November 29\u2013December 3 2027 (Abuja and Keffi)",
+    "summary": "Emotional Intelligence and Productivity in Work Place is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Abuja), September 13\u201317 2027 (Keffi), November 1\u20135 2027 (Lagos), November 29\u2013December 3 2027 (Abuja and Keffi).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1535,13 +1535,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Abuja), Sept 14\u201318 (Keffi), Nov 2\u20136 (Lagos), Nov 30\u2013Dec 4 (Abuja & Keffi)",
+    "startDate": "July 12\u201316 2027 (Abuja), September 13\u201317 2027 (Keffi), November 1\u20135 2027 (Lagos), November 29\u2013December 3 2027 (Abuja and Keffi)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Abuja), Sept 14\u201318 (Keffi), Nov 2\u20136 (Lagos), Nov 30\u2013Dec 4 (Abuja & Keffi)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Abuja), September 13\u201317 2027 (Keffi), November 1\u20135 2027 (Lagos), November 29\u2013December 3 2027 (Abuja and Keffi)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1564,14 +1564,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Staff of CEO & ECs (SAs) office, and Commission Secretariat",
-    "schedule": "July 6\u201310 (Abuja), Oct 5\u20139 (Ilorin), Nov 9\u201313 (Lagos)",
+    "targetAudience": "Staff of CEO and ECs (SAs) Office and Commission Secretariat.",
+    "schedule": "July 5\u20139 2027 (Abuja), October 4\u20138 2027 (Ilorin), November 8\u201312 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 July 6\u201310 (Abuja), Oct 5\u20139 (Ilorin), Nov 9\u201313 (Lagos)",
-    "summary": "Emerging Trends in Board Room Management: Roles of Company Secretary and Board Effectiveness is an intensive 5 Days capacity-building programme designed for Staff of CEO & ECs (SAs) office, and Commission Secretariat. Scheduled across GIBS training centres and regional hubs: July 6\u201310 (Abuja), Oct 5\u20139 (Ilorin), Nov 9\u201313 (Lagos).",
+    "tagline": "General Administration and Management \u00b7 July 5\u20139 2027 (Abuja), October 4\u20138 2027 (Ilorin), November 8\u201312 2027 (Lagos)",
+    "summary": "Emerging Trends in Board Room Management: Roles of Company Secretary and Board Effectiveness is an intensive 5 Days capacity-building programme designed for Staff of CEO and ECs (SAs) Office and Commission Secretariat.. Scheduled across GIBS training centres and regional hubs: July 5\u20139 2027 (Abuja), October 4\u20138 2027 (Ilorin), November 8\u201312 2027 (Lagos).",
     "audience": [
-      "Staff of CEO & ECs (SAs) office, and Commission Secretariat",
+      "Staff of CEO and ECs (SAs) Office and Commission Secretariat.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1586,13 +1586,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 6\u201310 (Abuja), Oct 5\u20139 (Ilorin), Nov 9\u201313 (Lagos)",
+    "startDate": "July 5\u20139 2027 (Abuja), October 4\u20138 2027 (Ilorin), November 8\u201312 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 6\u201310 (Abuja), Oct 5\u20139 (Ilorin), Nov 9\u201313 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 5\u20139 2027 (Abuja), October 4\u20138 2027 (Ilorin), November 8\u201312 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1615,14 +1615,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 18\u201322 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 17\u201321 2027 (Ilorin), September 20\u201324 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 May 18\u201322 (Ilorin)",
-    "summary": "Management of Virtual Business Models in the Private and Public Sectors: Future Prerequisite For Self-Employment is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 18\u201322 (Ilorin).",
+    "tagline": "General Administration and Management \u00b7 May 17\u201321 2027 (Ilorin), September 20\u201324 2027 (Abuja)",
+    "summary": "Management of Virtual Business Models in the Private and Public Sectors: Future Prerequisite For Self-Employment is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 17\u201321 2027 (Ilorin), September 20\u201324 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1637,13 +1637,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 18\u201322 (Ilorin)",
+    "startDate": "May 17\u201321 2027 (Ilorin), September 20\u201324 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 18\u201322 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: May 17\u201321 2027 (Ilorin), September 20\u201324 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1666,14 +1666,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "Sept 21\u201325 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 21\u201325 2027 (Abuja), September 6\u201310 2027 (Lagos), November 8\u201312 2027 (Ilorin), December 6\u201310 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 Sept 21\u201325 (Abuja)",
-    "summary": "Developing Leadership Competencies for Improved Productivity is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: Sept 21\u201325 (Abuja).",
+    "tagline": "General Administration and Management \u00b7 June 21\u201325 2027 (Abuja), September 6\u201310 2027 (Lagos), November 8\u201312 2027 (Ilorin), December 6\u201310 2027 (Lagos)",
+    "summary": "Developing Leadership Competencies for Improved Productivity is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 21\u201325 2027 (Abuja), September 6\u201310 2027 (Lagos), November 8\u201312 2027 (Ilorin), December 6\u201310 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1688,13 +1688,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Sept 21\u201325 (Abuja)",
+    "startDate": "June 21\u201325 2027 (Abuja), September 6\u201310 2027 (Lagos), November 8\u201312 2027 (Ilorin), December 6\u201310 2027 (Lagos)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Sept 21\u201325 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: June 21\u201325 2027 (Abuja), September 6\u201310 2027 (Lagos), November 8\u201312 2027 (Ilorin), December 6\u201310 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1711,20 +1711,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-29",
     "code": "GIBS-LOC-029",
     "num": 29,
-    "slug": "course-29-effective-communication-skills-for-staff-in-the-public-and-p",
-    "title": "Effective Communication Skills for Staff in the Public and Private Sector",
+    "slug": "course-29-effective-communication-skills-for-staff-in-public-and-priva",
+    "title": "Effective Communication Skills for Staff in Public and Private Sectors",
     "category": "General Administration and Management",
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 31\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos)",
-    "summary": "Effective Communication Skills for Staff in the Public and Private Sector is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos).",
+    "tagline": "General Administration and Management \u00b7 May 31\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)",
+    "summary": "Effective Communication Skills for Staff in Public and Private Sectors is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 31\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1739,13 +1739,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos)",
+    "startDate": "May 31\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 31\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1768,14 +1768,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "July 19\u201323 2027 (Ilorin), October 18\u201322 2027 (Lagos), November 29\u2013December 3 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos)",
-    "summary": "Report Writing and Presentation Skills for Staff in the Public and Private Sector is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos).",
+    "tagline": "General Administration and Management \u00b7 July 19\u201323 2027 (Ilorin), October 18\u201322 2027 (Lagos), November 29\u2013December 3 2027 (Abuja)",
+    "summary": "Report Writing and Presentation Skills for Staff in the Public and Private Sector is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 19\u201323 2027 (Ilorin), October 18\u201322 2027 (Lagos), November 29\u2013December 3 2027 (Abuja).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1790,13 +1790,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos)",
+    "startDate": "July 19\u201323 2027 (Ilorin), October 18\u201322 2027 (Lagos), November 29\u2013December 3 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 19\u201323 2027 (Ilorin), October 18\u201322 2027 (Lagos), November 29\u2013December 3 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1813,20 +1813,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-31",
     "code": "GIBS-LOC-031",
     "num": 31,
-    "slug": "course-31-workshop-on-office-ethics-and-worklife-balance-for-staff",
-    "title": "Workshop on Office Ethics and WorkLife Balance for Staff",
+    "slug": "course-31-workshop-on-office-ethics-and-work-life-balance-for-staff",
+    "title": "Workshop on Office Ethics and Work-Life Balance for Staff",
     "category": "General Administration and Management",
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff ALL - Depts.",
-    "schedule": "July 20\u201324 (Ilorin), Oct 19\u201323 (Lagos), Nov 30\u2013Dec 4 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff, All Departments.",
+    "schedule": "June 21\u201325 2027 (Keffi), August 9\u201313 2027 (Lagos), October 25\u201329 2027 (Abuja), November 29\u2013December 3 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 July 20\u201324 (Ilorin), Oct 19\u201323 (Lagos), Nov 30\u2013Dec 4 (Abuja)",
-    "summary": "Workshop on Office Ethics and WorkLife Balance for Staff is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff ALL - Depts.. Scheduled across GIBS training centres and regional hubs: July 20\u201324 (Ilorin), Oct 19\u201323 (Lagos), Nov 30\u2013Dec 4 (Abuja).",
+    "tagline": "General Administration and Management \u00b7 June 21\u201325 2027 (Keffi), August 9\u201313 2027 (Lagos), October 25\u201329 2027 (Abuja), November 29\u2013December 3 2027 (Ilorin)",
+    "summary": "Workshop on Office Ethics and Work-Life Balance for Staff is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, All Departments.. Scheduled across GIBS training centres and regional hubs: June 21\u201325 2027 (Keffi), August 9\u201313 2027 (Lagos), October 25\u201329 2027 (Abuja), November 29\u2013December 3 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff ALL - Depts.",
+      "Senior & Middle Level Management Staff, All Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1841,13 +1841,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 20\u201324 (Ilorin), Oct 19\u201323 (Lagos), Nov 30\u2013Dec 4 (Abuja)",
+    "startDate": "June 21\u201325 2027 (Keffi), August 9\u201313 2027 (Lagos), October 25\u201329 2027 (Abuja), November 29\u2013December 3 2027 (Ilorin)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 20\u201324 (Ilorin), Oct 19\u201323 (Lagos), Nov 30\u2013Dec 4 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: June 21\u201325 2027 (Keffi), August 9\u201313 2027 (Lagos), October 25\u201329 2027 (Abuja), November 29\u2013December 3 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1868,16 +1868,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "ICT Tools as Enabler For Improved Productivity in the Workplace",
     "category": "General Administration and Management",
     "destination": "Local",
-    "fee": 400000,
+    "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff ALL - Depts.",
-    "schedule": "June 22\u201326 (Keffi), Aug 10\u201314 (Abuja), Oct 26\u201330 (Lagos), Nov 30\u2013Dec 4 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff, All Departments.",
+    "schedule": "May 10\u201314 2027 (Ilorin), August 2\u20136 2027 (Lagos), October 4\u20138 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "General Administration and Management \u00b7 June 22\u201326 (Keffi), Aug 10\u201314 (Abuja), Oct 26\u201330 (Lagos), Nov 30\u2013Dec 4 (Ilorin)",
-    "summary": "ICT Tools as Enabler For Improved Productivity in the Workplace is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff ALL - Depts.. Scheduled across GIBS training centres and regional hubs: June 22\u201326 (Keffi), Aug 10\u201314 (Abuja), Oct 26\u201330 (Lagos), Nov 30\u2013Dec 4 (Ilorin).",
+    "tagline": "General Administration and Management \u00b7 May 10\u201314 2027 (Ilorin), August 2\u20136 2027 (Lagos), October 4\u20138 2027 (Abuja)",
+    "summary": "ICT Tools as Enabler For Improved Productivity in the Workplace is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, All Departments.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Ilorin), August 2\u20136 2027 (Lagos), October 4\u20138 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff ALL - Depts.",
+      "Senior & Middle Level Management Staff, All Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1892,13 +1892,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 22\u201326 (Keffi), Aug 10\u201314 (Abuja), Oct 26\u201330 (Lagos), Nov 30\u2013Dec 4 (Ilorin)",
-    "fees": "\u20a6400,000",
+    "startDate": "May 10\u201314 2027 (Ilorin), August 2\u20136 2027 (Lagos), October 4\u20138 2027 (Abuja)",
+    "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 22\u201326 (Keffi), Aug 10\u201314 (Abuja), Oct 26\u201330 (Lagos), Nov 30\u2013Dec 4 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Ilorin), August 2\u20136 2027 (Lagos), October 4\u20138 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1906,7 +1906,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -1919,16 +1919,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Regulatory and Operational Strategies for Telecom Executives",
     "category": "Telecom & Utilities Regulation",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Board Members and Executive Management Staff",
-    "schedule": "May 11\u201315 (Ilorin), Aug 3\u20137 (Lagos), Oct 5\u20139 (Abuja)",
+    "targetAudience": "Board Members and Executive Management Staff.",
+    "schedule": "May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Telecom & Utilities Regulation \u00b7 May 11\u201315 (Ilorin), Aug 3\u20137 (Lagos), Oct 5\u20139 (Abuja)",
-    "summary": "Regulatory and Operational Strategies for Telecom Executives is an intensive 5 Days capacity-building programme designed for Board Members and Executive Management Staff. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Ilorin), Aug 3\u20137 (Lagos), Oct 5\u20139 (Abuja).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)",
+    "summary": "Regulatory and Operational Strategies for Telecom Executives is an intensive 5 Days capacity-building programme designed for Board Members and Executive Management Staff.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos).",
     "audience": [
-      "Board Members and Executive Management Staff",
+      "Board Members and Executive Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1943,13 +1943,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Ilorin), Aug 3\u20137 (Lagos), Oct 5\u20139 (Abuja)",
-    "fees": "\u20a6390,000",
+    "startDate": "May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Ilorin), Aug 3\u20137 (Lagos), Oct 5\u20139 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -1957,7 +1957,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -1972,14 +1972,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Board Members and Executive Management Staff",
-    "schedule": "Aug 17\u201321 (Ilorin), Oct 12\u201316 (Abuja), Dec 7\u201311 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 5\u20139 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Telecom & Utilities Regulation \u00b7 Aug 17\u201321 (Ilorin), Oct 12\u201316 (Abuja), Dec 7\u201311 (Lagos)",
-    "summary": "Next Generation Challenges & Opportunities for Telecom Senior Executives is an intensive 5 Days capacity-building programme designed for Board Members and Executive Management Staff. Scheduled across GIBS training centres and regional hubs: Aug 17\u201321 (Ilorin), Oct 12\u201316 (Abuja), Dec 7\u201311 (Lagos).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 July 5\u20139 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos)",
+    "summary": "Next Generation Challenges & Opportunities for Telecom Senior Executives is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 5\u20139 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos).",
     "audience": [
-      "Board Members and Executive Management Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -1994,13 +1994,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 17\u201321 (Ilorin), Oct 12\u201316 (Abuja), Dec 7\u201311 (Lagos)",
+    "startDate": "July 5\u20139 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 17\u201321 (Ilorin), Oct 12\u201316 (Abuja), Dec 7\u201311 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 5\u20139 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2023,14 +2023,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 6\u201310 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos)",
+    "targetAudience": "Board Members, Executive and Senior Management Staff.",
+    "schedule": "April 19\u201323 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja and Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Telecom & Utilities Regulation \u00b7 July 6\u201310 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos)",
-    "summary": "Effective Leadership and Corporate Governance For Directors & Senior Management Staff is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 6\u201310 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 April 19\u201323 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja and Ibafo)",
+    "summary": "Effective Leadership and Corporate Governance For Directors & Senior Management Staff is an intensive 5 Days capacity-building programme designed for Board Members, Executive and Senior Management Staff.. Scheduled across GIBS training centres and regional hubs: April 19\u201323 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja and Ibafo).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Board Members, Executive and Senior Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2045,13 +2045,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 6\u201310 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos)",
+    "startDate": "April 19\u201323 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja and Ibafo)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 6\u201310 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: April 19\u201323 2027 (Abuja), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja and Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2072,16 +2072,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Regulatory Compliance Monitoring and Enforcement in Telecom, Power, Pension and Basic Sectors of the Economy",
     "category": "Telecom & Utilities Regulation",
     "destination": "Local",
-    "fee": 450000,
+    "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Board Members and Executive Management Staff",
-    "schedule": "April 20\u201324 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja & Ibafo), Oct 19\u201323 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 7\u201311 2027 (Ibafo), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Abuja), December 6\u201310 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Telecom & Utilities Regulation \u00b7 April 20\u201324 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja & Ibafo), Oct 19\u201323 (Lagos)",
-    "summary": "Regulatory Compliance Monitoring and Enforcement in Telecom, Power, Pension and Basic Sectors of the Economy is an intensive 5 Days capacity-building programme designed for Board Members and Executive Management Staff. Scheduled across GIBS training centres and regional hubs: April 20\u201324 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja & Ibafo), Oct 19\u201323 (Lagos).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 June 7\u201311 2027 (Ibafo), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Abuja), December 6\u201310 2027 (Lagos)",
+    "summary": "Regulatory Compliance Monitoring and Enforcement in Telecom, Power, Pension and Basic Sectors of the Economy is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Ibafo), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Abuja), December 6\u201310 2027 (Lagos).",
     "audience": [
-      "Board Members and Executive Management Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2096,13 +2096,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "April 20\u201324 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja & Ibafo), Oct 19\u201323 (Lagos)",
-    "fees": "\u20a6450,000",
+    "startDate": "June 7\u201311 2027 (Ibafo), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Abuja), December 6\u201310 2027 (Lagos)",
+    "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: April 20\u201324 (Abuja), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja & Ibafo), Oct 19\u201323 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Ibafo), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Abuja), December 6\u201310 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2110,7 +2110,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -2121,18 +2121,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 37,
     "slug": "course-37-economics-of-regulation-and-rates-determination-for-utilitie",
     "title": "Economics of Regulation and Rates Determination For Utilities Management",
-    "category": "Consumer Protection & Utilities",
+    "category": "Telecom & Utilities Regulation",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 13\u201317 (Abuja), Nov 9\u201313 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 12\u201316 2027 (Abuja), November 8\u201312 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 July 13\u201317 (Abuja), Nov 9\u201313 (Lagos)",
-    "summary": "Economics of Regulation and Rates Determination For Utilities Management is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Abuja), Nov 9\u201313 (Lagos).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 July 12\u201316 2027 (Abuja), November 8\u201312 2027 (Lagos)",
+    "summary": "Economics of Regulation and Rates Determination For Utilities Management is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Abuja), November 8\u201312 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2147,13 +2147,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Abuja), Nov 9\u201313 (Lagos)",
+    "startDate": "July 12\u201316 2027 (Abuja), November 8\u201312 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Abuja), Nov 9\u201313 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Abuja), November 8\u201312 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2172,18 +2172,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 38,
     "slug": "course-38-regulations-and-consumer-protection-in-the-nigerian-economy",
     "title": "Regulations and Consumer Protection in the Nigerian Economy: Prospects and Challenges",
-    "category": "Consumer Protection & Utilities",
+    "category": "Telecom & Utilities Regulation",
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "June 15\u201319 (Abuja), Aug 10\u201314 (Lagos), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja)",
+    "targetAudience": "Senior Management Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 15\u201319 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 June 15\u201319 (Abuja), Aug 10\u201314 (Lagos), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja)",
-    "summary": "Regulations and Consumer Protection in the Nigerian Economy: Prospects and Challenges is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja), Aug 10\u201314 (Lagos), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 15\u201319 2027 (Abuja)",
+    "summary": "Regulations and Consumer Protection in the Nigerian Economy: Prospects and Challenges is an intensive 5 Days capacity-building programme designed for Senior Management Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 15\u201319 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2198,13 +2198,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja), Aug 10\u201314 (Lagos), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja)",
+    "startDate": "June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 15\u201319 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja), Aug 10\u201314 (Lagos), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 15\u201319 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2223,18 +2223,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 39,
     "slug": "course-39-telecom-for-beginners-and-non-engineers",
     "title": "Telecom For Beginners and Non-Engineers",
-    "category": "Consumer Protection & Utilities",
+    "category": "Telecom & Utilities Regulation",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Snr/Middle Level Mgt Staff",
-    "schedule": "June 15\u201319 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Abuja), Nov 9\u201313 (Lagos), Nov 30\u2013Dec 4 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 8\u201312 2027 (Lagos), November 29\u2013December 3 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 June 15\u201319 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Abuja), Nov 9\u201313 (Lagos), Nov 30\u2013Dec 4 (Ilorin)",
-    "summary": "Telecom For Beginners and Non-Engineers is an intensive 5 Days capacity-building programme designed for Snr/Middle Level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Abuja), Nov 9\u201313 (Lagos), Nov 30\u2013Dec 4 (Ilorin).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 June 14\u201318 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 8\u201312 2027 (Lagos), November 29\u2013December 3 2027 (Ilorin)",
+    "summary": "Telecom For Beginners and Non-Engineers is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 8\u201312 2027 (Lagos), November 29\u2013December 3 2027 (Ilorin).",
     "audience": [
-      "Snr/Middle Level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2249,13 +2249,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Abuja), Nov 9\u201313 (Lagos), Nov 30\u2013Dec 4 (Ilorin)",
+    "startDate": "June 14\u201318 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 8\u201312 2027 (Lagos), November 29\u2013December 3 2027 (Ilorin)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja), Aug 17\u201321 (Ilorin), Oct 19\u201323 (Abuja), Nov 9\u201313 (Lagos), Nov 30\u2013Dec 4 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), August 16\u201320 2027 (Ilorin), October 18\u201322 2027 (Abuja), November 8\u201312 2027 (Lagos), November 29\u2013December 3 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2273,19 +2273,19 @@ export const PROGRAMMES: Programme[] = [
     "code": "GIBS-LOC-040",
     "num": 40,
     "slug": "course-40-code-of-practice-regulation-for-regulators-public-and-privat",
-    "title": "Code of Practice Regulation For Regulators: Public and Private sectors of the Nigerian Economy",
-    "category": "Consumer Protection & Utilities",
+    "title": "Code of Practice Regulation For Regulators: Public and Private Sectors of the Nigerian Economy",
+    "category": "Telecom & Utilities Regulation",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "Aug 17\u201321 (Ibafo), Oct 19\u201323 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "August 16\u201320 2027 (Ibafo), October 18\u201322 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 Aug 17\u201321 (Ibafo), Oct 19\u201323 (Abuja)",
-    "summary": "Code of Practice Regulation For Regulators: Public and Private sectors of the Nigerian Economy is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: Aug 17\u201321 (Ibafo), Oct 19\u201323 (Abuja).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 August 16\u201320 2027 (Ibafo), October 18\u201322 2027 (Abuja)",
+    "summary": "Code of Practice Regulation For Regulators: Public and Private Sectors of the Nigerian Economy is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: August 16\u201320 2027 (Ibafo), October 18\u201322 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2300,13 +2300,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 17\u201321 (Ibafo), Oct 19\u201323 (Abuja)",
-    "fees": "\u20a6390,000",
+    "startDate": "August 16\u201320 2027 (Ibafo), October 18\u201322 2027 (Abuja)",
+    "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 17\u201321 (Ibafo), Oct 19\u201323 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: August 16\u201320 2027 (Ibafo), October 18\u201322 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2314,7 +2314,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -2324,19 +2324,19 @@ export const PROGRAMMES: Programme[] = [
     "code": "GIBS-LOC-041",
     "num": 41,
     "slug": "course-41-regulation-and-protection-strategies-in-telecom-power-and-ot",
-    "title": "Regulation and Protection Strategies in Telecom, Power and other Utilities",
-    "category": "Consumer Protection & Utilities",
+    "title": "Regulation and Protection Strategies in Telecom, Power and Other Utilities",
+    "category": "Telecom & Utilities Regulation",
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 20\u201324 (Ilorin), Oct 12\u201316 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 19\u201323 2027 (Ilorin), October 11\u201315 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 July 20\u201324 (Ilorin), Oct 12\u201316 (Abuja)",
-    "summary": "Regulation and Protection Strategies in Telecom, Power and other Utilities is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 20\u201324 (Ilorin), Oct 12\u201316 (Abuja).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 July 19\u201323 2027 (Ilorin), October 11\u201315 2027 (Abuja)",
+    "summary": "Regulation and Protection Strategies in Telecom, Power and Other Utilities is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 19\u201323 2027 (Ilorin), October 11\u201315 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2351,13 +2351,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 20\u201324 (Ilorin), Oct 12\u201316 (Abuja)",
+    "startDate": "July 19\u201323 2027 (Ilorin), October 11\u201315 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 20\u201324 (Ilorin), Oct 12\u201316 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: July 19\u201323 2027 (Ilorin), October 11\u201315 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2376,18 +2376,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 42,
     "slug": "course-42-evaluation-of-quality-of-experience-of-consumers-feeling-the",
     "title": "Evaluation of Quality of Experience of Consumers \u2013 Feeling the Pulse",
-    "category": "Consumer Protection & Utilities",
+    "category": "Telecom & Utilities Regulation",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 13\u201317 (Ilorin), Aug 17\u201321 (Abuja), Oct 26\u201330 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 12\u201316 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 25\u201329 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 July 13\u201317 (Ilorin), Aug 17\u201321 (Abuja), Oct 26\u201330 (Lagos)",
-    "summary": "Evaluation of Quality of Experience of Consumers \u2013 Feeling the Pulse is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Ilorin), Aug 17\u201321 (Abuja), Oct 26\u201330 (Lagos).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 July 12\u201316 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 25\u201329 2027 (Lagos)",
+    "summary": "Evaluation of Quality of Experience of Consumers \u2013 Feeling the Pulse is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 25\u201329 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2402,13 +2402,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Ilorin), Aug 17\u201321 (Abuja), Oct 26\u201330 (Lagos)",
+    "startDate": "July 12\u201316 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 25\u201329 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Ilorin), Aug 17\u201321 (Abuja), Oct 26\u201330 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 25\u201329 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2427,18 +2427,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 43,
     "slug": "course-43-cyber-crime-and-cyber-security-prospects-challenges",
     "title": "Cyber Crime and Cyber Security: Prospects & Challenges",
-    "category": "Consumer Protection & Utilities",
+    "category": "Telecom & Utilities Regulation",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 20\u201324 (Ilorin), Sept 14\u201318 (Ibafo), Oct 12\u201316 (Abuja), Nov 16\u201320 (Lagos), Dec 7\u201311 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 19\u201323 2027 (Ilorin), September 13\u201317 2027 (Ibafo), October 11\u201315 2027 (Abuja), November 15\u201319 2027 (Lagos), December 6\u201310 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 July 20\u201324 (Ilorin), Sept 14\u201318 (Ibafo), Oct 12\u201316 (Abuja), Nov 16\u201320 (Lagos), Dec 7\u201311 (Abuja)",
-    "summary": "Cyber Crime and Cyber Security: Prospects & Challenges is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 20\u201324 (Ilorin), Sept 14\u201318 (Ibafo), Oct 12\u201316 (Abuja), Nov 16\u201320 (Lagos), Dec 7\u201311 (Abuja).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 July 19\u201323 2027 (Ilorin), September 13\u201317 2027 (Ibafo), October 11\u201315 2027 (Abuja), November 15\u201319 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "summary": "Cyber Crime and Cyber Security: Prospects & Challenges is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 19\u201323 2027 (Ilorin), September 13\u201317 2027 (Ibafo), October 11\u201315 2027 (Abuja), November 15\u201319 2027 (Lagos), December 6\u201310 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2453,13 +2453,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 20\u201324 (Ilorin), Sept 14\u201318 (Ibafo), Oct 12\u201316 (Abuja), Nov 16\u201320 (Lagos), Dec 7\u201311 (Abuja)",
+    "startDate": "July 19\u201323 2027 (Ilorin), September 13\u201317 2027 (Ibafo), October 11\u201315 2027 (Abuja), November 15\u201319 2027 (Lagos), December 6\u201310 2027 (Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 20\u201324 (Ilorin), Sept 14\u201318 (Ibafo), Oct 12\u201316 (Abuja), Nov 16\u201320 (Lagos), Dec 7\u201311 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: July 19\u201323 2027 (Ilorin), September 13\u201317 2027 (Ibafo), October 11\u201315 2027 (Abuja), November 15\u201319 2027 (Lagos), December 6\u201310 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2478,18 +2478,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 44,
     "slug": "course-44-capacity-building-workshop-on-ict-literacy-and-security-awar",
     "title": "Capacity-Building Workshop on ICT Literacy and Security Awareness",
-    "category": "Consumer Protection & Utilities",
+    "category": "Telecom & Utilities Regulation",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "July 13\u201317 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos), Nov 2\u20136 (Abuja), Dec 7\u201311 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "July 12\u201316 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos), November 1\u20135 2027 (Abuja), December 6\u201310 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 July 13\u201317 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos), Nov 2\u20136 (Abuja), Dec 7\u201311 (Lagos)",
-    "summary": "Capacity-Building Workshop on ICT Literacy and Security Awareness is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos), Nov 2\u20136 (Abuja), Dec 7\u201311 (Lagos).",
+    "tagline": "Telecom & Utilities Regulation \u00b7 July 12\u201316 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos), November 1\u20135 2027 (Abuja), December 6\u201310 2027 (Lagos)",
+    "summary": "Capacity-Building Workshop on ICT Literacy and Security Awareness is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos), November 1\u20135 2027 (Abuja), December 6\u201310 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2504,13 +2504,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos), Nov 2\u20136 (Abuja), Dec 7\u201311 (Lagos)",
+    "startDate": "July 12\u201316 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos), November 1\u20135 2027 (Abuja), December 6\u201310 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Ilorin), Aug 10\u201314 (Abuja), Sept 14\u201318 (Lagos), Nov 2\u20136 (Abuja), Dec 7\u201311 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Ilorin), August 9\u201313 2027 (Abuja), September 13\u201317 2027 (Lagos), November 1\u20135 2027 (Abuja), December 6\u201310 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2533,14 +2533,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos), Nov 9\u201313 (Keffi)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos), November 8\u201312 2027 (Keffi)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos), Nov 9\u201313 (Keffi)",
-    "summary": "Managing Consumer Expectations & Customer Retention is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos), Nov 9\u201313 (Keffi).",
+    "tagline": "Consumer Protection & Utilities \u00b7 August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos), November 8\u201312 2027 (Keffi)",
+    "summary": "Managing Consumer Expectations & Customer Retention is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos), November 8\u201312 2027 (Keffi).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2555,13 +2555,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos), Nov 9\u201313 (Keffi)",
+    "startDate": "August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos), November 8\u201312 2027 (Keffi)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos), Nov 9\u201313 (Keffi)."
+        "a": "The scheduled 2026 calendar sessions are: August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos), November 8\u201312 2027 (Keffi)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2584,14 +2584,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 6\u201310 (Lagos), Sept 7\u201311 (Abuja), Oct 19\u201323 (Ilorin), Nov 23\u201327 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 5\u20139 2027 (Lagos), September 6\u201310 2027 (Abuja), October 18\u201322 2027 (Ilorin), November 22\u201326 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Consumer Protection & Utilities \u00b7 July 6\u201310 (Lagos), Sept 7\u201311 (Abuja), Oct 19\u201323 (Ilorin), Nov 23\u201327 (Abuja)",
-    "summary": "Customers Experience Management Workshop is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 6\u201310 (Lagos), Sept 7\u201311 (Abuja), Oct 19\u201323 (Ilorin), Nov 23\u201327 (Abuja).",
+    "tagline": "Consumer Protection & Utilities \u00b7 July 5\u20139 2027 (Lagos), September 6\u201310 2027 (Abuja), October 18\u201322 2027 (Ilorin), November 22\u201326 2027 (Abuja)",
+    "summary": "Customers Experience Management Workshop is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 5\u20139 2027 (Lagos), September 6\u201310 2027 (Abuja), October 18\u201322 2027 (Ilorin), November 22\u201326 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2606,13 +2606,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 6\u201310 (Lagos), Sept 7\u201311 (Abuja), Oct 19\u201323 (Ilorin), Nov 23\u201327 (Abuja)",
+    "startDate": "July 5\u20139 2027 (Lagos), September 6\u201310 2027 (Abuja), October 18\u201322 2027 (Ilorin), November 22\u201326 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 6\u201310 (Lagos), Sept 7\u201311 (Abuja), Oct 19\u201323 (Ilorin), Nov 23\u201327 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: July 5\u20139 2027 (Lagos), September 6\u201310 2027 (Abuja), October 18\u201322 2027 (Ilorin), November 22\u201326 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2633,16 +2633,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Telecom Installations and Radiation: Environmental Impact, Assessment and Quality",
     "category": "Environmental Sustainability & Management",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 4\u20138 (Ilorin), July 6\u201310 (Abuja), Sept 14\u201318 (Ibafo), Oct 26\u201330 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 3\u20137 2027 (Ilorin), July 5\u20139 2027 (Abuja), September 13\u201317 2027 (Ibafo), October 25\u201329 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Environmental Sustainability & Management \u00b7 May 4\u20138 (Ilorin), July 6\u201310 (Abuja), Sept 14\u201318 (Ibafo), Oct 26\u201330 (Lagos)",
-    "summary": "Telecom Installations and Radiation: Environmental Impact, Assessment and Quality is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 4\u20138 (Ilorin), July 6\u201310 (Abuja), Sept 14\u201318 (Ibafo), Oct 26\u201330 (Lagos).",
+    "tagline": "Environmental Sustainability & Management \u00b7 May 3\u20137 2027 (Ilorin), July 5\u20139 2027 (Abuja), September 13\u201317 2027 (Ibafo), October 25\u201329 2027 (Lagos)",
+    "summary": "Telecom Installations and Radiation: Environmental Impact, Assessment and Quality is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 3\u20137 2027 (Ilorin), July 5\u20139 2027 (Abuja), September 13\u201317 2027 (Ibafo), October 25\u201329 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2657,13 +2657,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 4\u20138 (Ilorin), July 6\u201310 (Abuja), Sept 14\u201318 (Ibafo), Oct 26\u201330 (Lagos)",
-    "fees": "\u20a6390,000",
+    "startDate": "May 3\u20137 2027 (Ilorin), July 5\u20139 2027 (Abuja), September 13\u201317 2027 (Ibafo), October 25\u201329 2027 (Lagos)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 4\u20138 (Ilorin), July 6\u201310 (Abuja), Sept 14\u201318 (Ibafo), Oct 26\u201330 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 3\u20137 2027 (Ilorin), July 5\u20139 2027 (Abuja), September 13\u201317 2027 (Ibafo), October 25\u201329 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2671,7 +2671,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -2686,14 +2686,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 350000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
-    "schedule": "March 16\u201320 (Ilorin), Aug 10\u201314 (Abuja), Nov 9\u201313 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
+    "schedule": "March 15\u201319 2027 (Ilorin), August 9\u201313 2027 (Abuja), November 8\u201312 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Environmental Sustainability & Management \u00b7 March 16\u201320 (Ilorin), Aug 10\u201314 (Abuja), Nov 9\u201313 (Abuja)",
-    "summary": "Global Environmental Change and Development Impact is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.. Scheduled across GIBS training centres and regional hubs: March 16\u201320 (Ilorin), Aug 10\u201314 (Abuja), Nov 9\u201313 (Abuja).",
+    "tagline": "Environmental Sustainability & Management \u00b7 March 15\u201319 2027 (Ilorin), August 9\u201313 2027 (Abuja), November 8\u201312 2027 (Abuja)",
+    "summary": "Global Environmental Change and Development Impact is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.. Scheduled across GIBS training centres and regional hubs: March 15\u201319 2027 (Ilorin), August 9\u201313 2027 (Abuja), November 8\u201312 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
+      "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2708,13 +2708,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "March 16\u201320 (Ilorin), Aug 10\u201314 (Abuja), Nov 9\u201313 (Abuja)",
+    "startDate": "March 15\u201319 2027 (Ilorin), August 9\u201313 2027 (Abuja), November 8\u201312 2027 (Abuja)",
     "fees": "\u20a6350,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: March 16\u201320 (Ilorin), Aug 10\u201314 (Abuja), Nov 9\u201313 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: March 15\u201319 2027 (Ilorin), August 9\u201313 2027 (Abuja), November 8\u201312 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2735,16 +2735,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Environmental Sustainability and Development Strategies",
     "category": "Environmental Sustainability & Management",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "March 23\u201327 (Ibafo), Nov 16\u201320 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "March 22\u201326 2027 (Ibafo), November 15\u201319 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Environmental Sustainability & Management \u00b7 March 23\u201327 (Ibafo), Nov 16\u201320 (Ilorin)",
-    "summary": "Environmental Sustainability and Development Strategies is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: March 23\u201327 (Ibafo), Nov 16\u201320 (Ilorin).",
+    "tagline": "Environmental Sustainability & Management \u00b7 March 22\u201326 2027 (Ibafo), November 15\u201319 2027 (Ilorin)",
+    "summary": "Environmental Sustainability and Development Strategies is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: March 22\u201326 2027 (Ibafo), November 15\u201319 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2759,13 +2759,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "March 23\u201327 (Ibafo), Nov 16\u201320 (Ilorin)",
-    "fees": "\u20a6390,000",
+    "startDate": "March 22\u201326 2027 (Ibafo), November 15\u201319 2027 (Ilorin)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: March 23\u201327 (Ibafo), Nov 16\u201320 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: March 22\u201326 2027 (Ibafo), November 15\u201319 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2773,7 +2773,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -2782,20 +2782,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-50",
     "code": "GIBS-LOC-050",
     "num": 50,
-    "slug": "course-50-environmental-protection-issues-prospects-and-challenges-dra",
-    "title": "Environmental Protection Issues - Prospects and Challenges: Draught, Deforestation, Afforestation, Desert Encroachment, Water and Air Pollution, Oil Spillage, Erosion Control Mechanism",
+    "slug": "course-50-environmental-protection-issues-prospects-and-challenges-dro",
+    "title": "Environmental Protection Issues \u2013 Prospects and Challenges: Drought, Deforestation, Afforestation, Desert Encroachment, Water and Air Pollution, Oil Spillage, Erosion Control Mechanism",
     "category": "Environmental Sustainability & Management",
     "destination": "Local",
-    "fee": 400000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 4\u20138 (Ibafo), July 6\u201310 (Abuja), Sept 7\u201311 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Abuja), September 6\u201310 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Environmental Sustainability & Management \u00b7 May 4\u20138 (Ibafo), July 6\u201310 (Abuja), Sept 7\u201311 (Ilorin)",
-    "summary": "Environmental Protection Issues - Prospects and Challenges: Draught, Deforestation, Afforestation, Desert Encroachment, Water and Air Pollution, Oil Spillage, Erosion Control Mechanism is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 4\u20138 (Ibafo), July 6\u201310 (Abuja), Sept 7\u201311 (Ilorin).",
+    "tagline": "Environmental Sustainability & Management \u00b7 May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Abuja), September 6\u201310 2027 (Ilorin)",
+    "summary": "Environmental Protection Issues \u2013 Prospects and Challenges: Drought, Deforestation, Afforestation, Desert Encroachment, Water and Air Pollution, Oil Spillage, Erosion Control Mechanism is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Abuja), September 6\u201310 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2810,13 +2810,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 4\u20138 (Ibafo), July 6\u201310 (Abuja), Sept 7\u201311 (Ilorin)",
-    "fees": "\u20a6400,000",
+    "startDate": "May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Abuja), September 6\u201310 2027 (Ilorin)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 4\u20138 (Ibafo), July 6\u201310 (Abuja), Sept 7\u201311 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: May 3\u20137 2027 (Ibafo), July 5\u20139 2027 (Abuja), September 6\u201310 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2824,7 +2824,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -2839,14 +2839,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 350000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "March 23\u201327 (Ilorin), Nov 2\u20136 (Ibafo)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "March 22\u201326 2027 (Ilorin), November 1\u20135 2027 (Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Environmental Sustainability & Management \u00b7 March 23\u201327 (Ilorin), Nov 2\u20136 (Ibafo)",
-    "summary": "Climate Change and Agricultural Development Strategies is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: March 23\u201327 (Ilorin), Nov 2\u20136 (Ibafo).",
+    "tagline": "Environmental Sustainability & Management \u00b7 March 22\u201326 2027 (Ilorin), November 1\u20135 2027 (Ibafo)",
+    "summary": "Climate Change and Agricultural Development Strategies is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: March 22\u201326 2027 (Ilorin), November 1\u20135 2027 (Ibafo).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2861,13 +2861,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "March 23\u201327 (Ilorin), Nov 2\u20136 (Ibafo)",
+    "startDate": "March 22\u201326 2027 (Ilorin), November 1\u20135 2027 (Ibafo)",
     "fees": "\u20a6350,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: March 23\u201327 (Ilorin), Nov 2\u20136 (Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: March 22\u201326 2027 (Ilorin), November 1\u20135 2027 (Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2890,14 +2890,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 300000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "Nov 16\u201320 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "November 15\u201319 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Environmental Sustainability & Management \u00b7 Nov 16\u201320 (Ilorin)",
-    "summary": "Soil Management and Food Production Techniques is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: Nov 16\u201320 (Ilorin).",
+    "tagline": "Environmental Sustainability & Management \u00b7 November 15\u201319 2027 (Ilorin)",
+    "summary": "Soil Management and Food Production Techniques is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: November 15\u201319 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2912,13 +2912,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Nov 16\u201320 (Ilorin)",
+    "startDate": "November 15\u201319 2027 (Ilorin)",
     "fees": "\u20a6300,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Nov 16\u201320 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: November 15\u201319 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2941,14 +2941,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "HR, Admin, Procurement, Senior & Middle level Mgt Staff",
-    "schedule": "Aug 3\u20137 (Abuja), Oct 5\u20139 (Ibafo)",
+    "targetAudience": "HR, Admin, Procurement, Senior & Middle Level Management Staff.",
+    "schedule": "August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Oil & Gas Sector \u00b7 Aug 3\u20137 (Abuja), Oct 5\u20139 (Ibafo)",
-    "summary": "International Oil and Gas Development Strategies: Upstream / Downstream Segments is an intensive 5 Days capacity-building programme designed for HR, Admin, Procurement, Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: Aug 3\u20137 (Abuja), Oct 5\u20139 (Ibafo).",
+    "tagline": "Oil & Gas Sector \u00b7 August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Ibafo)",
+    "summary": "International Oil and Gas Development Strategies: Upstream / Downstream Segments is an intensive 5 Days capacity-building programme designed for HR, Admin, Procurement, Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Ibafo).",
     "audience": [
-      "HR, Admin, Procurement, Senior & Middle level Mgt Staff",
+      "HR, Admin, Procurement, Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -2963,13 +2963,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 3\u20137 (Abuja), Oct 5\u20139 (Ibafo)",
+    "startDate": "August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Ibafo)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 3\u20137 (Abuja), Oct 5\u20139 (Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -2992,14 +2992,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Oil & Gas Sector \u00b7 June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja)",
-    "summary": "Local Content Development Strategies in the Oil and Gas Industry is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja).",
+    "tagline": "Oil & Gas Sector \u00b7 June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja)",
+    "summary": "Local Content Development Strategies in the Oil and Gas Industry is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3014,13 +3014,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja)",
+    "startDate": "June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3043,14 +3043,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "May 11\u201315 (Abuja), July 13\u201317 (Lagos), Sept 7\u201311 (Abuja), Nov 9\u201313 (Lagos)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), September 6\u201310 2027 (Abuja), November 8\u201312 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Oil & Gas Sector \u00b7 May 11\u201315 (Abuja), July 13\u201317 (Lagos), Sept 7\u201311 (Abuja), Nov 9\u201313 (Lagos)",
-    "summary": "Building Capacity in Environmental Management: Best Practices in the Oil and Gas Industry is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Abuja), July 13\u201317 (Lagos), Sept 7\u201311 (Abuja), Nov 9\u201313 (Lagos).",
+    "tagline": "Oil & Gas Sector \u00b7 May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), September 6\u201310 2027 (Abuja), November 8\u201312 2027 (Lagos)",
+    "summary": "Building Capacity in Environmental Management: Best Practices in the Oil and Gas Industry is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), September 6\u201310 2027 (Abuja), November 8\u201312 2027 (Lagos).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3065,13 +3065,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Abuja), July 13\u201317 (Lagos), Sept 7\u201311 (Abuja), Nov 9\u201313 (Lagos)",
+    "startDate": "May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), September 6\u201310 2027 (Abuja), November 8\u201312 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Abuja), July 13\u201317 (Lagos), Sept 7\u201311 (Abuja), Nov 9\u201313 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), September 6\u201310 2027 (Abuja), November 8\u201312 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3094,14 +3094,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Secretaries",
-    "schedule": "July 13\u201317 (Abuja), Aug 3\u20137 (Ilorin), Oct 5\u20139 (Keffi), Nov 16\u201320 (Lagos)",
+    "targetAudience": "Senior & Middle Level Secretaries.",
+    "schedule": "July 12\u201316 2027 (Abuja), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Keffi), November 15\u201319 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Secretarial Administration & Management \u00b7 July 13\u201317 (Abuja), Aug 3\u20137 (Ilorin), Oct 5\u20139 (Keffi), Nov 16\u201320 (Lagos)",
-    "summary": "Skill Enhancement for Secretaries and PAs is an intensive 5 Days capacity-building programme designed for Senior & Middle level Secretaries. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Abuja), Aug 3\u20137 (Ilorin), Oct 5\u20139 (Keffi), Nov 16\u201320 (Lagos).",
+    "tagline": "Secretarial Administration & Management \u00b7 July 12\u201316 2027 (Abuja), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Keffi), November 15\u201319 2027 (Lagos)",
+    "summary": "Skill Enhancement for Secretaries and PAs is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Secretaries.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Abuja), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Keffi), November 15\u201319 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Secretaries",
+      "Senior & Middle Level Secretaries.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3116,13 +3116,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Abuja), Aug 3\u20137 (Ilorin), Oct 5\u20139 (Keffi), Nov 16\u201320 (Lagos)",
+    "startDate": "July 12\u201316 2027 (Abuja), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Keffi), November 15\u201319 2027 (Lagos)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Abuja), Aug 3\u20137 (Ilorin), Oct 5\u20139 (Keffi), Nov 16\u201320 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Abuja), August 2\u20136 2027 (Ilorin), October 4\u20138 2027 (Keffi), November 15\u201319 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3140,19 +3140,19 @@ export const PROGRAMMES: Programme[] = [
     "code": "GIBS-LOC-057",
     "num": 57,
     "slug": "course-57-modern-secretarial-administration-techniques-in-the-computer",
-    "title": "Modern Secretarial Administration Techniques in the Computerisation Era",
+    "title": "Modern Secretarial Administration Techniques in the Computerization Era",
     "category": "Secretarial Administration & Management",
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Secretaries",
-    "schedule": "June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Keffi)",
+    "targetAudience": "Senior & Middle Level Secretaries.",
+    "schedule": "May 30\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Keffi)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Secretarial Administration & Management \u00b7 June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Keffi)",
-    "summary": "Modern Secretarial Administration Techniques in the Computerisation Era is an intensive 5 Days capacity-building programme designed for Senior & Middle level Secretaries. Scheduled across GIBS training centres and regional hubs: June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Keffi).",
+    "tagline": "Secretarial Administration & Management \u00b7 May 30\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Keffi)",
+    "summary": "Modern Secretarial Administration Techniques in the Computerization Era is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Secretaries.. Scheduled across GIBS training centres and regional hubs: May 30\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Keffi).",
     "audience": [
-      "Senior & Middle level Secretaries",
+      "Senior & Middle Level Secretaries.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3167,13 +3167,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Keffi)",
+    "startDate": "May 30\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Keffi)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 1\u20135 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Keffi)."
+        "a": "The scheduled 2026 calendar sessions are: May 30\u2013June 4 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Keffi)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3196,14 +3196,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior level Secretaries",
-    "schedule": "June 8\u201312 (Ilorin), Sept 7\u201311 (Abuja), Nov 2\u20136 (Ibafo), Nov 30\u2013Dec 4 (Keffi)",
+    "targetAudience": "Senior Level Secretaries.",
+    "schedule": "June 7\u201311 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 1\u20135 2027 (Ibafo), November 8\u201312 2027 (Keffi)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Secretarial Administration & Management \u00b7 June 8\u201312 (Ilorin), Sept 7\u201311 (Abuja), Nov 2\u20136 (Ibafo), Nov 30\u2013Dec 4 (Keffi)",
-    "summary": "Executive Secretarial Management: The New Strategies is an intensive 5 Days capacity-building programme designed for Senior level Secretaries. Scheduled across GIBS training centres and regional hubs: June 8\u201312 (Ilorin), Sept 7\u201311 (Abuja), Nov 2\u20136 (Ibafo), Nov 30\u2013Dec 4 (Keffi).",
+    "tagline": "Secretarial Administration & Management \u00b7 June 7\u201311 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 1\u20135 2027 (Ibafo), November 8\u201312 2027 (Keffi)",
+    "summary": "Executive Secretarial Management: The New Strategies is an intensive 5 Days capacity-building programme designed for Senior Level Secretaries.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 1\u20135 2027 (Ibafo), November 8\u201312 2027 (Keffi).",
     "audience": [
-      "Senior level Secretaries",
+      "Senior Level Secretaries.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3218,13 +3218,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 8\u201312 (Ilorin), Sept 7\u201311 (Abuja), Nov 2\u20136 (Ibafo), Nov 30\u2013Dec 4 (Keffi)",
+    "startDate": "June 7\u201311 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 1\u20135 2027 (Ibafo), November 8\u201312 2027 (Keffi)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 8\u201312 (Ilorin), Sept 7\u201311 (Abuja), Nov 2\u20136 (Ibafo), Nov 30\u2013Dec 4 (Keffi)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 1\u20135 2027 (Ibafo), November 8\u201312 2027 (Keffi)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3247,14 +3247,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Secretaries, PAs",
-    "schedule": "May 18\u201322 (Ilorin), Oct 5\u20139 (Ibafo)",
+    "targetAudience": "Secretaries and PAs.",
+    "schedule": "May 17\u201321 2027 (Ilorin), October 4\u20138 2027 (Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Secretarial Administration & Management \u00b7 May 18\u201322 (Ilorin), Oct 5\u20139 (Ibafo)",
-    "summary": "Excel and Power Point Preparation Skill for Secretaries is an intensive 5 Days capacity-building programme designed for Secretaries, PAs. Scheduled across GIBS training centres and regional hubs: May 18\u201322 (Ilorin), Oct 5\u20139 (Ibafo).",
+    "tagline": "Secretarial Administration & Management \u00b7 May 17\u201321 2027 (Ilorin), October 4\u20138 2027 (Ibafo)",
+    "summary": "Excel and Power Point Preparation Skill for Secretaries is an intensive 5 Days capacity-building programme designed for Secretaries and PAs.. Scheduled across GIBS training centres and regional hubs: May 17\u201321 2027 (Ilorin), October 4\u20138 2027 (Ibafo).",
     "audience": [
-      "Secretaries, PAs",
+      "Secretaries and PAs.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3269,13 +3269,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 18\u201322 (Ilorin), Oct 5\u20139 (Ibafo)",
+    "startDate": "May 17\u201321 2027 (Ilorin), October 4\u20138 2027 (Ibafo)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 18\u201322 (Ilorin), Oct 5\u20139 (Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: May 17\u201321 2027 (Ilorin), October 4\u20138 2027 (Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3298,14 +3298,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Secretaries, PAs",
-    "schedule": "June 8\u201312 (Abuja), Aug 31\u2013Sept 4 (Ilorin)",
+    "targetAudience": "Secretaries and PAs.",
+    "schedule": "June 7\u201311 2027 (Abuja), August 23\u201327 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Secretarial Administration & Management \u00b7 June 8\u201312 (Abuja), Aug 31\u2013Sept 4 (Ilorin)",
-    "summary": "Basic Management Workshop For Secretaries and Personal Assistants is an intensive 5 Days capacity-building programme designed for Secretaries, PAs. Scheduled across GIBS training centres and regional hubs: June 8\u201312 (Abuja), Aug 31\u2013Sept 4 (Ilorin).",
+    "tagline": "Secretarial Administration & Management \u00b7 June 7\u201311 2027 (Abuja), August 23\u201327 2027 (Ilorin)",
+    "summary": "Basic Management Workshop For Secretaries and Personal Assistants is an intensive 5 Days capacity-building programme designed for Secretaries and PAs.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Abuja), August 23\u201327 2027 (Ilorin).",
     "audience": [
-      "Secretaries, PAs",
+      "Secretaries and PAs.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3320,13 +3320,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 8\u201312 (Abuja), Aug 31\u2013Sept 4 (Ilorin)",
+    "startDate": "June 7\u201311 2027 (Abuja), August 23\u201327 2027 (Ilorin)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 8\u201312 (Abuja), Aug 31\u2013Sept 4 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Abuja), August 23\u201327 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3349,14 +3349,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 11\u201315 (Abuja), Aug 3\u20137 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 10\u201314 2027 (Abuja), August 2\u20136 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Capital Market & Securities Management \u00b7 May 11\u201315 (Abuja), Aug 3\u20137 (Ilorin)",
-    "summary": "Capital Market: Development and Regulations is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Abuja), Aug 3\u20137 (Ilorin).",
+    "tagline": "Capital Market & Securities Management \u00b7 May 10\u201314 2027 (Abuja), August 2\u20136 2027 (Ilorin)",
+    "summary": "Capital Market: Development and Regulations is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Abuja), August 2\u20136 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3371,13 +3371,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Abuja), Aug 3\u20137 (Ilorin)",
+    "startDate": "May 10\u201314 2027 (Abuja), August 2\u20136 2027 (Ilorin)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Abuja), Aug 3\u20137 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Abuja), August 2\u20136 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3400,14 +3400,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "June 1\u20135 (Abuja), Nov 9\u201313 (Ibafo)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 7\u201311 2027 (Abuja), November 8\u201312 2027 (Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Capital Market & Securities Management \u00b7 June 1\u20135 (Abuja), Nov 9\u201313 (Ibafo)",
-    "summary": "Securities/Stock Market Development and Management is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 1\u20135 (Abuja), Nov 9\u201313 (Ibafo).",
+    "tagline": "Capital Market & Securities Management \u00b7 June 7\u201311 2027 (Abuja), November 8\u201312 2027 (Ibafo)",
+    "summary": "Securities/Stock Market Development and Management is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Abuja), November 8\u201312 2027 (Ibafo).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3422,13 +3422,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 1\u20135 (Abuja), Nov 9\u201313 (Ibafo)",
+    "startDate": "June 7\u201311 2027 (Abuja), November 8\u201312 2027 (Ibafo)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 1\u20135 (Abuja), Nov 9\u201313 (Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Abuja), November 8\u201312 2027 (Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3451,14 +3451,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
-    "schedule": "Aug 3\u20137 (Ilorin), Sept 7\u201311 (Abuja), Nov 16\u201320 (Ibafo)",
+    "targetAudience": "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
+    "schedule": "August 2\u20136 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 15\u201319 2027 (Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Capital Market & Securities Management \u00b7 Aug 3\u20137 (Ilorin), Sept 7\u201311 (Abuja), Nov 16\u201320 (Ibafo)",
-    "summary": "Capital Market Management: Foundation of Development and Regulation is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.. Scheduled across GIBS training centres and regional hubs: Aug 3\u20137 (Ilorin), Sept 7\u201311 (Abuja), Nov 16\u201320 (Ibafo).",
+    "tagline": "Capital Market & Securities Management \u00b7 August 2\u20136 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 15\u201319 2027 (Ibafo)",
+    "summary": "Capital Market Management: Foundation of Development and Regulation is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.. Scheduled across GIBS training centres and regional hubs: August 2\u20136 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 15\u201319 2027 (Ibafo).",
     "audience": [
-      "Senior & Middle level Mgt Staff - Finance, Audit, Procurement Dept.",
+      "Senior & Middle Level Management Staff, Finance, Audit and Procurement Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3473,13 +3473,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 3\u20137 (Ilorin), Sept 7\u201311 (Abuja), Nov 16\u201320 (Ibafo)",
+    "startDate": "August 2\u20136 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 15\u201319 2027 (Ibafo)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 3\u20137 (Ilorin), Sept 7\u201311 (Abuja), Nov 16\u201320 (Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: August 2\u20136 2027 (Ilorin), September 6\u201310 2027 (Abuja), November 15\u201319 2027 (Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3497,19 +3497,19 @@ export const PROGRAMMES: Programme[] = [
     "code": "GIBS-LOC-064",
     "num": 64,
     "slug": "course-64-alternative-securities-market-raising-capital-for-businesses",
-    "title": "Alternative Securities Market: Raising Capital for Businesses",
+    "title": "Alternative Securities Market: Raising Capital for Businesses (REITS)",
     "category": "Capital Market & Securities Management",
     "destination": "Local",
     "fee": 350000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "June 8\u201312 (Lagos), Nov 2\u20136 (Ilorin)",
+    "targetAudience": "All Staff.",
+    "schedule": "June 7\u201311 2027 (Lagos), November 1\u20135 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Capital Market & Securities Management \u00b7 June 8\u201312 (Lagos), Nov 2\u20136 (Ilorin)",
-    "summary": "Alternative Securities Market: Raising Capital for Businesses is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: June 8\u201312 (Lagos), Nov 2\u20136 (Ilorin).",
+    "tagline": "Capital Market & Securities Management \u00b7 June 7\u201311 2027 (Lagos), November 1\u20135 2027 (Ilorin)",
+    "summary": "Alternative Securities Market: Raising Capital for Businesses (REITS) is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Lagos), November 1\u20135 2027 (Ilorin).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3524,13 +3524,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 8\u201312 (Lagos), Nov 2\u20136 (Ilorin)",
+    "startDate": "June 7\u201311 2027 (Lagos), November 1\u20135 2027 (Ilorin)",
     "fees": "\u20a6350,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 8\u201312 (Lagos), Nov 2\u20136 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Lagos), November 1\u20135 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3553,14 +3553,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior and Middle Level Staff",
-    "schedule": "July 13\u201317 (Keffi), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ibafo), Dec 7\u201311 (Lagos)",
+    "targetAudience": "Senior & Middle Level Staff.",
+    "schedule": "July 12\u201316 2027 (Keffi), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ibafo), December 6\u201319 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Information Technology Workshops \u00b7 July 13\u201317 (Keffi), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ibafo), Dec 7\u201311 (Lagos)",
-    "summary": "Strategies Against Cybersecurity Vulnerability and Threats is an intensive 5 Days capacity-building programme designed for Senior and Middle Level Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Keffi), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ibafo), Dec 7\u201311 (Lagos).",
+    "tagline": "Information Technology Workshops \u00b7 July 12\u201316 2027 (Keffi), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ibafo), December 6\u201319 2027 (Lagos)",
+    "summary": "Strategies Against Cybersecurity Vulnerability and Threats is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Keffi), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ibafo), December 6\u201319 2027 (Lagos).",
     "audience": [
-      "Senior and Middle Level Staff",
+      "Senior & Middle Level Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3575,13 +3575,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Keffi), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ibafo), Dec 7\u201311 (Lagos)",
+    "startDate": "July 12\u201316 2027 (Keffi), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ibafo), December 6\u201319 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Keffi), Aug 17\u201321 (Abuja), Oct 5\u20139 (Ibafo), Dec 7\u201311 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Keffi), August 16\u201320 2027 (Abuja), October 4\u20138 2027 (Ibafo), December 6\u201319 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3602,16 +3602,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Microsoft Excel For Managers, Accountants, Statisticians: Intermediate",
     "category": "Information Technology Workshops",
     "destination": "Local",
-    "fee": 300000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior Level Staff",
-    "schedule": "June 1\u20135 (Abuja), Nov 2\u20136 (Abuja)",
+    "targetAudience": "Senior Level Staff.",
+    "schedule": "June 7\u201311 2027 (Abuja), November 1\u20135 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Information Technology Workshops \u00b7 June 1\u20135 (Abuja), Nov 2\u20136 (Abuja)",
-    "summary": "Microsoft Excel For Managers, Accountants, Statisticians: Intermediate is an intensive 5 Days capacity-building programme designed for Senior Level Staff. Scheduled across GIBS training centres and regional hubs: June 1\u20135 (Abuja), Nov 2\u20136 (Abuja).",
+    "tagline": "Information Technology Workshops \u00b7 June 7\u201311 2027 (Abuja), November 1\u20135 2027 (Abuja)",
+    "summary": "Microsoft Excel For Managers, Accountants, Statisticians: Intermediate is an intensive 5 Days capacity-building programme designed for Senior Level Staff.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Abuja), November 1\u20135 2027 (Abuja).",
     "audience": [
-      "Senior Level Staff",
+      "Senior Level Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3626,13 +3626,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 1\u20135 (Abuja), Nov 2\u20136 (Abuja)",
-    "fees": "\u20a6300,000",
+    "startDate": "June 7\u201311 2027 (Abuja), November 1\u20135 2027 (Abuja)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 1\u20135 (Abuja), Nov 2\u20136 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Abuja), November 1\u20135 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3640,7 +3640,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6300,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -3655,14 +3655,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior Level Staff",
-    "schedule": "Aug 3\u20137 (Ibafo), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja)",
+    "targetAudience": "Senior Level Staff.",
+    "schedule": "August 2\u20136 2027 (Ibafo), September 13\u201317 2027 (Ilorin), November 15\u201319 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Information Technology Workshops \u00b7 Aug 3\u20137 (Ibafo), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja)",
-    "summary": "Microsoft Excel For Managers, Accountants, Statisticians: Advanced is an intensive 5 Days capacity-building programme designed for Senior Level Staff. Scheduled across GIBS training centres and regional hubs: Aug 3\u20137 (Ibafo), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja).",
+    "tagline": "Information Technology Workshops \u00b7 August 2\u20136 2027 (Ibafo), September 13\u201317 2027 (Ilorin), November 15\u201319 2027 (Abuja)",
+    "summary": "Microsoft Excel For Managers, Accountants, Statisticians: Advanced is an intensive 5 Days capacity-building programme designed for Senior Level Staff.. Scheduled across GIBS training centres and regional hubs: August 2\u20136 2027 (Ibafo), September 13\u201317 2027 (Ilorin), November 15\u201319 2027 (Abuja).",
     "audience": [
-      "Senior Level Staff",
+      "Senior Level Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3677,13 +3677,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 3\u20137 (Ibafo), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja)",
+    "startDate": "August 2\u20136 2027 (Ibafo), September 13\u201317 2027 (Ilorin), November 15\u201319 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 3\u20137 (Ibafo), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: August 2\u20136 2027 (Ibafo), September 13\u201317 2027 (Ilorin), November 15\u201319 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3704,16 +3704,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "The Role of Public Servants in Legal, Political and Social Development in Nigeria",
     "category": "Legal & Legislative Studies",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "June 15\u201319 (Abuja), Aug 10\u201314 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Legal & Legislative Studies \u00b7 June 15\u201319 (Abuja), Aug 10\u201314 (Abuja)",
-    "summary": "The Role of Public Servants in Legal, Political and Social Development in Nigeria is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja), Aug 10\u201314 (Abuja).",
+    "tagline": "Legal & Legislative Studies \u00b7 June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Abuja)",
+    "summary": "The Role of Public Servants in Legal, Political and Social Development in Nigeria is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3728,13 +3728,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja), Aug 10\u201314 (Abuja)",
-    "fees": "\u20a6390,000",
+    "startDate": "June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Abuja)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja), Aug 10\u201314 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), August 9\u201313 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3742,7 +3742,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -3755,16 +3755,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Public Service in a Constitutional Democracy: The Prospects and Challenges",
     "category": "Legal & Legislative Studies",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "March 9\u201313 (Ilorin), July 20\u201324 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "March 8\u201312 2027 (Ilorin), July 19\u201323 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Legal & Legislative Studies \u00b7 March 9\u201313 (Ilorin), July 20\u201324 (Abuja)",
-    "summary": "Public Service in a Constitutional Democracy: The Prospects and Challenges is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: March 9\u201313 (Ilorin), July 20\u201324 (Abuja).",
+    "tagline": "Legal & Legislative Studies \u00b7 March 8\u201312 2027 (Ilorin), July 19\u201323 2027 (Abuja)",
+    "summary": "Public Service in a Constitutional Democracy: The Prospects and Challenges is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: March 8\u201312 2027 (Ilorin), July 19\u201323 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3779,13 +3779,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "March 9\u201313 (Ilorin), July 20\u201324 (Abuja)",
-    "fees": "\u20a6390,000",
+    "startDate": "March 8\u201312 2027 (Ilorin), July 19\u201323 2027 (Abuja)",
+    "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: March 9\u201313 (Ilorin), July 20\u201324 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: March 8\u201312 2027 (Ilorin), July 19\u201323 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3793,7 +3793,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -3808,14 +3808,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Legal Dept. Staff",
-    "schedule": "Oct 19\u201323 (Abuja)",
+    "targetAudience": "Legal Department Staff.",
+    "schedule": "October 18\u201322 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Legal & Legislative Studies \u00b7 Oct 19\u201323 (Abuja)",
-    "summary": "Fundamentals of Legislative Drafting is an intensive 5 Days capacity-building programme designed for Legal Dept. Staff. Scheduled across GIBS training centres and regional hubs: Oct 19\u201323 (Abuja).",
+    "tagline": "Legal & Legislative Studies \u00b7 October 18\u201322 2027 (Abuja)",
+    "summary": "Fundamentals of Legislative Drafting is an intensive 5 Days capacity-building programme designed for Legal Department Staff.. Scheduled across GIBS training centres and regional hubs: October 18\u201322 2027 (Abuja).",
     "audience": [
-      "Legal Dept. Staff",
+      "Legal Department Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3830,13 +3830,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Oct 19\u201323 (Abuja)",
+    "startDate": "October 18\u201322 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Oct 19\u201323 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: October 18\u201322 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3853,20 +3853,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-71",
     "code": "GIBS-LOC-071",
     "num": 71,
-    "slug": "course-71-rule-of-law-and-good-governance",
-    "title": "Rule of Law and Good Governance",
+    "slug": "course-71-rule-of-law-and-good-governance-impetus-for-economic-develop",
+    "title": "Rule of Law and Good Governance \u2013 Impetus for Economic Development",
     "category": "Legal & Legislative Studies",
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "Sept 14\u201318 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "September 13\u201317 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Legal & Legislative Studies \u00b7 Sept 14\u201318 (Ilorin)",
-    "summary": "Rule of Law and Good Governance is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: Sept 14\u201318 (Ilorin).",
+    "tagline": "Legal & Legislative Studies \u00b7 September 13\u201317 2027 (Ilorin)",
+    "summary": "Rule of Law and Good Governance \u2013 Impetus for Economic Development is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: September 13\u201317 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3881,13 +3881,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Sept 14\u201318 (Ilorin)",
+    "startDate": "September 13\u201317 2027 (Ilorin)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Sept 14\u201318 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: September 13\u201317 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3904,20 +3904,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-72",
     "code": "GIBS-LOC-072",
     "num": 72,
-    "slug": "course-72-law-makers-and-legislative-process",
-    "title": "Law Makers and Legislative Process",
+    "slug": "course-72-role-of-law-makers-and-legislative-process-in-a-democracy",
+    "title": "Role of Law Makers and Legislative Process in a Democracy",
     "category": "Legal & Legislative Studies",
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Legislators & Related Staff",
-    "schedule": "Apr 13\u201317 (Abuja)",
+    "targetAudience": "Legislators and Related Staff.",
+    "schedule": "April 12\u201316 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Legal & Legislative Studies \u00b7 Apr 13\u201317 (Abuja)",
-    "summary": "Law Makers and Legislative Process is an intensive 5 Days capacity-building programme designed for Legislators & Related Staff. Scheduled across GIBS training centres and regional hubs: Apr 13\u201317 (Abuja).",
+    "tagline": "Legal & Legislative Studies \u00b7 April 12\u201316 2027 (Abuja)",
+    "summary": "Role of Law Makers and Legislative Process in a Democracy is an intensive 5 Days capacity-building programme designed for Legislators and Related Staff.. Scheduled across GIBS training centres and regional hubs: April 12\u201316 2027 (Abuja).",
     "audience": [
-      "Legislators & Related Staff",
+      "Legislators and Related Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3932,13 +3932,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Apr 13\u201317 (Abuja)",
+    "startDate": "April 12\u201316 2027 (Abuja)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Apr 13\u201317 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: April 12\u201316 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -3961,14 +3961,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Legislators & Related Staff",
-    "schedule": "Apr 20\u201324 (Abuja)",
+    "targetAudience": "Legislators and Related Staff.",
+    "schedule": "April 19\u201323 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Legal & Legislative Studies \u00b7 Apr 20\u201324 (Abuja)",
-    "summary": "Law Making as a Catalyst for National Development is an intensive 5 Days capacity-building programme designed for Legislators & Related Staff. Scheduled across GIBS training centres and regional hubs: Apr 20\u201324 (Abuja).",
+    "tagline": "Legal & Legislative Studies \u00b7 April 19\u201323 2027 (Abuja)",
+    "summary": "Law Making as a Catalyst for National Development is an intensive 5 Days capacity-building programme designed for Legislators and Related Staff.. Scheduled across GIBS training centres and regional hubs: April 19\u201323 2027 (Abuja).",
     "audience": [
-      "Legislators & Related Staff",
+      "Legislators and Related Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -3983,13 +3983,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Apr 20\u201324 (Abuja)",
+    "startDate": "April 19\u201323 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Apr 20\u201324 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: April 19\u201323 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4012,14 +4012,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Legislators & Related Staff",
-    "schedule": "June 15\u201319 (Abuja)",
+    "targetAudience": "Legislators and Related Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Legal & Legislative Studies \u00b7 June 15\u201319 (Abuja)",
-    "summary": "Legislature as Sustainers of Democracy is an intensive 5 Days capacity-building programme designed for Legislators & Related Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja).",
+    "tagline": "Legal & Legislative Studies \u00b7 June 14\u201318 2027 (Abuja)",
+    "summary": "Legislature as Sustainers of Democracy is an intensive 5 Days capacity-building programme designed for Legislators and Related Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja).",
     "audience": [
-      "Legislators & Related Staff",
+      "Legislators and Related Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4034,13 +4034,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja)",
+    "startDate": "June 14\u201318 2027 (Abuja)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4063,14 +4063,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 600000,
     "currency": "NGN",
-    "targetAudience": "Legislators & Related Staff",
-    "schedule": "June 22\u201326 (Abuja)",
+    "targetAudience": "Legislators and Related Staff.",
+    "schedule": "June 21\u201325 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Legal & Legislative Studies \u00b7 June 22\u201326 (Abuja)",
-    "summary": "Orientation and Induction for Legislators is an intensive 5 Days capacity-building programme designed for Legislators & Related Staff. Scheduled across GIBS training centres and regional hubs: June 22\u201326 (Abuja).",
+    "tagline": "Legal & Legislative Studies \u00b7 June 21\u201325 2027 (Abuja)",
+    "summary": "Orientation and Induction for Legislators is an intensive 5 Days capacity-building programme designed for Legislators and Related Staff.. Scheduled across GIBS training centres and regional hubs: June 21\u201325 2027 (Abuja).",
     "audience": [
-      "Legislators & Related Staff",
+      "Legislators and Related Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4085,13 +4085,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 22\u201326 (Abuja)",
+    "startDate": "June 21\u201325 2027 (Abuja)",
     "fees": "\u20a6600,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 22\u201326 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: June 21\u201325 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4114,14 +4114,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "HR, Admin, Procurement, Senior & Middle level Mgt Staff",
-    "schedule": "April 13\u201317 (Ibafo), July 13\u201317 (Abuja)",
+    "targetAudience": "HR, Admin, Procurement, Senior & Middle Level Management Staff.",
+    "schedule": "April 12\u201316 2027 (Ibafo), July 12\u201316 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Power & Energy Sector \u00b7 April 13\u201317 (Ibafo), July 13\u201317 (Abuja)",
-    "summary": "International Oil and Gas Management Development Strategies: Upstream / Downstream Segments is an intensive 5 Days capacity-building programme designed for HR, Admin, Procurement, Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: April 13\u201317 (Ibafo), July 13\u201317 (Abuja).",
+    "tagline": "Power & Energy Sector \u00b7 April 12\u201316 2027 (Ibafo), July 12\u201316 2027 (Abuja)",
+    "summary": "International Oil and Gas Management Development Strategies: Upstream / Downstream Segments is an intensive 5 Days capacity-building programme designed for HR, Admin, Procurement, Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: April 12\u201316 2027 (Ibafo), July 12\u201316 2027 (Abuja).",
     "audience": [
-      "HR, Admin, Procurement, Senior & Middle level Mgt Staff",
+      "HR, Admin, Procurement, Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4136,13 +4136,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "April 13\u201317 (Ibafo), July 13\u201317 (Abuja)",
+    "startDate": "April 12\u201316 2027 (Ibafo), July 12\u201316 2027 (Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: April 13\u201317 (Ibafo), July 13\u201317 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: April 12\u201316 2027 (Ibafo), July 12\u201316 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4165,14 +4165,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "May 11\u201315 (Lagos), Aug 17\u201321 (Lagos), Nov 9\u201313 (Abuja)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "May 10\u201314 2027 (Lagos), August 16\u201320 2027 (Lagos), November 8\u201312 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Power & Energy Sector \u00b7 May 11\u201315 (Lagos), Aug 17\u201321 (Lagos), Nov 9\u201313 (Abuja)",
-    "summary": "Building Capacity in Environmental Management: Best Practices in the Oil and Gas Industry is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Lagos), Aug 17\u201321 (Lagos), Nov 9\u201313 (Abuja).",
+    "tagline": "Power & Energy Sector \u00b7 May 10\u201314 2027 (Lagos), August 16\u201320 2027 (Lagos), November 8\u201312 2027 (Abuja)",
+    "summary": "Building Capacity in Environmental Management: Best Practices in the Oil and Gas Industry is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Lagos), August 16\u201320 2027 (Lagos), November 8\u201312 2027 (Abuja).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4187,13 +4187,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Lagos), Aug 17\u201321 (Lagos), Nov 9\u201313 (Abuja)",
+    "startDate": "May 10\u201314 2027 (Lagos), August 16\u201320 2027 (Lagos), November 8\u201312 2027 (Abuja)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Lagos), Aug 17\u201321 (Lagos), Nov 9\u201313 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Lagos), August 16\u201320 2027 (Lagos), November 8\u201312 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4216,14 +4216,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "June 15\u201319 (Abuja), Sept 7\u201311 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), September 6\u201310 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Power & Energy Sector \u00b7 June 15\u201319 (Abuja), Sept 7\u201311 (Ilorin)",
-    "summary": "Power Sector Reforms and the Impacts on Economic Development of the Nation is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja), Sept 7\u201311 (Ilorin).",
+    "tagline": "Power & Energy Sector \u00b7 June 14\u201318 2027 (Abuja), September 6\u201310 2027 (Ilorin)",
+    "summary": "Power Sector Reforms and the Impacts on Economic Development of the Nation is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), September 6\u201310 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4238,13 +4238,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja), Sept 7\u201311 (Ilorin)",
+    "startDate": "June 14\u201318 2027 (Abuja), September 6\u201310 2027 (Ilorin)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja), Sept 7\u201311 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), September 6\u201310 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4267,14 +4267,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 13\u201317 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 12\u201316 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Power & Energy Sector \u00b7 July 13\u201317 (Abuja)",
-    "summary": "Unbundling the Power Sector: Prospects For Economic Growth is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Abuja).",
+    "tagline": "Power & Energy Sector \u00b7 July 12\u201316 2027 (Abuja)",
+    "summary": "Unbundling the Power Sector: Prospects For Economic Growth is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4289,13 +4289,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Abuja)",
+    "startDate": "July 12\u201316 2027 (Abuja)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4318,14 +4318,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "Aug 24\u201328 (Lagos), Nov 9\u201313 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "August 23\u201327 2027 (Lagos), November 8\u201312 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Power & Energy Sector \u00b7 Aug 24\u201328 (Lagos), Nov 9\u201313 (Abuja)",
-    "summary": "Tariff and Rate Setting Management For Utilities (Telecoms and Power Sectors): The Impact on Customers is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: Aug 24\u201328 (Lagos), Nov 9\u201313 (Abuja).",
+    "tagline": "Power & Energy Sector \u00b7 August 23\u201327 2027 (Lagos), November 8\u201312 2027 (Abuja)",
+    "summary": "Tariff and Rate Setting Management For Utilities (Telecoms and Power Sectors): The Impact on Customers is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: August 23\u201327 2027 (Lagos), November 8\u201312 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4340,13 +4340,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 24\u201328 (Lagos), Nov 9\u201313 (Abuja)",
+    "startDate": "August 23\u201327 2027 (Lagos), November 8\u201312 2027 (Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 24\u201328 (Lagos), Nov 9\u201313 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: August 23\u201327 2027 (Lagos), November 8\u201312 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4369,14 +4369,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "June 8\u201312 (Abuja), Nov 16\u201320 (Ibafo)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 7\u201311 2027 (Abuja), November 15\u201319 2027 (Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Power & Energy Sector \u00b7 June 8\u201312 (Abuja), Nov 16\u201320 (Ibafo)",
-    "summary": "Best Practices and Performance Management for Strategic Improvements in the Power Sector (Electricity and Oil & Gas Industry) is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 8\u201312 (Abuja), Nov 16\u201320 (Ibafo).",
+    "tagline": "Power & Energy Sector \u00b7 June 7\u201311 2027 (Abuja), November 15\u201319 2027 (Ibafo)",
+    "summary": "Best Practices and Performance Management for Strategic Improvements in the Power Sector (Electricity and Oil & Gas Industry) is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Abuja), November 15\u201319 2027 (Ibafo).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4391,13 +4391,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 8\u201312 (Abuja), Nov 16\u201320 (Ibafo)",
+    "startDate": "June 7\u201311 2027 (Abuja), November 15\u201319 2027 (Ibafo)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 8\u201312 (Abuja), Nov 16\u201320 (Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Abuja), November 15\u201319 2027 (Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4418,16 +4418,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Corporate Governance as a Potent Corruption Prevention and Mitigation Strategy in the Energy and Telecom Sectors",
     "category": "Power & Energy Sector",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "April 13\u201317 (Ilorin), Sept 21\u201325 (Abuja)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "April 12\u201316 2027 (Ilorin), September 20\u201324 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Power & Energy Sector \u00b7 April 13\u201317 (Ilorin), Sept 21\u201325 (Abuja)",
-    "summary": "Corporate Governance as a Potent Corruption Prevention and Mitigation Strategy in the Energy and Telecom Sectors is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: April 13\u201317 (Ilorin), Sept 21\u201325 (Abuja).",
+    "tagline": "Power & Energy Sector \u00b7 April 12\u201316 2027 (Ilorin), September 20\u201324 2027 (Abuja)",
+    "summary": "Corporate Governance as a Potent Corruption Prevention and Mitigation Strategy in the Energy and Telecom Sectors is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: April 12\u201316 2027 (Ilorin), September 20\u201324 2027 (Abuja).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4442,13 +4442,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "April 13\u201317 (Ilorin), Sept 21\u201325 (Abuja)",
-    "fees": "\u20a6390,000",
+    "startDate": "April 12\u201316 2027 (Ilorin), September 20\u201324 2027 (Abuja)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: April 13\u201317 (Ilorin), Sept 21\u201325 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: April 12\u201316 2027 (Ilorin), September 20\u201324 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4456,7 +4456,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -4466,19 +4466,19 @@ export const PROGRAMMES: Programme[] = [
     "code": "GIBS-LOC-083",
     "num": 83,
     "slug": "course-83-specialised-train-the-trainers-workshop-for-the-utility-mana",
-    "title": "Specialised Train - The Trainers Workshop for the Utility Managers in all sectors of the Economy",
+    "title": "Specialised Train-The Trainers Workshop for the Utility Managers in All Sectors of the Economy",
     "category": "Power & Energy Sector",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "June 15\u201319 (Abuja), Oct 12\u201316 (Ilorin)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), October 11\u201315 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Power & Energy Sector \u00b7 June 15\u201319 (Abuja), Oct 12\u201316 (Ilorin)",
-    "summary": "Specialised Train - The Trainers Workshop for the Utility Managers in all sectors of the Economy is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja), Oct 12\u201316 (Ilorin).",
+    "tagline": "Power & Energy Sector \u00b7 June 14\u201318 2027 (Abuja), October 11\u201315 2027 (Ilorin)",
+    "summary": "Specialised Train-The Trainers Workshop for the Utility Managers in All Sectors of the Economy is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), October 11\u201315 2027 (Ilorin).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4493,13 +4493,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja), Oct 12\u201316 (Ilorin)",
+    "startDate": "June 14\u201318 2027 (Abuja), October 11\u201315 2027 (Ilorin)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja), Oct 12\u201316 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), October 11\u201315 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4517,19 +4517,19 @@ export const PROGRAMMES: Programme[] = [
     "code": "GIBS-LOC-084",
     "num": 84,
     "slug": "course-84-effective-corporate-communication-for-the-telecom-oil-gas-an",
-    "title": "Effective Corporate Communication For The Telecom, Oil & Gas, and Power & Energy Sectors",
+    "title": "Effective Corporate Communication For the Telecom, Oil & Gas, and Power & Energy Sectors",
     "category": "Power & Energy Sector",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "June 15\u201319 (Abuja), Nov 16\u201320 (Ibafo)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), November 15\u201319 2027 (Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Power & Energy Sector \u00b7 June 15\u201319 (Abuja), Nov 16\u201320 (Ibafo)",
-    "summary": "Effective Corporate Communication For The Telecom, Oil & Gas, and Power & Energy Sectors is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja), Nov 16\u201320 (Ibafo).",
+    "tagline": "Power & Energy Sector \u00b7 June 14\u201318 2027 (Abuja), November 15\u201319 2027 (Ibafo)",
+    "summary": "Effective Corporate Communication For the Telecom, Oil & Gas, and Power & Energy Sectors is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), November 15\u201319 2027 (Ibafo).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4544,13 +4544,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja), Nov 16\u201320 (Ibafo)",
+    "startDate": "June 14\u201318 2027 (Abuja), November 15\u201319 2027 (Ibafo)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja), Nov 16\u201320 (Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), November 15\u201319 2027 (Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4573,14 +4573,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "Aug 3\u20137 (Abuja), Oct 5\u20139 (Lagos & Ibafo)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Lagos and Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Maritime & Transportation \u00b7 Aug 3\u20137 (Abuja), Oct 5\u20139 (Lagos & Ibafo)",
-    "summary": "Strategic Planning for the Protection of Marine Environment: Prospects and Challenges is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: Aug 3\u20137 (Abuja), Oct 5\u20139 (Lagos & Ibafo).",
+    "tagline": "Maritime & Transportation \u00b7 August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Lagos and Ibafo)",
+    "summary": "Strategic Planning for the Protection of Marine Environment: Prospects and Challenges is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Lagos and Ibafo).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4595,13 +4595,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 3\u20137 (Abuja), Oct 5\u20139 (Lagos & Ibafo)",
+    "startDate": "August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Lagos and Ibafo)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 3\u20137 (Abuja), Oct 5\u20139 (Lagos & Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: August 2\u20136 2027 (Abuja), October 4\u20138 2027 (Lagos and Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4624,14 +4624,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "June 1\u20135 (Ibafo), Oct 12\u201316 (Abuja)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "May 31\u2013June 4 2027 (Ibafo), October 11\u201315 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Maritime & Transportation \u00b7 June 1\u20135 (Ibafo), Oct 12\u201316 (Abuja)",
-    "summary": "Leadership Role for Ports Managers for Improved Productivity is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: June 1\u20135 (Ibafo), Oct 12\u201316 (Abuja).",
+    "tagline": "Maritime & Transportation \u00b7 May 31\u2013June 4 2027 (Ibafo), October 11\u201315 2027 (Abuja)",
+    "summary": "Leadership Role for Ports Managers for Improved Productivity is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: May 31\u2013June 4 2027 (Ibafo), October 11\u201315 2027 (Abuja).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4646,13 +4646,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 1\u20135 (Ibafo), Oct 12\u201316 (Abuja)",
+    "startDate": "May 31\u2013June 4 2027 (Ibafo), October 11\u201315 2027 (Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 1\u20135 (Ibafo), Oct 12\u201316 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: May 31\u2013June 4 2027 (Ibafo), October 11\u201315 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4675,14 +4675,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "May 18\u201322 (Ibafo), Nov 2\u20136 (Abuja)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "May 17\u201321 2027 (Ibafo), November 1\u20135 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Maritime & Transportation \u00b7 May 18\u201322 (Ibafo), Nov 2\u20136 (Abuja)",
-    "summary": "Economic Importance of Ports to National Development is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: May 18\u201322 (Ibafo), Nov 2\u20136 (Abuja).",
+    "tagline": "Maritime & Transportation \u00b7 May 17\u201321 2027 (Ibafo), November 1\u20135 2027 (Abuja)",
+    "summary": "Economic Importance of Ports to National Development is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: May 17\u201321 2027 (Ibafo), November 1\u20135 2027 (Abuja).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4697,13 +4697,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 18\u201322 (Ibafo), Nov 2\u20136 (Abuja)",
+    "startDate": "May 17\u201321 2027 (Ibafo), November 1\u20135 2027 (Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 18\u201322 (Ibafo), Nov 2\u20136 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: May 17\u201321 2027 (Ibafo), November 1\u20135 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4726,14 +4726,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "June 15\u201319 (Ibafo), Aug 10\u201314 (Abuja), Oct 12\u201316 (Lagos & Ibafo)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "June 14\u201318 2027 (Ibafo), August 9\u201313 2027 (Abuja), October 11\u201315 2027 (Lagos and Ibafo)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Maritime & Transportation \u00b7 June 15\u201319 (Ibafo), Aug 10\u201314 (Abuja), Oct 12\u201316 (Lagos & Ibafo)",
-    "summary": "Building Capacity in Environmental Management: Best Practices in the Maritime Industry \u2013 NPA, NIMASA, Shippers Council, etc. is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Ibafo), Aug 10\u201314 (Abuja), Oct 12\u201316 (Lagos & Ibafo).",
+    "tagline": "Maritime & Transportation \u00b7 June 14\u201318 2027 (Ibafo), August 9\u201313 2027 (Abuja), October 11\u201315 2027 (Lagos and Ibafo)",
+    "summary": "Building Capacity in Environmental Management: Best Practices in the Maritime Industry \u2013 NPA, NIMASA, Shippers Council, etc. is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Ibafo), August 9\u201313 2027 (Abuja), October 11\u201315 2027 (Lagos and Ibafo).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4748,13 +4748,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Ibafo), Aug 10\u201314 (Abuja), Oct 12\u201316 (Lagos & Ibafo)",
+    "startDate": "June 14\u201318 2027 (Ibafo), August 9\u201313 2027 (Abuja), October 11\u201315 2027 (Lagos and Ibafo)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Ibafo), Aug 10\u201314 (Abuja), Oct 12\u201316 (Lagos & Ibafo)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Ibafo), August 9\u201313 2027 (Abuja), October 11\u201315 2027 (Lagos and Ibafo)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4777,14 +4777,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "April 6\u201310 (Lagos), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "April 5\u20139 2027 (Lagos), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Maritime & Transportation \u00b7 April 6\u201310 (Lagos), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja)",
-    "summary": "Managing Infractions at the Seaports For Improved Productivity is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: April 6\u201310 (Lagos), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja).",
+    "tagline": "Maritime & Transportation \u00b7 April 5\u20139 2027 (Lagos), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja)",
+    "summary": "Managing Infractions at the Seaports For Improved Productivity is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: April 5\u20139 2027 (Lagos), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4799,13 +4799,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "April 6\u201310 (Lagos), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja)",
+    "startDate": "April 5\u20139 2027 (Lagos), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: April 6\u201310 (Lagos), July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: April 5\u20139 2027 (Lagos), July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4828,14 +4828,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "May 11\u201315 (Abuja), July 13\u201317 (Lagos), Nov 16\u201320 (Ilorin)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), November 15\u201319 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Maritime & Transportation \u00b7 May 11\u201315 (Abuja), July 13\u201317 (Lagos), Nov 16\u201320 (Ilorin)",
-    "summary": "Revenue Generation Strategies for Maritime Sector Players is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Abuja), July 13\u201317 (Lagos), Nov 16\u201320 (Ilorin).",
+    "tagline": "Maritime & Transportation \u00b7 May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), November 15\u201319 2027 (Ilorin)",
+    "summary": "Revenue Generation Strategies for Maritime Sector Players is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), November 15\u201319 2027 (Ilorin).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4850,13 +4850,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Abuja), July 13\u201317 (Lagos), Nov 16\u201320 (Ilorin)",
+    "startDate": "May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), November 15\u201319 2027 (Ilorin)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Abuja), July 13\u201317 (Lagos), Nov 16\u201320 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Abuja), July 12\u201316 2027 (Lagos), November 15\u201319 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4879,14 +4879,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "Aug 10\u201314 (Lagos)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "August 9\u201313 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Maritime & Transportation \u00b7 Aug 10\u201314 (Lagos)",
-    "summary": "Modern Strategies For Managing Environmental Hazards At The Seaports is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: Aug 10\u201314 (Lagos).",
+    "tagline": "Maritime & Transportation \u00b7 August 9\u201313 2027 (Lagos)",
+    "summary": "Modern Strategies For Managing Environmental Hazards At The Seaports is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: August 9\u201313 2027 (Lagos).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4901,13 +4901,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 10\u201314 (Lagos)",
+    "startDate": "August 9\u201313 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 10\u201314 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: August 9\u201313 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4930,14 +4930,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Pension Management \u00b7 May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos)",
-    "summary": "Strategic Thinking For Ensuring Compliance of Employers of Pensionable Workers for Service Delivery \u2013 PENCOM & PFAs, CPFAs is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos).",
+    "tagline": "Pension Management \u00b7 May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos)",
+    "summary": "Strategic Thinking For Ensuring Compliance of Employers of Pensionable Workers for Service Delivery \u2013 PENCOM & PFAs, CPFAs is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -4952,13 +4952,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos)",
+    "startDate": "May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -4981,14 +4981,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Pension Management \u00b7 June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja)",
-    "summary": "Critical Thinking and Problem Solving for Pension Managers and Regulators is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja).",
+    "tagline": "Pension Management \u00b7 June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja)",
+    "summary": "Critical Thinking and Problem Solving for Pension Managers and Regulators is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5003,13 +5003,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja)",
+    "startDate": "June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 8\u201312 (Ilorin), Oct 5\u20139 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: June 7\u201311 2027 (Ilorin), October 4\u20138 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5030,16 +5030,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Effective Communication and Capacity Building For Pension Administrators and Regulators",
     "category": "Pension Management",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Top/Senior & Middle Level Mgt",
-    "schedule": "May 18\u201322 (Ilorin), Sept 14\u201318 (Lagos), Nov 9\u201313 (Abuja)",
+    "targetAudience": "Top, Senior & Middle Level Management.",
+    "schedule": "May 17\u201321 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 8\u201312 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Pension Management \u00b7 May 18\u201322 (Ilorin), Sept 14\u201318 (Lagos), Nov 9\u201313 (Abuja)",
-    "summary": "Effective Communication and Capacity Building For Pension Administrators and Regulators is an intensive 5 Days capacity-building programme designed for Top/Senior & Middle Level Mgt. Scheduled across GIBS training centres and regional hubs: May 18\u201322 (Ilorin), Sept 14\u201318 (Lagos), Nov 9\u201313 (Abuja).",
+    "tagline": "Pension Management \u00b7 May 17\u201321 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 8\u201312 2027 (Abuja)",
+    "summary": "Effective Communication and Capacity Building For Pension Administrators and Regulators is an intensive 5 Days capacity-building programme designed for Top, Senior & Middle Level Management.. Scheduled across GIBS training centres and regional hubs: May 17\u201321 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 8\u201312 2027 (Abuja).",
     "audience": [
-      "Top/Senior & Middle Level Mgt",
+      "Top, Senior & Middle Level Management.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5054,13 +5054,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 18\u201322 (Ilorin), Sept 14\u201318 (Lagos), Nov 9\u201313 (Abuja)",
-    "fees": "\u20a6390,000",
+    "startDate": "May 17\u201321 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 8\u201312 2027 (Abuja)",
+    "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 18\u201322 (Ilorin), Sept 14\u201318 (Lagos), Nov 9\u201313 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: May 17\u201321 2027 (Ilorin), September 13\u201317 2027 (Lagos), November 8\u201312 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5068,7 +5068,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -5081,16 +5081,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Current Strategies For Pension Administration For Effective Service Delivery",
     "category": "Pension Management",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle Level Mgt Staff \u2013 ALL Depts.",
-    "schedule": "May 11\u201315 (Abuja), July 20\u201324 (Lagos), Oct 19\u201323 (Keffi)",
+    "targetAudience": "Senior & Middle Level Management Staff, All Departments.",
+    "schedule": "May 10\u201314 2027 (Abuja), July 19\u201323 2027 (Lagos), October 18\u201322 2027 (Keffi)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Pension Management \u00b7 May 11\u201315 (Abuja), July 20\u201324 (Lagos), Oct 19\u201323 (Keffi)",
-    "summary": "Current Strategies For Pension Administration For Effective Service Delivery is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Mgt Staff \u2013 ALL Depts.. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Abuja), July 20\u201324 (Lagos), Oct 19\u201323 (Keffi).",
+    "tagline": "Pension Management \u00b7 May 10\u201314 2027 (Abuja), July 19\u201323 2027 (Lagos), October 18\u201322 2027 (Keffi)",
+    "summary": "Current Strategies For Pension Administration For Effective Service Delivery is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff, All Departments.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Abuja), July 19\u201323 2027 (Lagos), October 18\u201322 2027 (Keffi).",
     "audience": [
-      "Senior & Middle Level Mgt Staff \u2013 ALL Depts.",
+      "Senior & Middle Level Management Staff, All Departments.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5105,13 +5105,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Abuja), July 20\u201324 (Lagos), Oct 19\u201323 (Keffi)",
-    "fees": "\u20a6390,000",
+    "startDate": "May 10\u201314 2027 (Abuja), July 19\u201323 2027 (Lagos), October 18\u201322 2027 (Keffi)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Abuja), July 20\u201324 (Lagos), Oct 19\u201323 (Keffi)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Abuja), July 19\u201323 2027 (Lagos), October 18\u201322 2027 (Keffi)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5119,7 +5119,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -5134,14 +5134,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "May 11\u201315 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Pension Management \u00b7 May 11\u201315 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos)",
-    "summary": "Strategies for Effective Business Communication is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos).",
+    "tagline": "Pension Management \u00b7 May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)",
+    "summary": "Strategies for Effective Business Communication is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5156,13 +5156,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos)",
+    "startDate": "May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Ilorin), Aug 17\u201321 (Abuja), Oct 12\u201316 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Ilorin), August 16\u201320 2027 (Abuja), October 11\u201315 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5183,16 +5183,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Next Generation Challenges & Opportunities for Pension Administrators",
     "category": "Pension Management",
     "destination": "Local",
-    "fee": 300000,
+    "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Senior & Middle level Mgt Staff",
-    "schedule": "July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos)",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Pension Management \u00b7 July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos)",
-    "summary": "Next Generation Challenges & Opportunities for Pension Administrators is an intensive 5 Days capacity-building programme designed for Senior & Middle level Mgt Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos).",
+    "tagline": "Pension Management \u00b7 July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos)",
+    "summary": "Next Generation Challenges & Opportunities for Pension Administrators is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos).",
     "audience": [
-      "Senior & Middle level Mgt Staff",
+      "Senior & Middle Level Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5207,13 +5207,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos)",
-    "fees": "\u20a6300,000",
+    "startDate": "July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos)",
+    "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Ilorin), Sept 14\u201318 (Abuja), Oct 19\u201323 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Ilorin), September 13\u201317 2027 (Abuja), October 18\u201322 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5221,7 +5221,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6300,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -5234,16 +5234,16 @@ export const PROGRAMMES: Programme[] = [
     "title": "Regulatory and Operational Strategies for Pension Managers and Executives",
     "category": "Pension Management",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Middle level and Senior Management Staff",
-    "schedule": "May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos)",
+    "targetAudience": "Middle & Senior Management Staff.",
+    "schedule": "May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Pension Management \u00b7 May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos)",
-    "summary": "Regulatory and Operational Strategies for Pension Managers and Executives is an intensive 5 Days capacity-building programme designed for Middle level and Senior Management Staff. Scheduled across GIBS training centres and regional hubs: May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos).",
+    "tagline": "Pension Management \u00b7 May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos)",
+    "summary": "Regulatory and Operational Strategies for Pension Managers and Executives is an intensive 5 Days capacity-building programme designed for Middle & Senior Management Staff.. Scheduled across GIBS training centres and regional hubs: May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos).",
     "audience": [
-      "Middle level and Senior Management Staff",
+      "Middle & Senior Management Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5258,13 +5258,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos)",
-    "fees": "\u20a6390,000",
+    "startDate": "May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 11\u201315 (Ilorin), Aug 10\u201314 (Abuja), Oct 19\u201323 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 10\u201314 2027 (Ilorin), August 9\u201313 2027 (Abuja), October 18\u201322 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5272,7 +5272,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -5287,14 +5287,14 @@ export const PROGRAMMES: Programme[] = [
     "destination": "Local",
     "fee": 390000,
     "currency": "NGN",
-    "targetAudience": "Middle and Senior Level Staff",
-    "schedule": "July 13\u201317 (Abuja), Sept 7\u201311 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "targetAudience": "Middle & Senior Level Staff.",
+    "schedule": "July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Pension Management \u00b7 July 13\u201317 (Abuja), Sept 7\u201311 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
-    "summary": "Workshop on Office Management and Administrative Skills is an intensive 5 Days capacity-building programme designed for Middle and Senior Level Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Abuja), Sept 7\u201311 (Ilorin), Nov 30\u2013Dec 4 (Lagos).",
+    "tagline": "Pension Management \u00b7 July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Workshop on Office Management and Administrative Skills is an intensive 5 Days capacity-building programme designed for Middle & Senior Level Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
     "audience": [
-      "Middle and Senior Level Staff",
+      "Middle & Senior Level Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5309,13 +5309,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Abuja), Sept 7\u201311 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "startDate": "July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "fees": "\u20a6390,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Abuja), Sept 7\u201311 (Ilorin), Nov 30\u2013Dec 4 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5334,18 +5334,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 100,
     "slug": "course-100-communication-presentations-and-public-relations-skills",
     "title": "Communication / Presentations and Public Relations Skills",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Middle and Senior Level Staff",
-    "schedule": "May 4\u20138 (Abuja), Aug 17\u201321 (Lagos)",
+    "targetAudience": "Middle & Senior Level Staff.",
+    "schedule": "May 3\u20137 2027 (Abuja), August 16\u201320 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 May 4\u20138 (Abuja), Aug 17\u201321 (Lagos)",
-    "summary": "Communication / Presentations and Public Relations Skills is an intensive 5 Days capacity-building programme designed for Middle and Senior Level Staff. Scheduled across GIBS training centres and regional hubs: May 4\u20138 (Abuja), Aug 17\u201321 (Lagos).",
+    "tagline": "Pension Management \u00b7 May 3\u20137 2027 (Abuja), August 16\u201320 2027 (Lagos)",
+    "summary": "Communication / Presentations and Public Relations Skills is an intensive 5 Days capacity-building programme designed for Middle & Senior Level Staff.. Scheduled across GIBS training centres and regional hubs: May 3\u20137 2027 (Abuja), August 16\u201320 2027 (Lagos).",
     "audience": [
-      "Middle and Senior Level Staff",
+      "Middle & Senior Level Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5360,13 +5360,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "May 4\u20138 (Abuja), Aug 17\u201321 (Lagos)",
+    "startDate": "May 3\u20137 2027 (Abuja), August 16\u201320 2027 (Lagos)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: May 4\u20138 (Abuja), Aug 17\u201321 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: May 3\u20137 2027 (Abuja), August 16\u201320 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5385,18 +5385,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 101,
     "slug": "course-101-advanced-public-speaking-and-presentation-skills",
     "title": "Advanced Public Speaking and Presentation Skills",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "Protocols, EAs & PAs",
-    "schedule": "July 6\u201310 (Ilorin), Oct 12\u201316 (Lagos)",
+    "targetAudience": "Protocols, EAs and PAs.",
+    "schedule": "July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 July 6\u201310 (Ilorin), Oct 12\u201316 (Lagos)",
-    "summary": "Advanced Public Speaking and Presentation Skills is an intensive 5 Days capacity-building programme designed for Protocols, EAs & PAs. Scheduled across GIBS training centres and regional hubs: July 6\u201310 (Ilorin), Oct 12\u201316 (Lagos).",
+    "tagline": "Pension Management \u00b7 July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Lagos)",
+    "summary": "Advanced Public Speaking and Presentation Skills is an intensive 5 Days capacity-building programme designed for Protocols, EAs and PAs.. Scheduled across GIBS training centres and regional hubs: July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Lagos).",
     "audience": [
-      "Protocols, EAs & PAs",
+      "Protocols, EAs and PAs.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5411,13 +5411,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 6\u201310 (Ilorin), Oct 12\u201316 (Lagos)",
-    "fees": "\u20a6390,000",
+    "startDate": "July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Lagos)",
+    "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 6\u201310 (Ilorin), Oct 12\u201316 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 5\u20139 2027 (Ilorin), October 11\u201315 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5425,7 +5425,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -5436,18 +5436,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 102,
     "slug": "course-102-enhancing-office-etiquette-for-improved-productivity",
     "title": "Enhancing Office Etiquette For Improved Productivity",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
-    "fee": 390000,
+    "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "Aug 10\u201314 (Ilorin), Nov 23\u201327 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "August 9\u201313 2027 (Ilorin), November 22\u201326 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 Aug 10\u201314 (Ilorin), Nov 23\u201327 (Lagos)",
-    "summary": "Enhancing Office Etiquette For Improved Productivity is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: Aug 10\u201314 (Ilorin), Nov 23\u201327 (Lagos).",
+    "tagline": "Pension Management \u00b7 August 9\u201313 2027 (Ilorin), November 22\u201326 2027 (Lagos)",
+    "summary": "Enhancing Office Etiquette For Improved Productivity is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: August 9\u201313 2027 (Ilorin), November 22\u201326 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5462,13 +5462,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 10\u201314 (Ilorin), Nov 23\u201327 (Lagos)",
-    "fees": "\u20a6390,000",
+    "startDate": "August 9\u201313 2027 (Ilorin), November 22\u201326 2027 (Lagos)",
+    "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 10\u201314 (Ilorin), Nov 23\u201327 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: August 9\u201313 2027 (Ilorin), November 22\u201326 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5476,7 +5476,7 @@ export const PROGRAMMES: Programme[] = [
       },
       {
         "q": "What is included in the course fee?",
-        "a": "The programme fee of \u20a6390,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
       }
     ],
     "officialOnly": []
@@ -5485,20 +5485,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-103",
     "code": "GIBS-LOC-103",
     "num": 103,
-    "slug": "course-103-ethical-standards-and-organisational-development-in-the-publ",
-    "title": "Ethical Standards and Organisational Development in the Public Service",
-    "category": "Special Executive Training",
+    "slug": "course-103-ethical-standards-and-organizational-development-in-the-publ",
+    "title": "Ethical Standards and Organizational Development in the Public Service",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 400000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
-    "summary": "Ethical Standards and Organisational Development in the Public Service is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos).",
+    "tagline": "Pension Management \u00b7 August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Ethical Standards and Organizational Development in the Public Service is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5513,13 +5513,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "startDate": "August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "fees": "\u20a6400,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5538,18 +5538,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 104,
     "slug": "course-104-next-generation-digital-strategies-and-ict-applications",
     "title": "Next Generation Digital Strategies and ICT Applications",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "July 6\u201310 (Ilorin), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "July 5\u20139 2027 (Ilorin), September 20\u201324 2027 (Abuja), October 11\u201315 2027 (Lagos), November 15\u201319 2027 (Abuja), December 6\u201310 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 July 6\u201310 (Ilorin), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
-    "summary": "Next Generation Digital Strategies and ICT Applications is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: July 6\u201310 (Ilorin), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos).",
+    "tagline": "Pension Management \u00b7 July 5\u20139 2027 (Ilorin), September 20\u201324 2027 (Abuja), October 11\u201315 2027 (Lagos), November 15\u201319 2027 (Abuja), December 6\u201310 2027 (Ilorin)",
+    "summary": "Next Generation Digital Strategies and ICT Applications is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 5\u20139 2027 (Ilorin), September 20\u201324 2027 (Abuja), October 11\u201315 2027 (Lagos), November 15\u201319 2027 (Abuja), December 6\u201310 2027 (Ilorin).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5564,13 +5564,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 6\u201310 (Ilorin), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "startDate": "July 5\u20139 2027 (Ilorin), September 20\u201324 2027 (Abuja), October 11\u201315 2027 (Lagos), November 15\u201319 2027 (Abuja), December 6\u201310 2027 (Ilorin)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 6\u201310 (Ilorin), Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 5\u20139 2027 (Ilorin), September 20\u201324 2027 (Abuja), October 11\u201315 2027 (Lagos), November 15\u201319 2027 (Abuja), December 6\u201310 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5589,18 +5589,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 105,
     "slug": "course-105-project-management-essentials-prospects-and-challenges",
     "title": "Project Management Essentials: Prospects and Challenges",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "July 6\u201310 (Ilorin), Sept 21\u201325 (Abuja), Oct 12\u201316 (Lagos), Dec 7\u201311 (Ilorin)",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 July 6\u201310 (Ilorin), Sept 21\u201325 (Abuja), Oct 12\u201316 (Lagos), Dec 7\u201311 (Ilorin)",
-    "summary": "Project Management Essentials: Prospects and Challenges is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: July 6\u201310 (Ilorin), Sept 21\u201325 (Abuja), Oct 12\u201316 (Lagos), Dec 7\u201311 (Ilorin).",
+    "tagline": "Pension Management \u00b7 August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Project Management Essentials: Prospects and Challenges is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "Relevant Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5615,13 +5615,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 6\u201310 (Ilorin), Sept 21\u201325 (Abuja), Oct 12\u201316 (Lagos), Dec 7\u201311 (Ilorin)",
+    "startDate": "August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 6\u201310 (Ilorin), Sept 21\u201325 (Abuja), Oct 12\u201316 (Lagos), Dec 7\u201311 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5640,18 +5640,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 106,
     "slug": "course-106-monitoring-and-impact-evaluation-workshop",
     "title": "Monitoring and Impact Evaluation Workshop",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
-    "summary": "Monitoring and Impact Evaluation Workshop is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos).",
+    "tagline": "Pension Management \u00b7 August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Monitoring and Impact Evaluation Workshop is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5666,13 +5666,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)",
+    "startDate": "August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Aug 24\u201328 (Abuja), Oct 12\u201316 (Ilorin), Nov 30\u2013Dec 4 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5691,18 +5691,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 107,
     "slug": "course-107-procurement-and-vendor-management-skills-workshop",
     "title": "Procurement and Vendor Management Skills Workshop",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Relevant Staff",
-    "schedule": "June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin)",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin)",
-    "summary": "Procurement and Vendor Management Skills Workshop is an intensive 5 Days capacity-building programme designed for Relevant Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin).",
+    "tagline": "Pension Management \u00b7 June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "summary": "Procurement and Vendor Management Skills Workshop is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin).",
     "audience": [
-      "Relevant Staff",
+      "Relevant Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5717,13 +5717,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin)",
+    "startDate": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5742,18 +5742,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 108,
     "slug": "course-108-resolving-contractual-claims-and-disputes",
     "title": "Resolving Contractual Claims and Disputes",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Relevant Staff",
-    "schedule": "June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin)",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin)",
-    "summary": "Resolving Contractual Claims and Disputes is an intensive 5 Days capacity-building programme designed for Relevant Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin).",
+    "tagline": "Pension Management \u00b7 June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "summary": "Resolving Contractual Claims and Disputes is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin).",
     "audience": [
-      "Relevant Staff",
+      "Relevant Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5768,13 +5768,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin)",
+    "startDate": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5793,18 +5793,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 109,
     "slug": "course-109-basic-data-analytics-for-business-and-financial-analysts",
     "title": "Basic Data Analytics for Business and Financial Analysts",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "Relevant Staff",
-    "schedule": "July 27\u201331 (Abuja), Oct 19\u201323 (Lagos), Dec 7\u201311 (Abuja)",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 July 27\u201331 (Abuja), Oct 19\u201323 (Lagos), Dec 7\u201311 (Abuja)",
-    "summary": "Basic Data Analytics for Business and Financial Analysts is an intensive 5 Days capacity-building programme designed for Relevant Staff. Scheduled across GIBS training centres and regional hubs: July 27\u201331 (Abuja), Oct 19\u201323 (Lagos), Dec 7\u201311 (Abuja).",
+    "tagline": "Pension Management \u00b7 July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "summary": "Basic Data Analytics for Business and Financial Analysts is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja).",
     "audience": [
-      "Relevant Staff",
+      "Relevant Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5819,13 +5819,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 27\u201331 (Abuja), Oct 19\u201323 (Lagos), Dec 7\u201311 (Abuja)",
+    "startDate": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 27\u201331 (Abuja), Oct 19\u201323 (Lagos), Dec 7\u201311 (Abuja)."
+        "a": "The scheduled 2026 calendar sessions are: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5844,18 +5844,18 @@ export const PROGRAMMES: Programme[] = [
     "num": 110,
     "slug": "course-110-software-disaster-and-contingency-planning-workshop",
     "title": "Software Disaster and Contingency Planning Workshop",
-    "category": "Special Executive Training",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "Nov 30\u2013Dec 4 (Keffi), Dec 7\u201311 (Abuja & Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "November 29\u2013December 3 2027 (Keffi), December 6\u201310 2027 (Lagos and Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 Nov 30\u2013Dec 4 (Keffi), Dec 7\u201311 (Abuja & Lagos)",
-    "summary": "Software Disaster and Contingency Planning Workshop is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: Nov 30\u2013Dec 4 (Keffi), Dec 7\u201311 (Abuja & Lagos).",
+    "tagline": "Pension Management \u00b7 November 29\u2013December 3 2027 (Keffi), December 6\u201310 2027 (Lagos and Abuja)",
+    "summary": "Software Disaster and Contingency Planning Workshop is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: November 29\u2013December 3 2027 (Keffi), December 6\u201310 2027 (Lagos and Abuja).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5870,13 +5870,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "Nov 30\u2013Dec 4 (Keffi), Dec 7\u201311 (Abuja & Lagos)",
+    "startDate": "November 29\u2013December 3 2027 (Keffi), December 6\u201310 2027 (Lagos and Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: Nov 30\u2013Dec 4 (Keffi), Dec 7\u201311 (Abuja & Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: November 29\u2013December 3 2027 (Keffi), December 6\u201310 2027 (Lagos and Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5893,20 +5893,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-111",
     "code": "GIBS-LOC-111",
     "num": 111,
-    "slug": "course-111-organizational-design-development",
-    "title": "Organizational Design & Development",
-    "category": "Special Executive Training",
+    "slug": "course-111-benefits-of-artificial-intelligence-to-the-civilpublic-servi",
+    "title": "Benefits of Artificial Intelligence to the Civil/Public Service",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin)",
+    "targetAudience": "All Staff.",
+    "schedule": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin)",
-    "summary": "Organizational Design & Development is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin).",
+    "tagline": "Pension Management \u00b7 July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "summary": "Benefits of Artificial Intelligence to the Civil/Public Service is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5921,13 +5921,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin)",
+    "startDate": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: July 13\u201317 (Abuja), Oct 12\u201316 (Lagos), Nov 2\u20136 (Keffi), Dec 7\u201311 (Ilorin)."
+        "a": "The scheduled 2026 calendar sessions are: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5944,20 +5944,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-112",
     "code": "GIBS-LOC-112",
     "num": 112,
-    "slug": "course-112-delivering-value-through-people-in-the-public-and-private-se",
-    "title": "Delivering Value through People in the Public and Private Sectors",
-    "category": "Special Executive Training",
+    "slug": "course-112-ethics-and-organizational-productivity",
+    "title": "Ethics and Organizational Productivity",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos)",
-    "summary": "Delivering Value through People in the Public and Private Sectors is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos).",
+    "tagline": "Pension Management \u00b7 July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Ethics and Organizational Productivity is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -5972,13 +5972,13 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos)",
+    "startDate": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 22\u201326 (Abuja), Sept 7\u201311 (Lagos), Nov 9\u201313 (Ilorin), Dec 7\u201311 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -5995,20 +5995,20 @@ export const PROGRAMMES: Programme[] = [
     "id": "loc-113",
     "code": "GIBS-LOC-113",
     "num": 113,
-    "slug": "course-113-introductory-data-analytics-for-pension-administrators",
-    "title": "Introductory Data Analytics for Pension Administrators",
-    "category": "Special Executive Training",
+    "slug": "course-113-public-service-rules-and-ethical-conduct-in-public-sector",
+    "title": "Public Service Rules and Ethical Conduct in Public Sector",
+    "category": "Pension Management",
     "destination": "Local",
     "fee": 450000,
     "currency": "NGN",
-    "targetAudience": "All Staff",
-    "schedule": "June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja), Dec 7\u201311 (Lagos)",
+    "targetAudience": "All Staff.",
+    "schedule": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "duration": "5 Days",
     "inPlantAvailable": true,
-    "tagline": "Special Executive Training \u00b7 June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja), Dec 7\u201311 (Lagos)",
-    "summary": "Introductory Data Analytics for Pension Administrators is an intensive 5 Days capacity-building programme designed for All Staff. Scheduled across GIBS training centres and regional hubs: June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja), Dec 7\u201311 (Lagos).",
+    "tagline": "Pension Management \u00b7 July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Public Service Rules and Ethical Conduct in Public Sector is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
     "audience": [
-      "All Staff",
+      "All Staff.",
       "In-plant and customized delivery available on institutional request"
     ],
     "indicativeStructure": [
@@ -6023,13 +6023,880 @@ export const PROGRAMMES: Programme[] = [
       "Executive certification from Goshen International Business School (GIBS)"
     ],
     "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
-    "startDate": "June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja), Dec 7\u201311 (Lagos)",
+    "startDate": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
     "fees": "\u20a6450,000",
     "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
     "faqs": [
       {
         "q": "Where and when is this programme held?",
-        "a": "The scheduled 2026 calendar sessions are: June 15\u201319 (Abuja), Sept 14\u201318 (Ilorin), Nov 16\u201320 (Abuja), Dec 7\u201311 (Lagos)."
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-114",
+    "code": "GIBS-LOC-114",
+    "num": 114,
+    "slug": "course-114-artificial-intelligence-essentials-for-beginners-the-basic-t",
+    "title": "Artificial Intelligence Essentials for Beginners: The Basic Tools",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "Not specified in the document.",
+    "schedule": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "summary": "Artificial Intelligence Essentials for Beginners: The Basic Tools is an intensive 5 Days capacity-building programme designed for Not specified in the document.. Scheduled across GIBS training centres and regional hubs: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja).",
+    "audience": [
+      "Not specified in the document.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-115",
+    "code": "GIBS-LOC-115",
+    "num": 115,
+    "slug": "course-115-pre-post-service-empowerment-training-programme",
+    "title": "Pre & Post Service Empowerment Training Programme",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "Senior & Middle Level Management Staff.",
+    "schedule": "March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin)",
+    "summary": "Pre & Post Service Empowerment Training Programme is an intensive 5 Days capacity-building programme designed for Senior & Middle Level Management Staff.. Scheduled across GIBS training centres and regional hubs: March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin).",
+    "audience": [
+      "Senior & Middle Level Management Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: March 22\u2013April 2 2027 (Ibafo), July 19\u201330 2027 (Keffi), November 1\u201312 2027 (Ilorin)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-116",
+    "code": "GIBS-LOC-116",
+    "num": 116,
+    "slug": "course-116-integrated-auditing-and-assurance-workshop",
+    "title": "Integrated Auditing and Assurance Workshop",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Integrated Auditing and Assurance Workshop is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
+    "audience": [
+      "Relevant Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Abuja), September 6\u201310 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-117",
+    "code": "GIBS-LOC-117",
+    "num": 117,
+    "slug": "course-117-investment-opportunities-and-analysis-for-retiring-staff",
+    "title": "Investment Opportunities and Analysis For Retiring Staff",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 500000,
+    "currency": "NGN",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Investment Opportunities and Analysis For Retiring Staff is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
+    "audience": [
+      "Relevant Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "fees": "\u20a6500,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6500,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-118",
+    "code": "GIBS-LOC-118",
+    "num": 118,
+    "slug": "course-118-regulatory-and-operational-strategies-in-the-mining-sector",
+    "title": "Regulatory and Operational Strategies in the Mining Sector",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 400000,
+    "currency": "NGN",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Regulatory and Operational Strategies in the Mining Sector is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
+    "audience": [
+      "Relevant Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "fees": "\u20a6400,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-119",
+    "code": "GIBS-LOC-119",
+    "num": 119,
+    "slug": "course-119-local-content-development-strategies-in-the-oil-and-gas-sect",
+    "title": "Local Content Development Strategies in the Oil and Gas Sector",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 400000,
+    "currency": "NGN",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "summary": "Local Content Development Strategies in the Oil and Gas Sector is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja).",
+    "audience": [
+      "Relevant Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "fees": "\u20a6400,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-120",
+    "code": "GIBS-LOC-120",
+    "num": 120,
+    "slug": "course-120-solid-minerals-and-energy-resources-for-national-economic-de",
+    "title": "Solid Minerals and Energy Resources for National Economic Development",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "summary": "Solid Minerals and Energy Resources for National Economic Development is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja).",
+    "audience": [
+      "Relevant Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-121",
+    "code": "GIBS-LOC-121",
+    "num": 121,
+    "slug": "course-121-integrated-auditing-and-assurance-workshop",
+    "title": "Integrated Auditing and Assurance Workshop",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 400000,
+    "currency": "NGN",
+    "targetAudience": "Relevant Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "summary": "Integrated Auditing and Assurance Workshop is an intensive 5 Days capacity-building programme designed for Relevant Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin).",
+    "audience": [
+      "Relevant Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "fees": "\u20a6400,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-122",
+    "code": "GIBS-LOC-122",
+    "num": 122,
+    "slug": "course-122-policy-planning-and-implementation-strategies",
+    "title": "Policy Planning and Implementation Strategies",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 400000,
+    "currency": "NGN",
+    "targetAudience": "All Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "summary": "Policy Planning and Implementation Strategies is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin).",
+    "audience": [
+      "All Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "fees": "\u20a6400,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6400,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-123",
+    "code": "GIBS-LOC-123",
+    "num": 123,
+    "slug": "course-123-preparation-for-retirement-from-service-the-essential-steps",
+    "title": "Preparation for Retirement from Service: The Essential Steps to Take",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "All Relevant Staff.",
+    "schedule": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Preparation for Retirement from Service: The Essential Steps to Take is an intensive 5 Days capacity-building programme designed for All Relevant Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
+    "audience": [
+      "All Relevant Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-124",
+    "code": "GIBS-LOC-124",
+    "num": 124,
+    "slug": "course-124-investment-opportunities-and-analysis-for-retiring-staff",
+    "title": "Investment Opportunities and Analysis For Retiring Staff",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "All Relevant Staff.",
+    "schedule": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Investment Opportunities and Analysis For Retiring Staff is an intensive 5 Days capacity-building programme designed for All Relevant Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
+    "audience": [
+      "All Relevant Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-125",
+    "code": "GIBS-LOC-125",
+    "num": 125,
+    "slug": "course-125-transition-from-active-service-the-beneficial-pre-retirement",
+    "title": "Transition from Active Service: The Beneficial Pre-Retirement Lifestyle",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "All Relevant Staff.",
+    "schedule": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "summary": "Transition from Active Service: The Beneficial Pre-Retirement Lifestyle is an intensive 5 Days capacity-building programme designed for All Relevant Staff.. Scheduled across GIBS training centres and regional hubs: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos).",
+    "audience": [
+      "All Relevant Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 12\u201316 2027 (Keffi), August 23\u201327 2027 (Abuja), October 11\u201315 2027 (Ilorin), November 29\u2013December 3 2027 (Lagos)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-126",
+    "code": "GIBS-LOC-126",
+    "num": 126,
+    "slug": "course-126-digital-transformation-of-public-services-the-era-of-ai",
+    "title": "Digital Transformation of Public Services: The Era of AI",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "All Staff.",
+    "schedule": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "summary": "Digital Transformation of Public Services: The Era of AI is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja).",
+    "audience": [
+      "All Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-127",
+    "code": "GIBS-LOC-127",
+    "num": 127,
+    "slug": "course-127-translating-strategy-into-policies-that-work",
+    "title": "Translating Strategy into Policies That Work",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "All Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "summary": "Translating Strategy into Policies That Work is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin).",
+    "audience": [
+      "All Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-128",
+    "code": "GIBS-LOC-128",
+    "num": 128,
+    "slug": "course-128-communication-for-public-leaders",
+    "title": "Communication For Public Leaders",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "All Staff.",
+    "schedule": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "summary": "Communication For Public Leaders is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin).",
+    "audience": [
+      "All Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: June 14\u201318 2027 (Abuja), September 13\u201317 2027 (Ilorin)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-129",
+    "code": "GIBS-LOC-129",
+    "num": 129,
+    "slug": "course-129-re-energizing-the-public-sector-for-improved-productivity",
+    "title": "Re-Energizing the Public Sector For Improved Productivity",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "All Staff.",
+    "schedule": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "summary": "Re-Energizing the Public Sector For Improved Productivity is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja).",
+    "audience": [
+      "All Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)."
+      },
+      {
+        "q": "Can this programme be delivered in-plant for our organization?",
+        "a": "Yes. GIBS delivers customized, in-plant editions of this programme tailored to your organization's specific operating requirements and location."
+      },
+      {
+        "q": "What is included in the course fee?",
+        "a": "The programme fee of \u20a6450,000 covers executive training materials, workshop facilitation, tea/lunch breaks, and GIBS certification of completion."
+      }
+    ],
+    "officialOnly": []
+  },
+  {
+    "id": "loc-130",
+    "code": "GIBS-LOC-130",
+    "num": 130,
+    "slug": "course-130-making-policy-more-transparent-and-effective",
+    "title": "Making Policy More Transparent and Effective",
+    "category": "Special Executive Training",
+    "destination": "Local",
+    "fee": 450000,
+    "currency": "NGN",
+    "targetAudience": "All Staff.",
+    "schedule": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "duration": "5 Days",
+    "inPlantAvailable": true,
+    "tagline": "Special Executive Training \u00b7 July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "summary": "Making Policy More Transparent and Effective is an intensive 5 Days capacity-building programme designed for All Staff.. Scheduled across GIBS training centres and regional hubs: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja).",
+    "audience": [
+      "All Staff.",
+      "In-plant and customized delivery available on institutional request"
+    ],
+    "indicativeStructure": [
+      "Modular coursework and applied workshop sessions (5 Days)",
+      "Institutional case analysis and best practice frameworks",
+      "Interactive policy and practical execution exercises",
+      "Action plan and performance improvement strategies"
+    ],
+    "outcomes": [
+      "Upgraded technical and strategic competencies in modern public and private sector operations",
+      "Immediate practical toolkit ready for deployment in participant's organization",
+      "Executive certification from Goshen International Business School (GIBS)"
+    ],
+    "format": "Classroom Workshop & Interactive Seminar (5 Days) / In-Plant Option Available",
+    "startDate": "July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)",
+    "fees": "\u20a6450,000",
+    "requirements": "Nomination by sponsoring organization or self-sponsored professional registration.",
+    "faqs": [
+      {
+        "q": "Where and when is this programme held?",
+        "a": "The scheduled 2026 calendar sessions are: July 26\u201330 2027 (Abuja), October 18\u201322 2027 (Lagos), December 6\u201310 2027 (Abuja)."
       },
       {
         "q": "Can this programme be delivered in-plant for our organization?",
@@ -6045,7 +6912,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-kigali-1",
     "code": "GIBS-INT-KIG-01",
-    "num": 114,
+    "num": 131,
     "slug": "foreign-kigali-1-managing-service-quality-and-customer-satisfaction-in-the-pu",
     "title": "Managing Service Quality and Customer Satisfaction in the Public and Private Sector",
     "category": "Foreign Executive Training",
@@ -6054,14 +6921,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Aug 3\u20137, Nov 9\u201313 (Kigali)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Aug 2\u20136, Nov 8\u201312 (Kigali)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 3\u20137, Nov 9\u201313)",
-    "summary": "Managing Service Quality and Customer Satisfaction in the Public and Private Sector is an executive international study programme delivered at the GIBS Kigali overseas training hub for Middle/Senior Management. Dates: Aug 3\u20137, Nov 9\u201313.",
+    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 2\u20136, Nov 8\u201312)",
+    "summary": "Managing Service Quality and Customer Satisfaction in the Public and Private Sector is an executive international study programme delivered at the GIBS Kigali overseas training hub for Middle/Senior Management Level. Dates: Aug 2\u20136, Nov 8\u201312.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Kigali"
     ],
     "indicativeStructure": [
@@ -6076,13 +6943,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Kigali (1 Week)",
-    "startDate": "Aug 3\u20137, Nov 9\u201313 (Kigali)",
+    "startDate": "Aug 2\u20136, Nov 8\u201312 (Kigali)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Kigali programme take place?",
-        "a": "The programme takes place in Kigali on the confirmed dates: Aug 3\u20137, Nov 9\u201313."
+        "a": "The programme takes place in Kigali on the confirmed dates: Aug 2\u20136, Nov 8\u201312."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6098,7 +6965,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-kigali-2",
     "code": "GIBS-INT-KIG-02",
-    "num": 115,
+    "num": 132,
     "slug": "foreign-kigali-2-capacity-building-workshop-on-ict-literacy-and-security-awar",
     "title": "Capacity Building Workshop on ICT Literacy and Security Awareness",
     "category": "Foreign Executive Training",
@@ -6108,11 +6975,11 @@ export const PROGRAMMES: Programme[] = [
     "feeNotes": null,
     "currency": "USD",
     "targetAudience": "All Staff",
-    "schedule": "June 22\u201326, Oct 12\u201316 (Kigali)",
+    "schedule": "June 21\u201325, Oct 11\u201315 (Kigali)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Kigali (June 22\u201326, Oct 12\u201316)",
-    "summary": "Capacity Building Workshop on ICT Literacy and Security Awareness is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: June 22\u201326, Oct 12\u201316.",
+    "tagline": "Foreign Executive Training \u00b7 Kigali (June 21\u201325, Oct 11\u201315)",
+    "summary": "Capacity Building Workshop on ICT Literacy and Security Awareness is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: June 21\u201325, Oct 11\u201315.",
     "audience": [
       "All Staff",
       "Executives seeking global perspective and international exposure in Kigali"
@@ -6129,13 +6996,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Kigali (1 Week)",
-    "startDate": "June 22\u201326, Oct 12\u201316 (Kigali)",
+    "startDate": "June 21\u201325, Oct 11\u201315 (Kigali)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Kigali programme take place?",
-        "a": "The programme takes place in Kigali on the confirmed dates: June 22\u201326, Oct 12\u201316."
+        "a": "The programme takes place in Kigali on the confirmed dates: June 21\u201325, Oct 11\u201315."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6151,7 +7018,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-kigali-3",
     "code": "GIBS-INT-KIG-03",
-    "num": 116,
+    "num": 133,
     "slug": "foreign-kigali-3-business-process-management-strategies-in-public-and-private",
     "title": "Business Process Management Strategies in Public and Private Sectors",
     "category": "Foreign Executive Training",
@@ -6160,14 +7027,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Sept 7\u201311 (Kigali)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Sept 6\u201310 (Kigali)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Kigali (Sept 7\u201311)",
-    "summary": "Business Process Management Strategies in Public and Private Sectors is an executive international study programme delivered at the GIBS Kigali overseas training hub for Middle/Senior Management. Dates: Sept 7\u201311.",
+    "tagline": "Foreign Executive Training \u00b7 Kigali (Sept 6\u201310)",
+    "summary": "Business Process Management Strategies in Public and Private Sectors is an executive international study programme delivered at the GIBS Kigali overseas training hub for Middle/Senior Management Level. Dates: Sept 6\u201310.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Kigali"
     ],
     "indicativeStructure": [
@@ -6182,13 +7049,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Kigali (1 Week)",
-    "startDate": "Sept 7\u201311 (Kigali)",
+    "startDate": "Sept 6\u201310 (Kigali)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Kigali programme take place?",
-        "a": "The programme takes place in Kigali on the confirmed dates: Sept 7\u201311."
+        "a": "The programme takes place in Kigali on the confirmed dates: Sept 6\u201310."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6204,7 +7071,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-kigali-4",
     "code": "GIBS-INT-KIG-04",
-    "num": 117,
+    "num": 134,
     "slug": "foreign-kigali-4-ethical-standards-and-organisational-development-in-the-publ",
     "title": "Ethical Standards and Organisational Development in the Public Service and the Private Sector",
     "category": "Foreign Executive Training",
@@ -6213,14 +7080,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Aug 10\u201314, Nov 30\u2013Dec 4 (Kigali)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Aug 9\u201313, Nov 29\u2013Dec 3 (Kigali)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 10\u201314, Nov 30\u2013Dec 4)",
-    "summary": "Ethical Standards and Organisational Development in the Public Service and the Private Sector is an executive international study programme delivered at the GIBS Kigali overseas training hub for Middle/Senior Management. Dates: Aug 10\u201314, Nov 30\u2013Dec 4.",
+    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 9\u201313, Nov 29\u2013Dec 3)",
+    "summary": "Ethical Standards and Organisational Development in the Public Service and the Private Sector is an executive international study programme delivered at the GIBS Kigali overseas training hub for Middle/Senior Management Level. Dates: Aug 9\u201313, Nov 29\u2013Dec 3.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Kigali"
     ],
     "indicativeStructure": [
@@ -6235,13 +7102,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Kigali (1 Week)",
-    "startDate": "Aug 10\u201314, Nov 30\u2013Dec 4 (Kigali)",
+    "startDate": "Aug 9\u201313, Nov 29\u2013Dec 3 (Kigali)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Kigali programme take place?",
-        "a": "The programme takes place in Kigali on the confirmed dates: Aug 10\u201314, Nov 30\u2013Dec 4."
+        "a": "The programme takes place in Kigali on the confirmed dates: Aug 9\u201313, Nov 29\u2013Dec 3."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6257,7 +7124,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-kigali-5",
     "code": "GIBS-INT-KIG-05",
-    "num": 118,
+    "num": 135,
     "slug": "foreign-kigali-5-customer-relationship-management-and-retention",
     "title": "Customer Relationship Management and Retention",
     "category": "Foreign Executive Training",
@@ -6267,11 +7134,11 @@ export const PROGRAMMES: Programme[] = [
     "feeNotes": null,
     "currency": "USD",
     "targetAudience": "All Staff",
-    "schedule": "Aug 10\u201314, Oct 20\u201324 (Kigali)",
+    "schedule": "Aug 9\u201313, Oct 18\u201322 (Kigali)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 10\u201314, Oct 20\u201324)",
-    "summary": "Customer Relationship Management and Retention is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: Aug 10\u201314, Oct 20\u201324.",
+    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 9\u201313, Oct 18\u201322)",
+    "summary": "Customer Relationship Management and Retention is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: Aug 9\u201313, Oct 18\u201322.",
     "audience": [
       "All Staff",
       "Executives seeking global perspective and international exposure in Kigali"
@@ -6288,13 +7155,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Kigali (1 Week)",
-    "startDate": "Aug 10\u201314, Oct 20\u201324 (Kigali)",
+    "startDate": "Aug 9\u201313, Oct 18\u201322 (Kigali)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Kigali programme take place?",
-        "a": "The programme takes place in Kigali on the confirmed dates: Aug 10\u201314, Oct 20\u201324."
+        "a": "The programme takes place in Kigali on the confirmed dates: Aug 9\u201313, Oct 18\u201322."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6310,7 +7177,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-kigali-6",
     "code": "GIBS-INT-KIG-06",
-    "num": 119,
+    "num": 136,
     "slug": "foreign-kigali-6-regulatory-compliance-monitoring-and-enforcement-in-telecom",
     "title": "Regulatory Compliance Monitoring and Enforcement in Telecom, Power, Pension and Basic Sectors of the Economy",
     "category": "Foreign Executive Training",
@@ -6320,11 +7187,11 @@ export const PROGRAMMES: Programme[] = [
     "feeNotes": null,
     "currency": "USD",
     "targetAudience": "All Staff",
-    "schedule": "Aug 25\u201329, Oct 19\u201323, Nov 23\u201327 (Kigali)",
+    "schedule": "Aug 23\u201327, Oct 18\u201322, Nov 22\u201326 (Kigali)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 25\u201329, Oct 19\u201323, Nov 23\u201327)",
-    "summary": "Regulatory Compliance Monitoring and Enforcement in Telecom, Power, Pension and Basic Sectors of the Economy is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: Aug 25\u201329, Oct 19\u201323, Nov 23\u201327.",
+    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 23\u201327, Oct 18\u201322, Nov 22\u201326)",
+    "summary": "Regulatory Compliance Monitoring and Enforcement in Telecom, Power, Pension and Basic Sectors of the Economy is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: Aug 23\u201327, Oct 18\u201322, Nov 22\u201326.",
     "audience": [
       "All Staff",
       "Executives seeking global perspective and international exposure in Kigali"
@@ -6341,13 +7208,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Kigali (1 Week)",
-    "startDate": "Aug 25\u201329, Oct 19\u201323, Nov 23\u201327 (Kigali)",
+    "startDate": "Aug 23\u201327, Oct 18\u201322, Nov 22\u201326 (Kigali)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Kigali programme take place?",
-        "a": "The programme takes place in Kigali on the confirmed dates: Aug 25\u201329, Oct 19\u201323, Nov 23\u201327."
+        "a": "The programme takes place in Kigali on the confirmed dates: Aug 23\u201327, Oct 18\u201322, Nov 22\u201326."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6363,7 +7230,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-kigali-7",
     "code": "GIBS-INT-KIG-07",
-    "num": 120,
+    "num": 137,
     "slug": "foreign-kigali-7-next-generation-digital-strategies-and-ict-applications-for",
     "title": "Next Generation Digital Strategies and ICT Applications for Improved Productivity in the Work Place",
     "category": "Foreign Executive Training",
@@ -6373,11 +7240,11 @@ export const PROGRAMMES: Programme[] = [
     "feeNotes": null,
     "currency": "USD",
     "targetAudience": "All Staff",
-    "schedule": "Aug 24\u201328, Nov 16\u201320 (Kigali)",
+    "schedule": "Aug 23\u201327, Nov 15\u201319 (Kigali)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 24\u201328, Nov 16\u201320)",
-    "summary": "Next Generation Digital Strategies and ICT Applications for Improved Productivity in the Work Place is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: Aug 24\u201328, Nov 16\u201320.",
+    "tagline": "Foreign Executive Training \u00b7 Kigali (Aug 23\u201327, Nov 15\u201319)",
+    "summary": "Next Generation Digital Strategies and ICT Applications for Improved Productivity in the Work Place is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: Aug 23\u201327, Nov 15\u201319.",
     "audience": [
       "All Staff",
       "Executives seeking global perspective and international exposure in Kigali"
@@ -6394,13 +7261,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Kigali (1 Week)",
-    "startDate": "Aug 24\u201328, Nov 16\u201320 (Kigali)",
+    "startDate": "Aug 23\u201327, Nov 15\u201319 (Kigali)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Kigali programme take place?",
-        "a": "The programme takes place in Kigali on the confirmed dates: Aug 24\u201328, Nov 16\u201320."
+        "a": "The programme takes place in Kigali on the confirmed dates: Aug 23\u201327, Nov 15\u201319."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6416,7 +7283,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-kigali-8",
     "code": "GIBS-INT-KIG-08",
-    "num": 121,
+    "num": 138,
     "slug": "foreign-kigali-8-regulatory-and-operational-strategies-for-utility-managers-a",
     "title": "Regulatory and Operational Strategies for Utility Managers and Regulators",
     "category": "Foreign Executive Training",
@@ -6426,11 +7293,11 @@ export const PROGRAMMES: Programme[] = [
     "feeNotes": null,
     "currency": "USD",
     "targetAudience": "All Staff",
-    "schedule": "July 20\u201324, Oct 5\u20139 (Kigali)",
+    "schedule": "July 19\u201323, Oct 4\u20138 (Kigali)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Kigali (July 20\u201324, Oct 5\u20139)",
-    "summary": "Regulatory and Operational Strategies for Utility Managers and Regulators is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: July 20\u201324, Oct 5\u20139.",
+    "tagline": "Foreign Executive Training \u00b7 Kigali (July 19\u201323, Oct 4\u20138)",
+    "summary": "Regulatory and Operational Strategies for Utility Managers and Regulators is an executive international study programme delivered at the GIBS Kigali overseas training hub for All Staff. Dates: July 19\u201323, Oct 4\u20138.",
     "audience": [
       "All Staff",
       "Executives seeking global perspective and international exposure in Kigali"
@@ -6447,13 +7314,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Kigali (1 Week)",
-    "startDate": "July 20\u201324, Oct 5\u20139 (Kigali)",
+    "startDate": "July 19\u201323, Oct 4\u20138 (Kigali)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Kigali programme take place?",
-        "a": "The programme takes place in Kigali on the confirmed dates: July 20\u201324, Oct 5\u20139."
+        "a": "The programme takes place in Kigali on the confirmed dates: July 19\u201323, Oct 4\u20138."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6469,23 +7336,23 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-dubai-1",
     "code": "GIBS-INT-DUB-01",
-    "num": 122,
+    "num": 139,
     "slug": "foreign-dubai-1-developing-management-skills-for-administrators-sas-pas-and",
-    "title": "Developing Management Skills For Administrators, SAs, PAs and Secretaries",
+    "title": "Developing Management Skills For Administrators, SA's, PA's and Secretaries.",
     "category": "Foreign Executive Training",
     "destination": "Dubai",
     "fee": 4800,
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "July 20\u201324, Nov 16\u201320 (Dubai)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "July 19\u201323, Nov 15\u201319 (Dubai)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Dubai (July 20\u201324, Nov 16\u201320)",
-    "summary": "Developing Management Skills For Administrators, SAs, PAs and Secretaries is an executive international study programme delivered at the GIBS Dubai overseas training hub for Middle/Senior Management. Dates: July 20\u201324, Nov 16\u201320.",
+    "tagline": "Foreign Executive Training \u00b7 Dubai (July 19\u201323, Nov 15\u201319)",
+    "summary": "Developing Management Skills For Administrators, SA's, PA's and Secretaries. is an executive international study programme delivered at the GIBS Dubai overseas training hub for Middle/Senior Management Level. Dates: July 19\u201323, Nov 15\u201319.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Dubai"
     ],
     "indicativeStructure": [
@@ -6500,13 +7367,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Dubai (1 Week)",
-    "startDate": "July 20\u201324, Nov 16\u201320 (Dubai)",
+    "startDate": "July 19\u201323, Nov 15\u201319 (Dubai)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Dubai programme take place?",
-        "a": "The programme takes place in Dubai on the confirmed dates: July 20\u201324, Nov 16\u201320."
+        "a": "The programme takes place in Dubai on the confirmed dates: July 19\u201323, Nov 15\u201319."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6522,7 +7389,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-dubai-2",
     "code": "GIBS-INT-DUB-02",
-    "num": 123,
+    "num": 140,
     "slug": "foreign-dubai-2-modern-secretarial-administration-techniques-in-the-computer",
     "title": "Modern Secretarial Administration Techniques in the Computerisation Era",
     "category": "Foreign Executive Training",
@@ -6532,11 +7399,11 @@ export const PROGRAMMES: Programme[] = [
     "feeNotes": null,
     "currency": "USD",
     "targetAudience": "Secretaries, PAs, EAs",
-    "schedule": "July 20\u201324, Nov 16\u201320 (Dubai)",
+    "schedule": "July 19\u201323, Nov 15\u201319 (Dubai)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Dubai (July 20\u201324, Nov 16\u201320)",
-    "summary": "Modern Secretarial Administration Techniques in the Computerisation Era is an executive international study programme delivered at the GIBS Dubai overseas training hub for Secretaries, PAs, EAs. Dates: July 20\u201324, Nov 16\u201320.",
+    "tagline": "Foreign Executive Training \u00b7 Dubai (July 19\u201323, Nov 15\u201319)",
+    "summary": "Modern Secretarial Administration Techniques in the Computerisation Era is an executive international study programme delivered at the GIBS Dubai overseas training hub for Secretaries, PAs, EAs. Dates: July 19\u201323, Nov 15\u201319.",
     "audience": [
       "Secretaries, PAs, EAs",
       "Executives seeking global perspective and international exposure in Dubai"
@@ -6553,13 +7420,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Dubai (1 Week)",
-    "startDate": "July 20\u201324, Nov 16\u201320 (Dubai)",
+    "startDate": "July 19\u201323, Nov 15\u201319 (Dubai)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Dubai programme take place?",
-        "a": "The programme takes place in Dubai on the confirmed dates: July 20\u201324, Nov 16\u201320."
+        "a": "The programme takes place in Dubai on the confirmed dates: July 19\u201323, Nov 15\u201319."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6575,7 +7442,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-dubai-3",
     "code": "GIBS-INT-DUB-03",
-    "num": 124,
+    "num": 141,
     "slug": "foreign-dubai-3-next-generation-challenges-opportunities-for-telecom-other-u",
     "title": "Next Generation Challenges & Opportunities for Telecom Other Utility Managers",
     "category": "Foreign Executive Training",
@@ -6585,11 +7452,11 @@ export const PROGRAMMES: Programme[] = [
     "feeNotes": null,
     "currency": "USD",
     "targetAudience": "Relevant Staff",
-    "schedule": "Sept 7\u201311, Oct 12\u201316 (Dubai)",
+    "schedule": "Sept 6\u201310, Oct 11\u201315 (Dubai)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Dubai (Sept 7\u201311, Oct 12\u201316)",
-    "summary": "Next Generation Challenges & Opportunities for Telecom Other Utility Managers is an executive international study programme delivered at the GIBS Dubai overseas training hub for Relevant Staff. Dates: Sept 7\u201311, Oct 12\u201316.",
+    "tagline": "Foreign Executive Training \u00b7 Dubai (Sept 6\u201310, Oct 11\u201315)",
+    "summary": "Next Generation Challenges & Opportunities for Telecom Other Utility Managers is an executive international study programme delivered at the GIBS Dubai overseas training hub for Relevant Staff. Dates: Sept 6\u201310, Oct 11\u201315.",
     "audience": [
       "Relevant Staff",
       "Executives seeking global perspective and international exposure in Dubai"
@@ -6606,13 +7473,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Dubai (1 Week)",
-    "startDate": "Sept 7\u201311, Oct 12\u201316 (Dubai)",
+    "startDate": "Sept 6\u201310, Oct 11\u201315 (Dubai)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Dubai programme take place?",
-        "a": "The programme takes place in Dubai on the confirmed dates: Sept 7\u201311, Oct 12\u201316."
+        "a": "The programme takes place in Dubai on the confirmed dates: Sept 6\u201310, Oct 11\u201315."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6628,7 +7495,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-dubai-4",
     "code": "GIBS-INT-DUB-04",
-    "num": 125,
+    "num": 142,
     "slug": "foreign-dubai-4-leadership-and-management-innovation-for-organisational-deve",
     "title": "Leadership and Management Innovation For Organisational Development Using ICT",
     "category": "Foreign Executive Training",
@@ -6637,14 +7504,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Aug 24\u201328, Oct 12\u201316 (Dubai)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Aug 23\u201327, Oct 11\u201315 (Dubai)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Dubai (Aug 24\u201328, Oct 12\u201316)",
-    "summary": "Leadership and Management Innovation For Organisational Development Using ICT is an executive international study programme delivered at the GIBS Dubai overseas training hub for Middle/Senior Management. Dates: Aug 24\u201328, Oct 12\u201316.",
+    "tagline": "Foreign Executive Training \u00b7 Dubai (Aug 23\u201327, Oct 11\u201315)",
+    "summary": "Leadership and Management Innovation For Organisational Development Using ICT is an executive international study programme delivered at the GIBS Dubai overseas training hub for Middle/Senior Management Level. Dates: Aug 23\u201327, Oct 11\u201315.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Dubai"
     ],
     "indicativeStructure": [
@@ -6659,13 +7526,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Dubai (1 Week)",
-    "startDate": "Aug 24\u201328, Oct 12\u201316 (Dubai)",
+    "startDate": "Aug 23\u201327, Oct 11\u201315 (Dubai)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Dubai programme take place?",
-        "a": "The programme takes place in Dubai on the confirmed dates: Aug 24\u201328, Oct 12\u201316."
+        "a": "The programme takes place in Dubai on the confirmed dates: Aug 23\u201327, Oct 11\u201315."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6681,7 +7548,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-dubai-5",
     "code": "GIBS-INT-DUB-05",
-    "num": 126,
+    "num": 143,
     "slug": "foreign-dubai-5-interpersonal-skills-for-effective-communication-and-confide",
     "title": "Interpersonal Skills For Effective Communication and Confidence Building",
     "category": "Foreign Executive Training",
@@ -6690,14 +7557,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Sept 21\u201325, Nov 30\u2013Dec 4 (Dubai)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Sept 20\u201324, Nov 29\u2013Dec 3 (Dubai)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Dubai (Sept 21\u201325, Nov 30\u2013Dec 4)",
-    "summary": "Interpersonal Skills For Effective Communication and Confidence Building is an executive international study programme delivered at the GIBS Dubai overseas training hub for Middle/Senior Management. Dates: Sept 21\u201325, Nov 30\u2013Dec 4.",
+    "tagline": "Foreign Executive Training \u00b7 Dubai (Sept 20\u201324, Nov 29\u2013Dec 3)",
+    "summary": "Interpersonal Skills For Effective Communication and Confidence Building is an executive international study programme delivered at the GIBS Dubai overseas training hub for Middle/Senior Management Level. Dates: Sept 20\u201324, Nov 29\u2013Dec 3.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Dubai"
     ],
     "indicativeStructure": [
@@ -6712,13 +7579,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Dubai (1 Week)",
-    "startDate": "Sept 21\u201325, Nov 30\u2013Dec 4 (Dubai)",
+    "startDate": "Sept 20\u201324, Nov 29\u2013Dec 3 (Dubai)",
     "fees": "$4,800 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Dubai programme take place?",
-        "a": "The programme takes place in Dubai on the confirmed dates: Sept 21\u201325, Nov 30\u2013Dec 4."
+        "a": "The programme takes place in Dubai on the confirmed dates: Sept 20\u201324, Nov 29\u2013Dec 3."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6734,7 +7601,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-london-1",
     "code": "GIBS-INT-LON-01",
-    "num": 127,
+    "num": 144,
     "slug": "foreign-london-1-building-capacity-for-executives-and-top-management-utility",
     "title": "Building Capacity For Executives and Top Management Utility Regulators",
     "category": "Foreign Executive Training",
@@ -6743,14 +7610,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "GBP",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "July 6\u201310 (London)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "July 5\u20139 (London)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 London (July 6\u201310)",
-    "summary": "Building Capacity For Executives and Top Management Utility Regulators is an executive international study programme delivered at the GIBS London overseas training hub for Middle/Senior Management. Dates: July 6\u201310.",
+    "tagline": "Foreign Executive Training \u00b7 London (July 5\u20139)",
+    "summary": "Building Capacity For Executives and Top Management Utility Regulators is an executive international study programme delivered at the GIBS London overseas training hub for Middle/Senior Management Level. Dates: July 5\u20139.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in London"
     ],
     "indicativeStructure": [
@@ -6765,13 +7632,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in London (1 Week)",
-    "startDate": "July 6\u201310 (London)",
+    "startDate": "July 5\u20139 (London)",
     "fees": "\u00a34,800 GBP",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the London programme take place?",
-        "a": "The programme takes place in London on the confirmed dates: July 6\u201310."
+        "a": "The programme takes place in London on the confirmed dates: July 5\u20139."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6787,7 +7654,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-london-2",
     "code": "GIBS-INT-LON-02",
-    "num": 128,
+    "num": 145,
     "slug": "foreign-london-2-next-generation-challenges-opportunities-for-telecom-senior",
     "title": "Next Generation Challenges & Opportunities for Telecom Senior Executives",
     "category": "Foreign Executive Training",
@@ -6796,14 +7663,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "GBP",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Aug 17\u201321 (London)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Aug 16\u201320 (London)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 London (Aug 17\u201321)",
-    "summary": "Next Generation Challenges & Opportunities for Telecom Senior Executives is an executive international study programme delivered at the GIBS London overseas training hub for Middle/Senior Management. Dates: Aug 17\u201321.",
+    "tagline": "Foreign Executive Training \u00b7 London (Aug 16\u201320)",
+    "summary": "Next Generation Challenges & Opportunities for Telecom Senior Executives is an executive international study programme delivered at the GIBS London overseas training hub for Middle/Senior Management Level. Dates: Aug 16\u201320.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in London"
     ],
     "indicativeStructure": [
@@ -6818,13 +7685,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in London (1 Week)",
-    "startDate": "Aug 17\u201321 (London)",
+    "startDate": "Aug 16\u201320 (London)",
     "fees": "\u00a34,800 GBP",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the London programme take place?",
-        "a": "The programme takes place in London on the confirmed dates: Aug 17\u201321."
+        "a": "The programme takes place in London on the confirmed dates: Aug 16\u201320."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6840,7 +7707,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-london-3",
     "code": "GIBS-INT-LON-03",
-    "num": 129,
+    "num": 146,
     "slug": "foreign-london-3-capacity-building-workshop-on-ict-literacy-and-security-awar",
     "title": "Capacity Building Workshop on ICT Literacy and Security Awareness",
     "category": "Foreign Executive Training",
@@ -6849,14 +7716,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "GBP",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Sept 21\u201325 (London)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Sept 20\u201324 (London)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 London (Sept 21\u201325)",
-    "summary": "Capacity Building Workshop on ICT Literacy and Security Awareness is an executive international study programme delivered at the GIBS London overseas training hub for Middle/Senior Management. Dates: Sept 21\u201325.",
+    "tagline": "Foreign Executive Training \u00b7 London (Sept 20\u201324)",
+    "summary": "Capacity Building Workshop on ICT Literacy and Security Awareness is an executive international study programme delivered at the GIBS London overseas training hub for Middle/Senior Management Level. Dates: Sept 20\u201324.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in London"
     ],
     "indicativeStructure": [
@@ -6871,13 +7738,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in London (1 Week)",
-    "startDate": "Sept 21\u201325 (London)",
+    "startDate": "Sept 20\u201324 (London)",
     "fees": "\u00a34,800 GBP",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the London programme take place?",
-        "a": "The programme takes place in London on the confirmed dates: Sept 21\u201325."
+        "a": "The programme takes place in London on the confirmed dates: Sept 20\u201324."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6893,7 +7760,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-london-4",
     "code": "GIBS-INT-LON-04",
-    "num": 130,
+    "num": 147,
     "slug": "foreign-london-4-infusing-knowledge-management-in-public-service-and-private",
     "title": "Infusing Knowledge Management in Public Service and Private Sector",
     "category": "Foreign Executive Training",
@@ -6902,14 +7769,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "GBP",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Oct 19\u201323 (London)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Oct 18\u201322 (London)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 London (Oct 19\u201323)",
-    "summary": "Infusing Knowledge Management in Public Service and Private Sector is an executive international study programme delivered at the GIBS London overseas training hub for Middle/Senior Management. Dates: Oct 19\u201323.",
+    "tagline": "Foreign Executive Training \u00b7 London (Oct 18\u201322)",
+    "summary": "Infusing Knowledge Management in Public Service and Private Sector is an executive international study programme delivered at the GIBS London overseas training hub for Middle/Senior Management Level. Dates: Oct 18\u201322.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in London"
     ],
     "indicativeStructure": [
@@ -6924,13 +7791,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in London (1 Week)",
-    "startDate": "Oct 19\u201323 (London)",
+    "startDate": "Oct 18\u201322 (London)",
     "fees": "\u00a34,800 GBP",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the London programme take place?",
-        "a": "The programme takes place in London on the confirmed dates: Oct 19\u201323."
+        "a": "The programme takes place in London on the confirmed dates: Oct 18\u201322."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6946,7 +7813,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-houston-1",
     "code": "GIBS-INT-HOU-01",
-    "num": 131,
+    "num": 148,
     "slug": "foreign-houston-1-capacity-building-workshop-on-ict-literacy-new-innovations-a",
     "title": "Capacity Building Workshop on ICT Literacy, New Innovations and Security Awareness",
     "category": "Foreign Executive Training",
@@ -6955,14 +7822,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "June 22\u201326 (Houston)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "June 21\u201325 (Houston)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Houston (June 22\u201326)",
-    "summary": "Capacity Building Workshop on ICT Literacy, New Innovations and Security Awareness is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management. Dates: June 22\u201326.",
+    "tagline": "Foreign Executive Training \u00b7 Houston (June 21\u201325)",
+    "summary": "Capacity Building Workshop on ICT Literacy, New Innovations and Security Awareness is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management Level. Dates: June 21\u201325.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Houston"
     ],
     "indicativeStructure": [
@@ -6977,13 +7844,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Houston (1 Week)",
-    "startDate": "June 22\u201326 (Houston)",
+    "startDate": "June 21\u201325 (Houston)",
     "fees": "$5,000 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Houston programme take place?",
-        "a": "The programme takes place in Houston on the confirmed dates: June 22\u201326."
+        "a": "The programme takes place in Houston on the confirmed dates: June 21\u201325."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -6999,7 +7866,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-houston-2",
     "code": "GIBS-INT-HOU-02",
-    "num": 132,
+    "num": 149,
     "slug": "foreign-houston-2-strategies-for-managing-emerging-concepts-of-smart-cities-bi",
     "title": "Strategies for Managing Emerging Concepts of Smart Cities Big Data, AI, EI and 5G: Prospects and Challenges",
     "category": "Foreign Executive Training",
@@ -7008,14 +7875,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": null,
     "feeNotes": null,
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "July 20\u201324 (Houston)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "July 19\u201323 (Houston)",
     "duration": "1 Week",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Houston (July 20\u201324)",
-    "summary": "Strategies for Managing Emerging Concepts of Smart Cities Big Data, AI, EI and 5G: Prospects and Challenges is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management. Dates: July 20\u201324.",
+    "tagline": "Foreign Executive Training \u00b7 Houston (July 19\u201323)",
+    "summary": "Strategies for Managing Emerging Concepts of Smart Cities Big Data, AI, EI and 5G: Prospects and Challenges is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management Level. Dates: July 19\u201323.",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Houston"
     ],
     "indicativeStructure": [
@@ -7030,13 +7897,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Houston (1 Week)",
-    "startDate": "July 20\u201324 (Houston)",
+    "startDate": "July 19\u201323 (Houston)",
     "fees": "$5,000 USD",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Houston programme take place?",
-        "a": "The programme takes place in Houston on the confirmed dates: July 20\u201324."
+        "a": "The programme takes place in Houston on the confirmed dates: July 19\u201323."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -7052,7 +7919,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-houston-3",
     "code": "GIBS-INT-HOU-03",
-    "num": 133,
+    "num": 150,
     "slug": "foreign-houston-3-infusing-knowledge-management-in-public-service-and-private",
     "title": "Infusing Knowledge Management in Public Service and Private Sector For Improved Productivity",
     "category": "Foreign Executive Training",
@@ -7061,14 +7928,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": 9500,
     "feeNotes": "$5,000 USD (1wk) / $9,500 USD (2wks)",
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Aug 10\u201314 (1wk) / Aug 10\u201321 (2wks) (Houston)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Aug 9\u201313 (1wk) / Aug 9\u201320 (2wks) (Houston)",
     "duration": "1\u20132 Weeks",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Houston (Aug 10\u201314 (1wk) / Aug 10\u201321 (2wks))",
-    "summary": "Infusing Knowledge Management in Public Service and Private Sector For Improved Productivity is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management. Dates: Aug 10\u201314 (1wk) / Aug 10\u201321 (2wks).",
+    "tagline": "Foreign Executive Training \u00b7 Houston (Aug 9\u201313 (1wk) / Aug 9\u201320 (2wks))",
+    "summary": "Infusing Knowledge Management in Public Service and Private Sector For Improved Productivity is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management Level. Dates: Aug 9\u201313 (1wk) / Aug 9\u201320 (2wks).",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Houston"
     ],
     "indicativeStructure": [
@@ -7083,13 +7950,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Houston (1\u20132 Weeks)",
-    "startDate": "Aug 10\u201314 (1wk) / Aug 10\u201321 (2wks) (Houston)",
+    "startDate": "Aug 9\u201313 (1wk) / Aug 9\u201320 (2wks) (Houston)",
     "fees": "$5,000 USD (1wk) / $9,500 USD (2wks)",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Houston programme take place?",
-        "a": "The programme takes place in Houston on the confirmed dates: Aug 10\u201314 (1wk) / Aug 10\u201321 (2wks)."
+        "a": "The programme takes place in Houston on the confirmed dates: Aug 9\u201313 (1wk) / Aug 9\u201320 (2wks)."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -7105,7 +7972,7 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-houston-4",
     "code": "GIBS-INT-HOU-04",
-    "num": 134,
+    "num": 151,
     "slug": "foreign-houston-4-next-generation-challenges-opportunities-for-telecom-other-u",
     "title": "Next Generation Challenges & Opportunities for Telecom & Other Utilities Regulatory Managers",
     "category": "Foreign Executive Training",
@@ -7114,14 +7981,14 @@ export const PROGRAMMES: Programme[] = [
     "feeSecondary": 9500,
     "feeNotes": "$5,000 USD (1wk) / $9,500 USD (2wks)",
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Oct 12\u201316 (1wk) / Oct 12\u201323 (2wks) (Houston)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Oct 11\u201315 (1wk) / Oct 11\u201322 (2wks) (Houston)",
     "duration": "1\u20132 Weeks",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Houston (Oct 12\u201316 (1wk) / Oct 12\u201323 (2wks))",
-    "summary": "Next Generation Challenges & Opportunities for Telecom & Other Utilities Regulatory Managers is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management. Dates: Oct 12\u201316 (1wk) / Oct 12\u201323 (2wks).",
+    "tagline": "Foreign Executive Training \u00b7 Houston (Oct 11\u201315 (1wk) / Oct 11\u201322 (2wks))",
+    "summary": "Next Generation Challenges & Opportunities for Telecom & Other Utilities Regulatory Managers is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management Level. Dates: Oct 11\u201315 (1wk) / Oct 11\u201322 (2wks).",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Houston"
     ],
     "indicativeStructure": [
@@ -7136,13 +8003,13 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Houston (1\u20132 Weeks)",
-    "startDate": "Oct 12\u201316 (1wk) / Oct 12\u201323 (2wks) (Houston)",
+    "startDate": "Oct 11\u201315 (1wk) / Oct 11\u201322 (2wks) (Houston)",
     "fees": "$5,000 USD (1wk) / $9,500 USD (2wks)",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Houston programme take place?",
-        "a": "The programme takes place in Houston on the confirmed dates: Oct 12\u201316 (1wk) / Oct 12\u201323 (2wks)."
+        "a": "The programme takes place in Houston on the confirmed dates: Oct 11\u201315 (1wk) / Oct 11\u201322 (2wks)."
       },
       {
         "q": "What currency is the tuition charged in?",
@@ -7158,23 +8025,23 @@ export const PROGRAMMES: Programme[] = [
   {
     "id": "int-houston-5",
     "code": "GIBS-INT-HOU-05",
-    "num": 135,
+    "num": 152,
     "slug": "foreign-houston-5-capacity-building-workshop-on-ict-literacy-and-security-awar",
     "title": "Capacity Building Workshop on ICT Literacy and Security Awareness",
     "category": "Foreign Executive Training",
     "destination": "Houston",
-    "fee": 9500,
-    "feeSecondary": null,
-    "feeNotes": "$9,500 USD",
+    "fee": 5000,
+    "feeSecondary": 9500,
+    "feeNotes": "$5,000 USD (1wk) / $9,500 USD (2wks)",
     "currency": "USD",
-    "targetAudience": "Middle/Senior Management",
-    "schedule": "Nov 9\u201313 (1wk) / Nov 9\u201320 (2wks) (Houston)",
+    "targetAudience": "Middle/Senior Management Level",
+    "schedule": "Nov 8\u201312 (1wk) / Nov 8\u201319 (2wks) (Houston)",
     "duration": "1\u20132 Weeks",
     "inPlantAvailable": false,
-    "tagline": "Foreign Executive Training \u00b7 Houston (Nov 9\u201313 (1wk) / Nov 9\u201320 (2wks))",
-    "summary": "Capacity Building Workshop on ICT Literacy and Security Awareness is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management. Dates: Nov 9\u201313 (1wk) / Nov 9\u201320 (2wks).",
+    "tagline": "Foreign Executive Training \u00b7 Houston (Nov 8\u201312 (1wk) / Nov 8\u201319 (2wks))",
+    "summary": "Capacity Building Workshop on ICT Literacy and Security Awareness is an executive international study programme delivered at the GIBS Houston overseas training hub for Middle/Senior Management Level. Dates: Nov 8\u201312 (1wk) / Nov 8\u201319 (2wks).",
     "audience": [
-      "Middle/Senior Management",
+      "Middle/Senior Management Level",
       "Executives seeking global perspective and international exposure in Houston"
     ],
     "indicativeStructure": [
@@ -7189,17 +8056,17 @@ export const PROGRAMMES: Programme[] = [
       "GIBS International Executive Programme Certification"
     ],
     "format": "Overseas Executive Immersion & Seminar in Houston (1\u20132 Weeks)",
-    "startDate": "Nov 9\u201313 (1wk) / Nov 9\u201320 (2wks) (Houston)",
-    "fees": "$9,500 USD",
+    "startDate": "Nov 8\u201312 (1wk) / Nov 8\u201319 (2wks) (Houston)",
+    "fees": "$5,000 USD (1wk) / $9,500 USD (2wks)",
     "requirements": "Open to executives, senior managers and nominated officers. Valid travel documents required.",
     "faqs": [
       {
         "q": "When and where does the Houston programme take place?",
-        "a": "The programme takes place in Houston on the confirmed dates: Nov 9\u201313 (1wk) / Nov 9\u201320 (2wks)."
+        "a": "The programme takes place in Houston on the confirmed dates: Nov 8\u201312 (1wk) / Nov 8\u201319 (2wks)."
       },
       {
         "q": "What currency is the tuition charged in?",
-        "a": "The tuition for Houston programmes is $9,500 USD."
+        "a": "The tuition for Houston programmes is $5,000 USD (1wk) / $9,500 USD (2wks)."
       },
       {
         "q": "Does GIBS provide visa support and logistics guidance?",

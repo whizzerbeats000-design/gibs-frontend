@@ -16,15 +16,15 @@
 - Overseas Executive Hubs: Kigali (Rwanda), Dubai (UAE), London (UK), Houston (USA)
 - Domestic Training Centres: Ilorin, Abuja, Ibafo
 
-## 2026 Training Programme Catalogue
-- Total Canonical Programmes: 135
-- Local Open Programmes: 113 programmes (5-day intensive onsite courses in Ilorin, Abuja, Ibafo)
+## 2027 Training Programme Catalogue
+- Total Canonical Programmes: 152
+- Local Open Programmes: 130 programmes (published schedules; duration varies by course)
 - Foreign Executive Programmes: 22 programmes (Kigali, Dubai, London, Houston)
-- Local Tuition Fees: ₦300,000 to ₦800,000 NGN
+- Local Tuition Fees: ₦300,000 to ₦900,000 NGN
 - Foreign Tuition Fees: $4,800 USD to $9,500 USD / £4,800 GBP
 
 ## Programme Content & Curriculum Architecture
-- Canonical 2026 Catalogue: 135 programmes across 15 industry categories
+- Canonical 2027 Catalogue: 152 programmes across 15 industry categories
 - Category introductions: 15 authored; 15 pending curriculum and approval verification; 0 approved
 - Supplementary content layer: 10 per-programme records (0 approved, 10 pending verification) and 15 category introductions (15 pending verification)
 - Catalogue fields include programme code, category, destination, duration, published schedule, tuition fee, and target audience; GIBS should confirm current details before enrolment
@@ -48,7 +48,7 @@
 15. [Foreign Executive Training](https://gibs.com.ng/programmes/category/foreign-executive-training)
 
 ## Key Institutional Routes & Physical Centres
-- 2026 Training Calendar (Full Catalogue): https://gibs.com.ng/programmes
+- 2027 Training Calendar (Full Catalogue): https://gibs.com.ng/programmes
 - About Us (Mission, Governance & Legal Registration): https://gibs.com.ng/about
 - Admissions & Enquiry Desk: https://gibs.com.ng/admissions
 - Contact & Campus Registry: https://gibs.com.ng/contact

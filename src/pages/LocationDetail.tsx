@@ -263,13 +263,13 @@ export default function LocationDetail({ locationId }: { locationId: LocationSlu
           <div className="container-x section-y">
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>
-                <p className="eyebrow">2026 Calendar</p>
+                <p className="eyebrow">2027 Calendar</p>
                 <h2 className="type-h2 mt-2 text-ink">
                   Programmes at <em className="italic text-forest-700">{config.shortName}.</em>
                 </h2>
               </div>
               <BtnLink to="/programmes" variant="outline-ink" className="whitespace-normal text-center">
-                View All 135 Programmes
+                View All 152 Programmes
               </BtnLink>
             </div>
 

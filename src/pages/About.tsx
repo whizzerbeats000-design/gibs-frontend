@@ -179,7 +179,7 @@ export default function About() {
 
             <div className="rounded-panel border border-ivory/20 bg-forest-900/80 p-8 sm:p-10 shadow-spatial lg:col-span-5">
               <h3 className="display-serif text-2xl text-ivory">International Training Hubs</h3>
-              <p className="mt-4 text-[15px] font-bold text-ivory">Current active hubs for 2026 foreign executive programmes:</p>
+              <p className="mt-4 text-[15px] font-bold text-ivory">Current active hubs for 2027 foreign executive programmes:</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {INSTITUTIONAL_DATA.overseasHubs
                   .filter((hub) => PROGRAMMES.some((p) => p.destination === hub.split(" (")[0]))
@@ -294,11 +294,11 @@ export default function About() {
       <ClosingQuiet
         eyebrow="Take Advantage of Us"
         title="Train your team"
-        body="The 2026 Training Calendar lists 113 local and 22 foreign executive programmes. Organisations can enquire about training for their staff, or ask our training advisors what fits."
+        body="The 2027 Training Calendar lists 130 local and 22 foreign executive programmes. Organisations can enquire about training for their staff, or ask our training advisors what fits."
         actions={
           <>
             <BtnLink to="/programmes" variant="primary" size="lg">
-              2026 Training Calendar
+              2027 Training Calendar
             </BtnLink>
             <BtnLink to="/contact" variant="outline-ink" size="lg">
               Contact Registry

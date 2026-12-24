@@ -11,10 +11,12 @@ import { useSeo } from "../lib/router";
 import { cn } from "../utils/cn";
 
 type DestinationFilter = "All" | "Local" | "Kigali" | "Dubai" | "London" | "Houston";
+const LOCAL_PROGRAMME_COUNT = PROGRAMMES.filter((programme) => programme.destination === "Local").length;
+const FOREIGN_PROGRAMME_COUNT = PROGRAMMES.length - LOCAL_PROGRAMME_COUNT;
 
 /* Stagger that does not scale linearly with the length of the list.
    `stagger` in components/motion uses a flat 0.12s per child, which is right for
-   a short editorial row and wrong for a 135-item catalogue: the last card did not
+   a short editorial row and wrong for a large catalogue: the last card did not
    begin animating until ~16s after mount, so most of the list sat at opacity 0
    for a very long time. The step shrinks once a list is long enough that the
    cumulative delay stops reading as choreography, and the whole sequence is
@@ -93,10 +95,10 @@ export default function ProgrammesPage({
   useSeo({
     title: isCategoryFilter
       ? `${formatCategoryDisplayName(initialCategory)} | GIBS`
-      : "2026 Training Calendar (135 Programmes) — GIBS",
+      : `2027 Training Calendar (${PROGRAMMES.length} Programmes) — GIBS`,
     description: isCategoryFilter
       ? `Explore our executive training programmes in ${initialCategory} at GIBS.`
-      : "Complete 2026 GIBS Training Calendar: 113 Local Open Programmes and 22 Foreign Executive Programmes in Kigali, Dubai, London, and Houston.",
+      : `Complete 2027 GIBS Training Calendar: ${LOCAL_PROGRAMME_COUNT} Local Open Programmes and ${FOREIGN_PROGRAMME_COUNT} Foreign Executive Programmes in Kigali, Dubai, London, and Houston.`,
   });
 
   const [category, setCategory] = useState<(typeof PROGRAM_CATEGORIES)[number]>(initialCategory);
@@ -169,12 +171,12 @@ export default function ProgrammesPage({
           <Breadcrumbs
             items={
               isCategoryFilter
-                ? [{ label: "2026 Training Calendar", to: "/programmes" }, { label: initialCategory }]
-                : [{ label: "2026 Training Calendar" }]
+                ? [{ label: "2027 Training Calendar", to: "/programmes" }, { label: initialCategory }]
+                : [{ label: "2027 Training Calendar" }]
             }
           />
           <Reveal>
-            <p className="eyebrow mt-4">2026 Executive Training Calendar</p>
+            <p className="eyebrow mt-4">2027 Executive Training Calendar</p>
           </Reveal>
           <Reveal delay={0.06} y={20}>
             <h1 className="type-h1 mt-3 max-w-4xl text-ink">
@@ -184,7 +186,7 @@ export default function ProgrammesPage({
                 </>
               ) : (
                 <>
-                  135 Capacity-Building <em className="italic text-forest-700">Programmes.</em>
+                  {PROGRAMMES.length} Capacity-Building <em className="italic text-forest-700">Programmes.</em>
                 </>
               )}
             </h1>
@@ -233,7 +235,7 @@ export default function ProgrammesPage({
               {/* Search bar with warm editorial border & subtle inset highlight */}
               <div className="relative w-full">
                 <label htmlFor="programme-search" className="sr-only">
-                  Search 2026 programmes
+                  Search 2027 programmes
                 </label>
                 <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
                 <input
@@ -343,7 +345,7 @@ export default function ProgrammesPage({
             ) : (
               <EmptyState
                 title="No programmes match your filter"
-                body="No programme matches that specific filter combination. Try clearing your search or switching destination to browse the full 2026 calendar."
+                body="No programme matches that specific filter combination. Try clearing your search or switching destination to browse the full 2027 calendar."
                 action={
                   <BtnLink
                     to="/programmes"
@@ -355,7 +357,7 @@ export default function ProgrammesPage({
                       setQuery("");
                     }}
                   >
-                    View All 135 Programmes
+                    View All {PROGRAMMES.length} Programmes
                   </BtnLink>
                 }
               />

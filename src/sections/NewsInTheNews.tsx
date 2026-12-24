@@ -14,7 +14,7 @@ export default function NewsInTheNews() {
             </h2>
           </Reveal>
         </div>
-        <article className="border-t-2 border-forest-700 pt-5 lg:col-span-8">
+        <article className="pt-5 lg:col-span-8">
           <Reveal delay={0.08}>
             <p className="eyebrow text-forest-700">
               {MEDIA_COVERAGE.publication} <span aria-hidden="true">·</span> {MEDIA_COVERAGE.publicationDate}

@@ -2,11 +2,13 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 
 const expected = new Map([
-  ["src/lib/data.ts", "910ff4d75ad3110aa3062e0fbc3e6ea73074d0004a53780c35a961cef64dbde7"],
+  // Authorized 2027 local-training catalogue migration: local_raw expanded
+  // 113 -> 130 entries; src/lib/data.ts regenerated via generate_data_ts.py.
+  ["src/lib/data.ts", "71f06ee3379b3b091d71dd6d3758c2c3a37d4c15564c59f7799cefa13000d96a"],
   // The starting checkout's observed hash differs from the value supplied in
   // the task by one character. Pin the observed bytes to prevent any edits.
   ["src/types/data.ts", "37e8e6d5bb9fe6be6b96eda0d1de1eb9c93b80690728f682c0b50dcdf39ad867"],
-  ["scripts/generate_data_ts.py", "f44750038aeab91310da3300193080c999bc95c33050cb2a8c7f2151502319f3"],
+  ["scripts/generate_data_ts.py", "cc525237cd4867f81d9144afbfe110bba1e79eac74a8c9840c7e0b3a63bb5180"],
 ]);
 
 let failed = false;

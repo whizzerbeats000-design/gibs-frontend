@@ -84,7 +84,7 @@ async function run() {
   // Conversation D: Unsupported information
   testCase("Conversation D", [
     { user: "How much does it cost?", verify: (r) => {
-        assert.ok(/₦300,000 to ₦800,000 NGN/i.test(r.text));
+        assert.ok(/₦300,000 to ₦900,000 NGN/i.test(r.text));
     }},
     { user: "When is the next session?", verify: (r) => {
         assert.ok(!/Next session is on/i.test(r.text));
@@ -98,7 +98,7 @@ async function run() {
   testCase("Conversation E", [
     { user: "Tell me about Dubai and Kigali hubs." },
     { user: "How much does it cost?", verify: (r) => {
-        assert.ok(/₦300,000 to ₦800,000 NGN/i.test(r.text));
+        assert.ok(/₦300,000 to ₦900,000 NGN/i.test(r.text));
     }},
   ]);
 

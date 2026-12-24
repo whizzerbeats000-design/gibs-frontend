@@ -146,9 +146,54 @@ const GALLERY_ITEMS: GalleryItem[] = [
     alt: "GIBS headquarters guest residence building",
     aspect: "aspect-[4/3]",
   },
+  {
+    id: "training-auditorium-participants",
+    category: "Training & People",
+    title: "Participants in an auditorium",
+    caption: "Participants seated together in a training auditorium.",
+    image: "/images/abuja-training-participants-auditorium.webp",
+    alt: "Three participants seated together in a training auditorium",
+    aspect: "aspect-[3/2]",
+  },
+  {
+    id: "training-audience-session",
+    category: "Training & People",
+    title: "Training audience",
+    caption: "Participants following a session in an auditorium.",
+    image: "/images/abuja-training-audience-session.webp",
+    alt: "Participants attending a session in an auditorium",
+    aspect: "aspect-[3/2]",
+  },
+  {
+    id: "training-table-discussion",
+    category: "Training & People",
+    title: "Discussion around a training table",
+    caption: "Participants speaking together around a training table.",
+    image: "/images/executive-training-table-discussion.webp",
+    alt: "Participants discussing course material around a training table",
+    aspect: "aspect-[3/2]",
+  },
+  {
+    id: "abuja-office-staff",
+    category: "Training & People",
+    title: "GIBS staff in Abuja",
+    caption: "Goshen International Business School staff at the Abuja office, December 2026.",
+    image: "/images/gibs-abuja-office-staff-december-2026.webp",
+    alt: "GIBS staff posing together in the Abuja office",
+    aspect: "aspect-[3/4]",
+  },
+  {
+    id: "national-pension-commission-training",
+    category: "Training & People",
+    title: "National Pension Commission programme",
+    caption: "Participants from the National Pension Commission programme in Abuja, November 2026.",
+    image: "/images/national-pension-commission-training-abuja-november-2026.webp",
+    alt: "Participants from the National Pension Commission programme outside a GIBS venue in Abuja",
+    aspect: "aspect-[3/4]",
+  },
 ];
 
-const CATEGORIES = ["All", "Architecture", "Classrooms", "Facilities", "Student Life"] as const;
+const CATEGORIES = ["All", "Architecture", "Classrooms", "Facilities", "Student Life", "Training & People"] as const;
 
 function Lightbox({
   items,
@@ -263,7 +308,7 @@ function Lightbox({
 export default function Gallery() {
   useSeo({
     title: "Gallery — GIBS",
-    description: "Photographs of GIBS headquarters architecture, training rooms, guest residence and the Ibafo facility.",
+    description: "Photographs of GIBS facilities, training sessions and staff.",
   });
 
   const [activeCategory, setActiveCategory] = useState<(typeof CATEGORIES)[number]>("All");
@@ -310,7 +355,7 @@ export default function Gallery() {
             </Reveal>
             <Reveal delay={0.12} y={16}>
               <p className="mt-6 max-w-prose type-body">
-                Photographs of GIBS headquarters architecture, classroom, reception and guest residence, and the Ibafo facility.
+                Photographs of GIBS facilities, training sessions and staff.
               </p>
             </Reveal>
             <Reveal delay={0.18}>

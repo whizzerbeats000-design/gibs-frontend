@@ -6,38 +6,49 @@ import { ArrowUpRight } from "../components/icons";
 import { Link } from "../lib/router";
 import { useSeo } from "../lib/router";
 import { PROGRAMMES } from "../lib/data";
-import { suppressExpiredSchedule } from "../lib/suppressExpiredDates";
+import { findScheduleRanges } from "../lib/scheduleDates.mjs";
 
 const FOREIGN_HUBS = [
   {
     city: "Kigali (Rwanda)",
+    destination: "Kigali",
     coursesCount: 8,
     fee: "$4,800 USD",
-    dates: "June – November 2026",
     summary: "East Africa regional hub for service quality, ICT literacy, business process management, ethics, customer relationship, and regulatory compliance.",
   },
   {
     city: "Dubai (UAE)",
+    destination: "Dubai",
     coursesCount: 5,
     fee: "$4,800 USD",
-    dates: "July – December 2026",
     summary: "Middle East innovation hub for administrative management, secretarial techniques, utilities regulation, leadership innovation, and interpersonal skills.",
   },
   {
     city: "London (UK)",
+    destination: "London",
     coursesCount: 4,
     fee: "£4,800 GBP",
-    dates: "July – October 2026",
     summary: "European executive hub for top utility regulators, telecom executives, ICT security awareness, and knowledge management.",
   },
   {
     city: "Houston, Texas (USA)",
+    destination: "Houston",
     coursesCount: 5,
     fee: "$5,000 – $9,500 USD",
-    dates: "June – November 2026",
     summary: "North American technology & energy hub for smart cities, Big Data, AI/5G, knowledge management, and utilities regulatory management (1–2 week options).",
   },
 ];
+
+function scheduleWindow(destination: string) {
+  const ranges = PROGRAMMES
+    .filter((programme) => programme.destination === destination)
+    .flatMap((programme) => findScheduleRanges(programme.schedule, 2027));
+  if (!ranges.length) return "Contact GIBS for confirmed dates";
+  const first = new Date(Math.min(...ranges.map((range) => range.start.getTime())));
+  const last = new Date(Math.max(...ranges.map((range) => range.end.getTime())));
+  const format = (date: Date) => new Intl.DateTimeFormat("en", { month: "long", day: "numeric", timeZone: "UTC" }).format(date);
+  return `${format(first)}–${format(last)}, 2027`;
+}
 
 export default function ExecutiveEducation() {
   useSeo({
@@ -99,7 +110,7 @@ export default function ExecutiveEducation() {
                 </span>
                 <h3 className="card-title mt-4 text-ink">{hub.city}</h3>
                 <p className="mt-1 text-sm font-bold text-forest-700">Fee: {hub.fee}</p>
-                <p className="text-xs font-medium text-muted">Schedule: {suppressExpiredSchedule(hub.dates)}</p>
+                <p className="text-xs font-medium text-muted">Schedule window: {scheduleWindow(hub.destination)}</p>
                 <p className="mt-4 flex-1 text-sm leading-relaxed text-ink/80 max-w-prose">{hub.summary}</p>
                 <div className="mt-6 border-t rule pt-4">
                   <Link
@@ -196,7 +207,7 @@ export default function ExecutiveEducation() {
         <div className="container-x">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b rule pb-6">
             <div>
-              <p className="eyebrow">2026 Overseas Calendar</p>
+              <p className="eyebrow">2027 Overseas Calendar</p>
               <h2 className="type-h2 mt-2 text-ink">
                 All 22 Foreign Training Programmes
               </h2>

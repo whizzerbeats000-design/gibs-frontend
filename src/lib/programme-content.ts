@@ -71,7 +71,7 @@ export const PROGRAMME_CONTENT: Record<string, ProgrammeContent> = {
     ],
     "relatedSlugs": [
       "course-96-strategies-for-effective-business-communication",
-      "course-21-leading-high-performing-teams-for-improved-productivity-work",
+      "course-21-leading-high-performing-teams-for-improved-productivity",
       "course-35-effective-leadership-and-corporate-governance-for-directors"
     ],
     "source": "Editorial draft derived from programme title/audience (Protocols, EAs & PAs); pending GIBS syllabus verification.",
@@ -132,7 +132,7 @@ export const PROGRAMME_CONTENT: Record<string, ProgrammeContent> = {
     "relatedSlugs": [
       "course-101-advanced-public-speaking-and-presentation-skills",
       "course-17-interpersonal-relationships-skills",
-      "course-29-effective-communication-skills-for-staff-in-the-public-and-p"
+      "course-29-effective-communication-skills-for-staff-in-public-and-priva"
     ],
     "source": "Editorial draft derived from programme title/audience (All staff); pending GIBS syllabus verification.",
     "faqs": [
@@ -189,7 +189,7 @@ export const PROGRAMME_CONTENT: Record<string, ProgrammeContent> = {
       "Day 5: Stakeholder engagement and crisis simulation"
     ],
     "relatedSlugs": [
-      "course-21-leading-high-performing-teams-for-improved-productivity-work",
+      "course-21-leading-high-performing-teams-for-improved-productivity",
       "course-101-advanced-public-speaking-and-presentation-skills",
       "course-96-strategies-for-effective-business-communication"
     ],
@@ -279,7 +279,7 @@ export const PROGRAMME_CONTENT: Record<string, ProgrammeContent> = {
     "relatedSlugs": [
       "course-62-securitiesstock-market-development-and-management",
       "course-35-effective-leadership-and-corporate-governance-for-directors",
-      "course-21-leading-high-performing-teams-for-improved-productivity-work"
+      "course-21-leading-high-performing-teams-for-improved-productivity"
     ],
     "source": "Editorial draft derived from programme title/category (Information Technology Workshops); pending GIBS syllabus verification.",
     "faqs": [

@@ -9,6 +9,11 @@ const APPROVED_GIBS_IMAGES: Record<string, { width: number; height: number }> = 
   "/images/gibs-abuja-architecture-branded.webp": { width: 1448, height: 1086 },
   "/images/gibs-abuja-school-exterior-branded.webp": { width: 1448, height: 1086 },
   "/images/gibs-abuja-office-branded.webp": { width: 1448, height: 1086 },
+  "/images/abuja-training-participants-auditorium.webp": { width: 1080, height: 720 },
+  "/images/abuja-training-audience-session.webp": { width: 1080, height: 720 },
+  "/images/executive-training-table-discussion.webp": { width: 1080, height: 720 },
+  "/images/gibs-abuja-office-staff-december-2026.webp": { width: 810, height: 1080 },
+  "/images/national-pension-commission-training-abuja-november-2026.webp": { width: 810, height: 1080 },
 };
 
 export function gibsResponsiveImage(src: string) {

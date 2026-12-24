@@ -11,30 +11,13 @@ import {
   SUBSCRIPTION_FAQS,
   REQUIREMENTS_ACCORDION,
   INSTITUTIONAL_DATA,
+  PROGRAMMES,
 } from "../lib/data";
 import {
   activePhoneNumbers,
   scrubRetiredNumbersInProse,
   CURRENT_TRAINING_DESK_NUMBER,
 } from "../lib/phones";
-
-type CycleStatus = "Concluded" | "Active Intake" | "Open for Enrolment";
-
-const QUARTER_CYCLES = [
-  { k: "Quarter 1 Cohorts", v: "January – March 2026", start: "2026-01-01", end: "2026-03-31" },
-  { k: "Quarter 2 Cohorts", v: "April – June 2026", start: "2026-04-01", end: "2026-06-30" },
-  { k: "Quarter 3 Cohorts", v: "July – September 2026", start: "2026-07-01", end: "2026-09-30" },
-  { k: "Quarter 4 Cohorts", v: "October – December 2026", start: "2026-10-01", end: "2026-12-31" },
-];
-
-/* Status follows the clock, not the copy — quarters before today are
-   Concluded, the quarter in progress is Active Intake, later ones Open. */
-function quarterStatus(start: string, end: string): CycleStatus {
-  const now = Date.now();
-  if (new Date(`${end}T23:59:59Z`).getTime() < now) return "Concluded";
-  if (new Date(`${start}T00:00:00Z`).getTime() <= now) return "Active Intake";
-  return "Open for Enrolment";
-}
 
 /* Render-layer transforms for data.ts-sourced content that contains
    "nomination"/"subscribe" terminology. data.ts is byte-locked, so these
@@ -73,7 +56,7 @@ const REQUIREMENTS_ACCORDION_RENDER = REQUIREMENTS_ACCORDION.map((faq) => {
 });
 
 const CALENDAR_CYCLES: { k: string; v: string; status: string }[] = [
-  ...QUARTER_CYCLES.map((c) => ({ k: c.k, v: c.v, status: quarterStatus(c.start, c.end) })),
+  { k: "2027 Programme Calendar", v: "Dates are listed with each programme.", status: "Current" },
   { k: "Custom In-Plant Workshops", v: "Tailored on Request", status: "Rolling Schedule" },
 ];
 
@@ -82,7 +65,7 @@ export default function Admissions() {
   useSeo({
     title: "Programme Enquiries — Goshen International Business School",
     description:
-      "The GIBS programme enquiry process: browse the 2026 calendar, make an enquiry, and GIBS handles the rest.",
+      "The GIBS programme enquiry process: browse the 2027 calendar, make an enquiry, and GIBS handles the rest.",
   });
 
   return (
@@ -163,7 +146,7 @@ export default function Admissions() {
           <div className="lg:col-span-5">
             <Reveal>
               <div className="rounded-panel border border-line bg-paper p-7 sm:p-9 shadow-crisp max-w-editorial">
-                <p className="eyebrow">2026 Training Calendar Cycles</p>
+                <p className="eyebrow">2027 Training Calendar</p>
                 <dl className="mt-6">
                   {CALENDAR_CYCLES.map((d) => (
                     /* dt/dd must be direct children of the grouping <div> inside
@@ -189,7 +172,7 @@ export default function Admissions() {
                 </dl>
                 <div className="mt-7 flex flex-wrap gap-4">
                   <Link to="/programmes" className="group link-underline text-sm font-semibold text-forest-700">
-                    View all 135 programmes
+                    View all {PROGRAMMES.length} programmes
                   </Link>
                 </div>
               </div>
@@ -204,16 +187,16 @@ export default function Admissions() {
           <div className="lg:col-span-4">
             <h2 className="type-h2">Published Fee Structure</h2>
             <p className="mt-4 max-w-prose type-body text-ivory/80">
-              All 135 programmes feature transparent, officially approved fees covering course delivery, study materials, executive luncheon, tea breaks, and certificates.
+              All {PROGRAMMES.length} programmes feature published fees covering course delivery, study materials, executive luncheon, tea breaks, and certificates.
             </p>
           </div>
           <div className="lg:col-span-8">
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="border border-white/15 bg-forest-800/60 p-6 max-w-card">
                 <span className="eyebrow-light">
-                  Domestic / Open Programmes (113)
+                  Domestic / Open Programmes (130)
                 </span>
-                <p className="mt-2 text-2xl font-bold text-white">₦300,000 to ₦800,000</p>
+                <p className="mt-2 text-2xl font-bold text-white">₦300,000 to ₦900,000</p>
                 <p className="mt-2 text-[13px] text-ivory/70 max-w-prose">
                   Delivered at Ilorin HQ, Abuja, Ibafo (Ogun State), or off-campus locations (Lagos, Port Harcourt, Kaduna, etc.).
                 </p>
@@ -280,13 +263,13 @@ export default function Admissions() {
         eyebrow="Capacity-Building & Manpower Development"
         title="Take advantage of us,"
         italic="so that no one takes advantage of you."
-        body="Goshen International Business School (GIBS) offers 113 local and 22 foreign executive programmes. Our training desk helps match organisations and individuals to the right capacity-building programme."
+        body="Goshen International Business School (GIBS) offers 130 local and 22 foreign executive programmes. Our training desk helps match organisations and individuals to the right capacity-building programme."
         actions={
           <>
             <BtnLink to="/contact?type=Local+Open+Training+Registration" variant="primary" size="lg">
               Make an Enquiry
             </BtnLink>
-            <BtnLink to="/programmes" variant="outline-ink" size="lg">Browse 135 Programmes</BtnLink>
+            <BtnLink to="/programmes" variant="outline-ink" size="lg">Browse {PROGRAMMES.length} Programmes</BtnLink>
           </>
         }
       />

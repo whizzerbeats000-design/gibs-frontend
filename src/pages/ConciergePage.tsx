@@ -6,7 +6,7 @@ import { ChatIcon } from "../components/icons";
 import { useSeo } from "../lib/router";
 
 const TOPICS = [
-  { title: "Programmes & Training", body: "113 Local / Open training courses and 22 Foreign executive training programmes across Kigali, Dubai, London, and Houston." },
+  { title: "Programmes & Training", body: "130 Local / Open training courses and 22 Foreign executive training programmes across Kigali, Dubai, London, and Houston." },
   { title: "Programme Enquiries", body: "Programme selection, enrolment process, published fee schedules, and registration details." },
   { title: "Executive Education", body: "Overseas training hubs (Kigali, Dubai, London, Houston) and customized in-plant workshops." },
   { title: "Training Locations", body: "Ilorin Headquarters, Abuja Center, Ibafo (Ogun State) Center, and off-campus domestic venues." },
@@ -17,7 +17,7 @@ export default function ConciergePage() {
   useSeo({
     title: "GIBS AI — Ask about programmes and locations",
     description:
-      "GIBS AI provides guided assistance for exploring our 113 local programmes, 22 foreign executive programmes, training locations, and programme enquiries.",
+      "GIBS AI provides guided assistance for exploring our 130 local programmes, 22 foreign executive programmes, training locations, and programme enquiries.",
   });
   const { setOpen } = useConcierge();
 
@@ -25,7 +25,7 @@ export default function ConciergePage() {
     <>
       <PageHero
         title="Find the right programme"
-        intro="Ask about the 2026 training catalogue, overseas destinations, training locations or how to enquire."
+        intro="Ask about the 2027 training catalogue, overseas destinations, training locations or how to enquire."
         breadcrumbs={[{ label: "GIBS AI" }]}
       />
 

@@ -49,7 +49,7 @@ function useRevealed() {
          suppresses transform animations but still runs the opacity transition,
          so every reveal would remain subject to the same fade-and-stagger queue
          as a full-motion visit. A measured 9-second wait for a card deep in a
-         135-item list is exactly the movement-and-delay burden reduced-motion
+         long catalogue list is exactly the movement-and-delay burden reduced-motion
          exists to remove. */
       setRevealed(true);
       return;

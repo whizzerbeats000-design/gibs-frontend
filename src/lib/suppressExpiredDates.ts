@@ -23,7 +23,8 @@ export function suppressExpiredSchedule(schedule: string | undefined | null, now
 export function suppressExpiredFaqAnswer(answer: string | undefined | null, now = new Date()): string {
   if (!answer?.trim()) return "";
   if (/\b(?:scheduled\s+20\d{2}\s+calendar\s+sessions|confirmed\s+dates?)\b/i.test(answer)) {
-    const filtered = filterScheduleDates(answer, now);
+    const currentCalendarAnswer = answer.replace(/scheduled\s+2026\s+calendar\s+sessions/i, "scheduled 2027 calendar sessions");
+    const filtered = filterScheduleDates(currentCalendarAnswer, now);
     return filtered || EXPIRED_FAQ_MESSAGE;
   }
   return answer;

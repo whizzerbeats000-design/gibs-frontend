@@ -3,7 +3,7 @@ import { activePhoneNumbers, scrubRetiredNumbersInProse } from "./phones";
 
 /* ==========================================================================
    GIBS Programme Assistant — a rule-based frontend guide that resolves user
-   questions against GIBS' published 2026 programme and institutional records.
+   questions against GIBS' published 2027 programme and institutional records.
    There is no external model, LLM, or network call: every reply is produced
    by deterministic rules in getConciergeReply against src/lib/data.ts.
    ========================================================================== */
@@ -295,36 +295,26 @@ function foreignHubsReply(hub?: string): ConciergeReply {
     { kind: "link", label: "Explore All Foreign Programmes", to: "/executive-education", detail: `View all ${FOREIGN_PROGRAMMES_COUNT()} overseas courses` },
   ];
 
+  const hubProgrammes = (hub: string) =>
+    _programmesCache
+      .filter((p: any) => p.destination === hub)
+      .slice(0, 3)
+      .map((p: any) => programmeCard(p.slug));
+
   if (hub === "Kigali") {
-    cards.push(
-      programmeCard(_programmesCache[113].slug),
-      programmeCard(_programmesCache[114].slug),
-      programmeCard(_programmesCache[115].slug)
-    );
+    cards.push(...hubProgrammes("Kigali"));
   } else if (hub === "Dubai") {
-    cards.push(
-      programmeCard(_programmesCache[121].slug),
-      programmeCard(_programmesCache[122].slug),
-      programmeCard(_programmesCache[124].slug)
-    );
+    cards.push(...hubProgrammes("Dubai"));
   } else if (hub === "London") {
-    cards.push(
-      programmeCard(_programmesCache[126].slug),
-      programmeCard(_programmesCache[127].slug),
-      programmeCard(_programmesCache[128].slug)
-    );
+    cards.push(...hubProgrammes("London"));
   } else if (hub === "Houston") {
-    cards.push(
-      programmeCard(_programmesCache[130].slug),
-      programmeCard(_programmesCache[131].slug),
-      programmeCard(_programmesCache[132].slug)
-    );
+    cards.push(...hubProgrammes("Houston"));
   } else {
     cards.push(
-      programmeCard(_programmesCache[113].slug),
-      programmeCard(_programmesCache[121].slug),
-      programmeCard(_programmesCache[126].slug),
-      programmeCard(_programmesCache[130].slug)
+      ...hubProgrammes("Kigali").slice(0, 1),
+      ...hubProgrammes("Dubai").slice(0, 1),
+      ...hubProgrammes("London").slice(0, 1),
+      ...hubProgrammes("Houston").slice(0, 1)
     );
   }
 
@@ -344,7 +334,7 @@ const RULES: Rule[] = [
     reply: {
       text: `Welcome to Goshen International Business School (GIBS). We offer ${LOCAL_PROGRAMMES_COUNT()} Local Open Training Programmes and ${FOREIGN_PROGRAMMES_COUNT()} Foreign Executive Training Programmes across Kigali, Dubai, London, and Houston. What area of professional development or institutional information can I guide you with today?`,
       cards: [
-        { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes", detail: `${LOCAL_PROGRAMMES_COUNT()} Local & ${FOREIGN_PROGRAMMES_COUNT()} Foreign Courses` },
+        { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes", detail: `${LOCAL_PROGRAMMES_COUNT()} Local & ${FOREIGN_PROGRAMMES_COUNT()} Foreign Courses` },
         { kind: "link", label: "Foreign Training Hubs", to: "/executive-education", detail: "Kigali, Dubai, London & Houston" },
         { kind: "link", label: "Contact Training Desk", to: "/contact", detail: "Direct email & phone lines" },
       ],
@@ -369,7 +359,7 @@ const RULES: Rule[] = [
     id: "enrolment",
     test: /\b(subscribe|subscription|nominate|nomination|register|enrol|enrolment|requirement|fee|fees|cost|price|tuition|apply|admission|scholarship)\b/i,
     reply: {
-      text: `GIBS offers ${LOCAL_PROGRAMMES_COUNT()} Local Open and ${FOREIGN_PROGRAMMES_COUNT()} Foreign Executive Programmes across its 2026 training calendar. Organisations and individuals enquire by email, phone, or in person; GIBS processes enquiries and provides formal proforma invoices and programme guidance. Local programme fees range from ₦300,000 to ₦800,000 NGN; foreign programmes range from $4,800–$9,500 USD and £4,800 GBP. Would you like enquiry guidance or fee details for a specific programme?`,
+      text: `GIBS offers ${LOCAL_PROGRAMMES_COUNT()} Local Open and ${FOREIGN_PROGRAMMES_COUNT()} Foreign Executive Programmes across its 2027 training calendar. Organisations and individuals enquire by email, phone, or in person; GIBS processes enquiries and provides formal proforma invoices and programme guidance. Local programme fees range from ₦300,000 to ₦900,000 NGN; foreign programmes range from $4,800–$9,500 USD and £4,800 GBP. Would you like enquiry guidance or fee details for a specific programme?`,
       cards: [
         { kind: "link", label: "Programme Enquiry Guidelines", to: "/admissions" },
         { kind: "link", label: "Make an Enquiry", to: "/contact?type=Local+Open+Training+Registration" },
@@ -413,7 +403,7 @@ const RULES: Rule[] = [
       text: `"${INSTITUTIONAL_DATA.slogan}". Goshen International Business School Limited (RC 1178333) is dedicated to national manpower development, management excellence, and professional capacity-building. Our core values include ${INSTITUTIONAL_DATA.coreValues.slice(0, 4).join(", ")}. Would you like to review our institutional profile or explore our programmes?`,
       cards: [
         { kind: "link", label: "About GIBS", to: "/about" },
-        { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes" },
+        { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes" },
       ],
     },
   },
@@ -423,7 +413,7 @@ function fallbackReply(): ConciergeReply {
   return {
     text: `I can help you explore our ${LOCAL_PROGRAMMES_COUNT()} Local Open Training Programmes, ${FOREIGN_PROGRAMMES_COUNT()} Foreign Executive Programmes, customized in-plant workshops, or campus venues across Ilorin, Abuja, and Ibafo.\n\nCould you clarify the topic, destination, or question you would like assistance with?`,
     cards: [
-      { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes", detail: `${LOCAL_PROGRAMMES_COUNT()} Local & ${FOREIGN_PROGRAMMES_COUNT()} Foreign Courses` },
+      { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes", detail: `${LOCAL_PROGRAMMES_COUNT()} Local & ${FOREIGN_PROGRAMMES_COUNT()} Foreign Courses` },
       { kind: "link", label: "Foreign Training Hubs", to: "/executive-education", detail: "Kigali, Dubai, London & Houston" },
       { kind: "link", label: "Contact Training Desk", to: "/contact", detail: "Direct email & phone lines" },
     ],
@@ -517,7 +507,7 @@ export async function getConciergeReply(
     return publishable({
       text: "You are welcome. If you need any further programme recommendations, fee details, or enquiry assistance, feel free to ask.",
       cards: [
-        { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes" },
+        { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes" },
         { kind: "link", label: "Make an Enquiry", to: "/contact?type=Local+Open+Training+Registration" },
       ],
     });
@@ -529,7 +519,7 @@ export async function getConciergeReply(
       return publishable({
         text: "Hello again! How can I assist you further with GIBS programmes, locations, or admissions?",
         cards: [
-          { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes" },
+          { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes" },
           { kind: "link", label: "Foreign Training Hubs", to: "/executive-education" },
         ],
       });
@@ -537,7 +527,7 @@ export async function getConciergeReply(
     return publishable({
       text: `Welcome to Goshen International Business School (GIBS). We offer ${LOCAL_PROGRAMMES_COUNT()} Local Open Training Programmes and ${FOREIGN_PROGRAMMES_COUNT()} Foreign Executive Training Programmes across Kigali, Dubai, London, and Houston. \n\nI can help you find a specific programme, explain our foreign training hubs, or guide you through the enquiry process. What would you like to explore today?`,
       cards: [
-        { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes", detail: `${LOCAL_PROGRAMMES_COUNT()} Local & ${FOREIGN_PROGRAMMES_COUNT()} Foreign Courses` },
+        { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes", detail: `${LOCAL_PROGRAMMES_COUNT()} Local & ${FOREIGN_PROGRAMMES_COUNT()} Foreign Courses` },
         { kind: "link", label: "Foreign Training Hub hubs", to: "/executive-education", detail: "Kigali, Dubai, London & Houston" },
         { kind: "link", label: "Contact Training Desk", to: "/contact", detail: "Direct email & phone lines" },
       ],
@@ -547,9 +537,9 @@ export async function getConciergeReply(
   // 2. Capabilities ("What can you do?")
   if (/\b(what can you do|how can you help|what are your capabilities|what do you do)\b/i.test(q)) {
     return publishable({
-      text: "I am the GIBS Programme Assistant — a rule-based guide built on GIBS' published 2026 programme and institutional records (no external model or API). I can help you navigate our institutional offerings by:\n\n• Finding and exploring local and foreign training programmes\n• Providing details on our international hubs (Kigali, Dubai, London, and Houston)\n• Answering questions about GIBS locations, governance, and purpose\n• Guiding you through the enquiry and registration process\n• Directing you to the right contact for customized in-plant workshops\n\nWould you like to start by browsing the 2026 Training Calendar or asking about a specific topic?",
+      text: "I am the GIBS Programme Assistant — a rule-based guide built on GIBS' published 2027 programme and institutional records (no external model or API). I can help you navigate our institutional offerings by:\n\n• Finding and exploring local and foreign training programmes\n• Providing details on our international hubs (Kigali, Dubai, London, and Houston)\n• Answering questions about GIBS locations, governance, and purpose\n• Guiding you through the enquiry and registration process\n• Directing you to the right contact for customized in-plant workshops\n\nWould you like to start by browsing the 2027 Training Calendar or asking about a specific topic?",
       cards: [
-        { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes" },
+        { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes" },
         { kind: "link", label: "Foreign Training Hubs", to: "/executive-education" },
         { kind: "link", label: "Contact the Registry", to: "/contact" },
       ],
@@ -562,7 +552,7 @@ export async function getConciergeReply(
       text: `Goshen International Business School (GIBS) is a professional development institution dedicated to national manpower development, management excellence, and professional capacity-building.\n\nWe specialize in executive training across various sectors, offering ${LOCAL_PROGRAMMES_COUNT()} Local Open programmes in Nigeria and ${FOREIGN_PROGRAMMES_COUNT()} Foreign Executive programmes across our hubs in Kigali, Dubai, London, and Houston.\n\nOur goal is to equip professionals and organizations with the leadership and management skills necessary for institutional growth. You can explore our full calendar or make a direct enquiry for further guidance.`,
       cards: [
         { kind: "link", label: "About GIBS", to: "/about" },
-        { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes" },
+        { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes" },
         { kind: "link", label: "Make an Enquiry", to: "/contact" },
       ],
     });
@@ -572,10 +562,10 @@ export async function getConciergeReply(
     !/\b(hospital|nursing|doctor)\b/i.test(q)
   ) {
     return publishable({
-      text: "GIBS provides professional capacity building for teams across our 113 local programmes and 22 foreign executive programmes, as well as customized in-plant workshops tailored directly to your organisation's mandate. What subject, cadre, or department does your staff require training in?",
+      text: `GIBS provides professional capacity building for teams across our ${LOCAL_PROGRAMMES_COUNT()} local programmes and ${FOREIGN_PROGRAMMES_COUNT()} foreign executive programmes, as well as customized in-plant workshops tailored directly to your organisation's mandate. What subject, cadre, or department does your staff require training in?`,
       cards: [
         { kind: "link", label: "Request Customized In-Plant Workshop", to: "/contact?type=Customized+In-Plant+Workshop+Request" },
-        { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes" },
+        { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes" },
         { kind: "link", label: "Contact Training Desk", to: "/contact" },
       ],
     });
@@ -607,7 +597,7 @@ export async function getConciergeReply(
     return publishable({
       text: "Could you please specify what you would like more details about? For example, you can ask about a specific programme, one of our training hubs, or the enquiry process.",
       cards: [
-        { kind: "link", label: "Browse 2026 Training Calendar", to: "/programmes" },
+        { kind: "link", label: "Browse 2027 Training Calendar", to: "/programmes" },
       ],
     });
   }
@@ -702,7 +692,7 @@ export async function getConciergeReply(
           ? `${topProg.currency === "USD" ? "$" : topProg.currency === "GBP" ? "£" : "₦"}${topProg.fee.toLocaleString()} ${topProg.currency}`
           : "Approved Fee";
         return publishable({
-          text: `In our ${hub} hub, GIBS offers "${hubMatches[0].label}". Published fee: ${feeStr} (${topProg?.schedule || "2026 Calendar"}). Would you like enquiry guidance for this programme?`,
+          text: `In our ${hub} hub, GIBS offers "${hubMatches[0].label}". Published fee: ${feeStr} (${topProg?.schedule || "2027 Calendar"}). Would you like enquiry guidance for this programme?`,
           cards: [
             programmeCard(hubMatches[0].slug),
             { kind: "link", label: "Make an Enquiry", to: "/contact?type=Foreign+Training+Programmes+(Kigali,+Dubai,+London,+Houston)" },

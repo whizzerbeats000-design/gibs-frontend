@@ -153,7 +153,7 @@ export default function ProgrammeDetail({ slug }: { slug: string }) {
                       }
                     />
                     <FactRow label="Duration" value={programme.duration ?? "5 Days"} />
-                    <FactRow label="Schedule" value="Contact GIBS for the current programme schedule." />
+                    <FactRow label="Schedule" value={suppressExpiredSchedule(programme.schedule) || "Contact GIBS for the current programme schedule."} />
                     <FactRow label="Official Fee" value={programme.fees} />
                   </dl>
 
@@ -269,7 +269,7 @@ export default function ProgrammeDetail({ slug }: { slug: string }) {
           <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             <FactCard label="Format" value={programme.format} />
             <FactCard label="Duration" value={programme.duration ?? "5 Days"} />
-            <FactCard label="Schedule" value={programme.schedule ? "Contact GIBS for the current programme schedule." : "Contact GIBS for the current programme schedule."} />
+            <FactCard label="Schedule" value={suppressExpiredSchedule(programme.schedule) || "Contact GIBS for the current programme schedule."} />
             <FactCard label="Tuition Fee" value={programme.fees} valueClass="text-forest-900" />
           </div>
         </div>

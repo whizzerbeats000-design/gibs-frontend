@@ -227,6 +227,9 @@ test.describe('Core User Journeys', () => {
   test('Valid clean programme route and unknown hash route', async ({ page }) => {
     await page.goto('/programmes/course-1-public-sector-accounting-procedure-and-standards');
     await expect(page.locator('h1')).toContainText('Public Sector Accounting');
+    const schedule = 'March 1–5 2027 (Ibafo), April 12–16 2027 (Ilorin), September 6–10 2027 (Abuja)';
+    await expect(page.locator('dl dt').filter({ hasText: /^Schedule$/ }).locator('xpath=following-sibling::dd')).toHaveText(schedule);
+    await expect(page.locator('#delivery')).toContainText(schedule);
 
     await page.goto('/#/not-a-real-route');
     await expect(page.locator('h1')).toHaveText('Page not found');

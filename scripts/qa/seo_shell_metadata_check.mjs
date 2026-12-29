@@ -204,6 +204,25 @@ checkStaticShell("admissions", {
   h1: "Enquire About a programme.",
   intro: "Discover a programme, make an enquiry, and GIBS handles the rest. Whether you are an individual professional or an organisation enquiring about staff training, our team guides you through the process.",
 });
+const executiveEducation = readShell("executive-education");
+checkSocialPair(executiveEducation, {
+  title: "2027 Foreign Executive Training | Goshen International Business School",
+  description: "Browse GIBS's 22 foreign executive training programmes for 2027 in Kigali, Dubai, London and Houston, plus customized in-plant workshops.",
+  canonical: `${CANONICAL_DOMAIN}/executive-education`,
+  shell: "executive-education",
+});
+const executiveMain = executiveEducation.match(/<div id="root">([\s\S]*?)<\/div>/i)?.[1]?.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1];
+assert.ok(executiveMain, "executive-education: static main must exist before JavaScript executes");
+assert.equal(
+  staticText(executiveMain.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? ""),
+  "Foreign Executive Training | GIBS",
+  "executive-education: static H1"
+);
+assert.match(
+  staticText(executiveMain),
+  /The 2027 foreign executive portfolio is delivered across Kigali, Dubai, London, and Houston; each of the 22 programmes below links to its schedule and fee\./,
+  "executive-education: static crawlable content must identify the current year, destinations and programme count"
+);
 checkStaticShell("gallery", {
   title: "Campus & Facility Gallery — GIBS",
   description: "Photographs of GIBS facilities, training sessions and staff.",

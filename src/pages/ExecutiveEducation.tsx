@@ -51,13 +51,13 @@ function scheduleWindow(destination: string) {
 }
 
 export default function ExecutiveEducation() {
-  useSeo({
-    title: "Foreign Executive Training & In-Plant Workshops — GIBS",
-    description:
-      "Browse 22 Foreign Executive Training Programmes across Kigali, Dubai, London, and Houston, plus customized in-plant workshops for organizations.",
-  });
-
   const foreignProgrammes = PROGRAMMES.filter((p) => p.destination !== "Local");
+
+  useSeo({
+    title: "2027 Foreign Executive Training | Goshen International Business School",
+    description:
+      `Browse GIBS's ${foreignProgrammes.length} foreign executive training programmes for 2027 in Kigali, Dubai, London and Houston, plus customized in-plant workshops.`,
+  });
 
   return (
     <>

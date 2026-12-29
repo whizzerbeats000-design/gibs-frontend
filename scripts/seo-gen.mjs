@@ -957,7 +957,7 @@ function generateStaticBody(route, programme, contentByCode, inst, allProgrammes
     const enquiryHref = '/contact?type=' + encodeURIComponent('Foreign Training Programmes (Kigali, Dubai, London, Houston)');
     return `<main>
       <h1>Foreign Executive Training | GIBS</h1>
-      <p>${escapeHtml(inst.positioningStatement || 'GIBS offers executive training programmes across global hubs in Kigali, Dubai, London, and Houston.')} The foreign executive portfolio is delivered across Kigali, Dubai, London, and Houston; each of the ${foreignProgrammes.length} programmes below links to its schedule and fee.</p>
+      <p>${escapeHtml(inst.positioningStatement || 'GIBS offers executive training programmes across global hubs in Kigali, Dubai, London, and Houston.')} The 2027 foreign executive portfolio is delivered across Kigali, Dubai, London, and Houston; each of the ${foreignProgrammes.length} programmes below links to its schedule and fee.</p>
       <h2>Overseas Training Hubs</h2>
       <ul>${hubs}</ul>
       <h2>Foreign Executive Programmes (${foreignProgrammes.length})</h2>
@@ -1458,7 +1458,7 @@ routes.push(...programmeRoutes);
       { path: MEDIA_COVERAGE.path, title: `${MEDIA_COVERAGE.pageTitle} | Goshen International Business School`, desc: MEDIA_COVERAGE.pageDescription },
       { path: '/contact', title: 'Contact Us | Goshen International Business School', desc: 'Get in touch with GIBS for programme registration, in-plant training, and campus visits.' },
       { path: '/admissions', title: 'Programme Enquiries — Goshen International Business School', desc: 'The GIBS programme enquiry process: browse the 2027 calendar, make an enquiry, and GIBS handles the rest.' },
-      { path: '/executive-education', title: 'Foreign Executive Training | Goshen International Business School', desc: 'Global training hubs in Kigali, Dubai, London and Houston.' },
+      { path: '/executive-education', title: '2027 Foreign Executive Training | Goshen International Business School', desc: `Browse GIBS's ${programmes.filter((p) => p.destination !== 'Local').length} foreign executive training programmes for 2027 in Kigali, Dubai, London and Houston, plus customized in-plant workshops.` },
       { path: '/gallery', title: 'Campus & Facility Gallery — GIBS', desc: 'Photographs of GIBS facilities, training sessions and staff.' },
       { path: '/concierge', title: 'GIBS Programme Assistant — Ask about programmes & locations', desc: `Ask the GIBS Programme Assistant about our ${programmes.length} 2027 executive training programmes, overseas locations, and how to enquire.` },
       { path: '/privacy-policy', title: 'Privacy Policy | Goshen International Business School', desc: 'Learn how GIBS handles your information, stores concierge history, and your data-protection rights.' },

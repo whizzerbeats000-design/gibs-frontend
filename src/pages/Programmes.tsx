@@ -95,10 +95,10 @@ export default function ProgrammesPage({
   useSeo({
     title: isCategoryFilter
       ? `${formatCategoryDisplayName(initialCategory)} | GIBS`
-      : `2027 Training Calendar (${PROGRAMMES.length} Programmes) — GIBS`,
+      : `2027 Training Calendar | ${PROGRAMMES.length} Professional Training Programmes | GIBS`,
     description: isCategoryFilter
       ? `Explore our executive training programmes in ${initialCategory} at GIBS.`
-      : `Complete 2027 GIBS Training Calendar: ${LOCAL_PROGRAMME_COUNT} Local Open Programmes and ${FOREIGN_PROGRAMME_COUNT} Foreign Executive Programmes in Kigali, Dubai, London, and Houston.`,
+      : `Explore ${PROGRAMMES.length} GIBS professional training programmes for 2027, including ${LOCAL_PROGRAMME_COUNT} local courses and ${FOREIGN_PROGRAMME_COUNT} foreign programmes in Kigali, Dubai, London and Houston.`,
   });
 
   const [category, setCategory] = useState<(typeof PROGRAM_CATEGORIES)[number]>(initialCategory);

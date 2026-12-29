@@ -15,9 +15,9 @@ const TOPICS = [
 
 export default function ConciergePage() {
   useSeo({
-    title: "GIBS AI — Ask about programmes and locations",
+    title: "GIBS AI Programme Assistant | 2027 Training Programmes",
     description:
-      "GIBS AI provides guided assistance for exploring our 130 local programmes, 22 foreign executive programmes, training locations, and programme enquiries.",
+      "Ask GIBS AI about 152 training programmes for 2027, including 130 local and 22 foreign programmes, locations and enquiries.",
   });
   const { setOpen } = useConcierge();
 

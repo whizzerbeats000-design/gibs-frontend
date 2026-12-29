@@ -63,9 +63,9 @@ const CALENDAR_CYCLES: { k: string; v: string; status: string }[] = [
 export default function Admissions() {
   const { setOpen: openConcierge } = useConcierge();
   useSeo({
-    title: "Programme Enquiries — Goshen International Business School",
+    title: "2027 Training Programmes and Admissions | Goshen International Business School",
     description:
-      "The GIBS programme enquiry process: browse the 2027 calendar, make an enquiry, and GIBS handles the rest.",
+      "Explore GIBS's 2027 training catalogue, review admissions and enquiry steps, and contact the school for programme guidance.",
   });
 
   return (

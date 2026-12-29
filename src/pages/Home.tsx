@@ -16,9 +16,9 @@ const ProgrammeDiscovery = lazy(() => import("../sections/Programs"));
 
 export default function Home() {
   useSeo({
-    title: "GIBS 2027 Executive Training Programmes — Nigeria & International Hubs",
+    title: "Goshen International Business School | 2027 Executive Training Programmes",
     description:
-      "Goshen International Business School Limited — 130 Local Open Programmes and 22 Foreign Executive Training Programmes across Kigali, Dubai, London, and Houston. Registered with the Corporate Affairs Commission (CAC), RC 1178333.",
+      "GIBS offers 130 local and 22 foreign executive training programmes for 2027 in Nigeria, Kigali, Dubai, London and Houston. Registered with CAC (RC 1178333).",
   });
   return (
     <>

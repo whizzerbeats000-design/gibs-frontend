@@ -1453,14 +1453,14 @@ routes.push(...programmeRoutes);
 
     // 2. Institutional
     const instRoutes = [
-      { path: '/programmes', title: `2027 Training Calendar (${programmes.length} Programmes) | Goshen International Business School`, desc: `Complete 2027 GIBS Training Calendar: ${programmes.filter((p) => p.destination === 'Local').length} Local Open Programmes and ${programmes.filter((p) => p.destination !== 'Local').length} Foreign Executive Programmes.` },
+      { path: '/programmes', title: `2027 Training Calendar | ${programmes.length} Professional Training Programmes | GIBS`, desc: `Explore ${programmes.length} GIBS professional training programmes for 2027, including ${programmes.filter((p) => p.destination === 'Local').length} local courses and ${programmes.filter((p) => p.destination !== 'Local').length} foreign programmes in Kigali, Dubai, London and Houston.` },
       { path: '/about', title: 'About Us | Goshen International Business School (RC 1178333)', desc: 'Learn about our mission, vision, governing council, legal registration, and training centres.' },
       { path: MEDIA_COVERAGE.path, title: `${MEDIA_COVERAGE.pageTitle} | Goshen International Business School`, desc: MEDIA_COVERAGE.pageDescription },
       { path: '/contact', title: 'Contact Us | Goshen International Business School', desc: 'Get in touch with GIBS for programme registration, in-plant training, and campus visits.' },
-      { path: '/admissions', title: 'Programme Enquiries — Goshen International Business School', desc: 'The GIBS programme enquiry process: browse the 2027 calendar, make an enquiry, and GIBS handles the rest.' },
-      { path: '/executive-education', title: '2027 Foreign Executive Training | Goshen International Business School', desc: `Browse GIBS's ${programmes.filter((p) => p.destination !== 'Local').length} foreign executive training programmes for 2027 in Kigali, Dubai, London and Houston, plus customized in-plant workshops.` },
+      { path: '/admissions', title: '2027 Training Programmes and Admissions | Goshen International Business School', desc: "Explore GIBS's 2027 training catalogue, review admissions and enquiry steps, and contact the school for programme guidance." },
+      { path: '/executive-education', title: '2027 International Executive Training Programmes | GIBS', desc: `Explore ${programmes.filter((p) => p.destination !== 'Local').length} GIBS international executive training programmes for 2027 in Kigali, Dubai, London and Houston, plus customized in-plant workshops.` },
       { path: '/gallery', title: 'Campus & Facility Gallery — GIBS', desc: 'Photographs of GIBS facilities, training sessions and staff.' },
-      { path: '/concierge', title: 'GIBS Programme Assistant — Ask about programmes & locations', desc: `Ask the GIBS Programme Assistant about our ${programmes.length} 2027 executive training programmes, overseas locations, and how to enquire.` },
+      { path: '/concierge', title: 'GIBS AI Programme Assistant | 2027 Training Programmes', desc: `Ask GIBS AI about ${programmes.length} training programmes for 2027, including ${programmes.filter((p) => p.destination === 'Local').length} local and ${programmes.filter((p) => p.destination !== 'Local').length} foreign programmes, locations and enquiries.` },
       { path: '/privacy-policy', title: 'Privacy Policy | Goshen International Business School', desc: 'Learn how GIBS handles your information, stores concierge history, and your data-protection rights.' },
     ];
     for (const r of instRoutes) {
@@ -1607,8 +1607,8 @@ routes.push(...programmeRoutes);
 
       // FIX: The homepage (dist/index.html) uses a different meta description source than institutional routes.
       // We must explicitly ensure its metadata is bounded.
-      const homeDesc = `Goshen International Business School Limited — ${programmes.filter((p) => p.destination === 'Local').length} Local Open Programmes and ${programmes.filter((p) => p.destination !== 'Local').length} Foreign Executive Training Programmes across Kigali, Dubai, London, and Houston. Registered with the Corporate Affairs Commission (CAC), RC 1178333.`;
-      const homeTitle = 'GIBS 2027 Executive Training — Goshen International Business School';
+      const homeDesc = `GIBS offers ${programmes.filter((p) => p.destination === 'Local').length} local and ${programmes.filter((p) => p.destination !== 'Local').length} foreign executive training programmes for 2027 in Nigeria, Kigali, Dubai, London and Houston. Registered with CAC (RC 1178333).`;
+      const homeTitle = 'Goshen International Business School | 2027 Executive Training Programmes';
       // Explicitly set the homepage <title> to match og:title so static HTML
       // and runtime metadata are consistent. The Vite master shell's default
       // title is replaced here; useSeo() at runtime sets the same value.

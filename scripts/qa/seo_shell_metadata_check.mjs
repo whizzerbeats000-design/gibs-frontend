@@ -95,22 +95,23 @@ const newsMedia = readShell("news-media");
 
 assert.equal(
   metaValue(home, "og:title", "property"),
-  "GIBS 2027 Executive Training — Goshen International Business School",
+  "Goshen International Business School | 2027 Executive Training Programmes",
   `homepage: og:title`
 );
 assert.equal(
   metaValue(home, "twitter:title"),
-  "GIBS 2027 Executive Training — Goshen International Business School",
+  "Goshen International Business School | 2027 Executive Training Programmes",
   `homepage: twitter:title`
 );
+assert.equal(titleValue(home), "Goshen International Business School | 2027 Executive Training Programmes");
 assert.equal(
   metaValue(home, "og:description", "property"),
-  "Goshen International Business School Limited — 130 Local Open Programmes and 22 Foreign Executive Training Programmes across Kigali, Dubai, London, and…",
+  "GIBS offers 130 local and 22 foreign executive training programmes for 2027 in Nigeria, Kigali, Dubai, London and Houston. Registered with CAC (RC 1178333).",
   `homepage: description`
 );
 assert.equal(
   metaValue(home, "twitter:description"),
-  "Goshen International Business School Limited — 130 Local Open Programmes and 22 Foreign Executive Training Programmes across Kigali, Dubai, London, and…",
+  "GIBS offers 130 local and 22 foreign executive training programmes for 2027 in Nigeria, Kigali, Dubai, London and Houston. Registered with CAC (RC 1178333).",
   `homepage: description`
 );
 assert.equal(canonicalValue(home), "https://gibs.com.ng/");
@@ -121,6 +122,12 @@ checkSocialPair(contact, {
   description: "Get in touch with GIBS for programme registration, in-plant training, and campus visits.",
   canonical: "https://gibs.com.ng/contact",
   shell: "contact",
+});
+checkSocialPair(readShell("programmes"), {
+  title: "2027 Training Calendar | 152 Professional Training Programmes | GIBS",
+  description: "Explore 152 GIBS professional training programmes for 2027, including 130 local courses and 22 foreign programmes in Kigali, Dubai, London and Houston.",
+  canonical: `${CANONICAL_DOMAIN}/programmes`,
+  shell: "programmes",
 });
 checkSocialPair(category, {
   title: "Accounting and Financial Management Training Programmes | Goshen International Business School",
@@ -198,16 +205,16 @@ assert.equal(
 assert.match(readFileSync(join(distDir, "robots.txt"), "utf8"), /Sitemap:\s*https:\/\/gibs\.com\.ng\/sitemap\.xml/);
 
 checkStaticShell("admissions", {
-  title: "Programme Enquiries — Goshen International Business School",
-  description: "The GIBS programme enquiry process: browse the 2027 calendar, make an enquiry, and GIBS handles the rest.",
+  title: "2027 Training Programmes and Admissions | Goshen International Business School",
+  description: "Explore GIBS's 2027 training catalogue, review admissions and enquiry steps, and contact the school for programme guidance.",
   canonical: "https://gibs.com.ng/admissions",
   h1: "Enquire About a programme.",
   intro: "Discover a programme, make an enquiry, and GIBS handles the rest. Whether you are an individual professional or an organisation enquiring about staff training, our team guides you through the process.",
 });
 const executiveEducation = readShell("executive-education");
 checkSocialPair(executiveEducation, {
-  title: "2027 Foreign Executive Training | Goshen International Business School",
-  description: "Browse GIBS's 22 foreign executive training programmes for 2027 in Kigali, Dubai, London and Houston, plus customized in-plant workshops.",
+  title: "2027 International Executive Training Programmes | GIBS",
+  description: "Explore 22 GIBS international executive training programmes for 2027 in Kigali, Dubai, London and Houston, plus customized in-plant workshops.",
   canonical: `${CANONICAL_DOMAIN}/executive-education`,
   shell: "executive-education",
 });
@@ -231,8 +238,8 @@ checkStaticShell("gallery", {
   intro: "Photographs of GIBS facilities, training sessions and staff.",
 });
 checkStaticShell("concierge", {
-  title: "GIBS Programme Assistant — Ask about programmes & locations",
-  description: "Ask the GIBS Programme Assistant about our 152 2027 executive training programmes, overseas locations, and how to enquire.",
+  title: "GIBS AI Programme Assistant | 2027 Training Programmes",
+  description: "Ask GIBS AI about 152 training programmes for 2027, including 130 local and 22 foreign programmes, locations and enquiries.",
   canonical: "https://gibs.com.ng/concierge",
   h1: "Find the right programme",
   intro: "Ask about the 2027 training catalogue, overseas destinations, training locations or how to enquire.",

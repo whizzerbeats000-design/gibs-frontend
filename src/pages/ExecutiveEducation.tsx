@@ -54,9 +54,9 @@ export default function ExecutiveEducation() {
   const foreignProgrammes = PROGRAMMES.filter((p) => p.destination !== "Local");
 
   useSeo({
-    title: "2027 Foreign Executive Training | Goshen International Business School",
+    title: "2027 International Executive Training Programmes | GIBS",
     description:
-      `Browse GIBS's ${foreignProgrammes.length} foreign executive training programmes for 2027 in Kigali, Dubai, London and Houston, plus customized in-plant workshops.`,
+      `Explore ${foreignProgrammes.length} GIBS international executive training programmes for 2027 in Kigali, Dubai, London and Houston, plus customized in-plant workshops.`,
   });
 
   return (

@@ -96,12 +96,12 @@ test.describe('Core User Journeys', () => {
     await page.getByRole('link', { name: 'Explore programmes' }).first().click();
     await expect(page.locator('h1')).toContainText('Programmes');
 
-    await expect(page).toHaveTitle('2027 Training Calendar (152 Programmes) — GIBS');
+    await expect(page).toHaveTitle('2027 Training Calendar | 152 Professional Training Programmes | GIBS');
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://gibs.com.ng/programmes');
     await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', 'https://gibs.com.ng/programmes');
-    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', '2027 Training Calendar (152 Programmes) — GIBS');
-    await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute('content', '2027 Training Calendar (152 Programmes) — GIBS');
-    await expect(page.locator('meta[name="twitter:description"]')).toHaveAttribute('content', 'Complete 2027 GIBS Training Calendar: 130 Local Open Programmes and 22 Foreign Executive Programmes in Kigali, Dubai, London, and Houston.');
+    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', '2027 Training Calendar | 152 Professional Training Programmes | GIBS');
+    await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute('content', '2027 Training Calendar | 152 Professional Training Programmes | GIBS');
+    await expect(page.locator('meta[name="twitter:description"]')).toHaveAttribute('content', 'Explore 152 GIBS professional training programmes for 2027, including 130 local courses and 22 foreign programmes in Kigali, Dubai, London and Houston.');
   });
 
   test('keyboard focus reveals interactive content inside a pending scroll reveal', async ({ page }) => {
